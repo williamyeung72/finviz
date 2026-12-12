@@ -1,301 +1,301 @@
 {
-  "timestamp": "2026-12-11T10:58:58.176Z",
+  "timestamp": "2026-12-12T11:17:14.564Z",
   "stockCount": 500,
   "sectorPerformance": [
     {
       "sector": "Financial",
       "stockCount": 71,
-      "mcw1W": -3.023663408417083,
-      "mcw1M": -6.200784511535292,
-      "mcw3M": -1.6543696806716774,
-      "ew1W": -3.670774647887324,
-      "ew1M": -7.241225352112675,
-      "ew3M": -4.289788732394371,
+      "mcw1W": -3.756049052630962,
+      "mcw1M": -6.987346788270864,
+      "mcw3M": -2.5636859864456287,
+      "ew1W": -4.826845070422536,
+      "ew1M": -8.468000000000002,
+      "ew3M": -5.852422535211267,
       "breadth1W": 9.859154929577464,
-      "breadth1M": 14.084507042253522,
-      "breadth3M": 42.25352112676056,
+      "breadth1M": 11.267605633802818,
+      "breadth3M": 39.436619718309856,
       "topMovers": [
         {
           "ticker": "COIN",
-          "perf1W": 9.133
-        },
-        {
-          "ticker": "SCHW",
-          "perf1W": 3.004
+          "perf1W": 6.8
         },
         {
           "ticker": "IBKR",
-          "perf1W": 2.532
+          "perf1W": 2.772
+        },
+        {
+          "ticker": "RKT",
+          "perf1W": 2.102
         }
       ]
     },
     {
       "sector": "Technology",
       "stockCount": 89,
-      "mcw1W": -3.532063929732771,
-      "mcw1M": -10.867244847539524,
-      "mcw3M": -12.764146333617141,
-      "ew1W": -4.785303370786518,
-      "ew1M": -7.761606741573039,
-      "ew3M": -9.61875280898876,
-      "breadth1W": 11.235955056179774,
+      "mcw1W": -2.740067808188799,
+      "mcw1M": -10.19359750373748,
+      "mcw3M": -12.123617449442921,
+      "ew1W": -4.482988764044944,
+      "ew1M": -7.59791011235955,
+      "ew3M": -9.508988764044947,
+      "breadth1W": 17.97752808988764,
       "breadth1M": 21.34831460674157,
-      "breadth3M": 37.07865168539326,
+      "breadth3M": 34.831460674157306,
       "topMovers": [
         {
-          "ticker": "SNPS",
-          "perf1W": 9.239
+          "ticker": "AVGO",
+          "perf1W": 10.6
         },
         {
           "ticker": "BR",
-          "perf1W": 8.724
+          "perf1W": 9.052
         },
         {
           "ticker": "CSCO",
-          "perf1W": 5.81
+          "perf1W": 7.418
         }
       ]
     },
     {
       "sector": "Consumer Defensive",
       "stockCount": 31,
-      "mcw1W": -2.393789140597394,
-      "mcw1M": -1.473695433286896,
-      "mcw3M": 9.69739885401537,
-      "ew1W": -2.721935483870968,
-      "ew1M": -2.246935483870968,
-      "ew3M": 5.252709677419355,
+      "mcw1W": -3.251671117086521,
+      "mcw1M": -2.2073780994692385,
+      "mcw3M": 8.807679893462616,
+      "ew1W": -3.7112258064516133,
+      "ew1M": -2.7884193548387097,
+      "ew3M": 4.412548387096773,
       "breadth1W": 9.67741935483871,
-      "breadth1M": 38.70967741935484,
+      "breadth1M": 32.25806451612903,
       "breadth3M": 70.96774193548387,
       "topMovers": [
         {
-          "ticker": "TSN",
-          "perf1W": 0.973
+          "ticker": "HSY",
+          "perf1W": 0.61
+        },
+        {
+          "ticker": "CLX",
+          "perf1W": 0.603
         },
         {
           "ticker": "DG",
-          "perf1W": 0.604
-        },
-        {
-          "ticker": "HSY",
-          "perf1W": 0.101
+          "perf1W": 0.065
         }
       ]
     },
     {
       "sector": "Consumer Cyclical",
       "stockCount": 55,
-      "mcw1W": -5.034448521990466,
-      "mcw1M": -6.137537103989716,
-      "mcw3M": 1.1131072157221795,
-      "ew1W": -2.546581818181819,
-      "ew1M": -4.720927272727273,
-      "ew3M": 3.3536909090909086,
-      "breadth1W": 30.909090909090907,
+      "mcw1W": -4.312825262195298,
+      "mcw1M": -5.358653170744151,
+      "mcw3M": 1.7970685927965058,
+      "ew1W": -1.9274727272727272,
+      "ew1M": -3.7934363636363635,
+      "ew3M": 3.7714727272727284,
+      "breadth1W": 32.72727272727273,
       "breadth1M": 20,
       "breadth3M": 60,
       "topMovers": [
         {
-          "ticker": "ABNB",
-          "perf1W": 5
+          "ticker": "CVNA",
+          "perf1W": 6.546
         },
         {
           "ticker": "HAS",
-          "perf1W": 4.404
+          "perf1W": 5.532
         },
         {
-          "ticker": "CASY",
-          "perf1W": 4.325
+          "ticker": "ABNB",
+          "perf1W": 5.07
         }
       ]
     },
     {
       "sector": "Communication Services",
       "stockCount": 19,
-      "mcw1W": -1.5294924495242317,
-      "mcw1M": -3.1733053699298024,
-      "mcw3M": -13.053067279495123,
-      "ew1W": 2.472578947368421,
-      "ew1M": 1.3691052631578953,
-      "ew3M": -2.501368421052632,
+      "mcw1W": -0.07497075276516517,
+      "mcw1M": -1.7298022109881541,
+      "mcw3M": -11.712656053554163,
+      "ew1W": 3.131526315789474,
+      "ew1M": 2.003526315789473,
+      "ew3M": -2.1970526315789467,
       "breadth1W": 57.89473684210527,
-      "breadth1M": 57.89473684210527,
-      "breadth3M": 47.368421052631575,
+      "breadth1M": 63.1578947368421,
+      "breadth3M": 57.89473684210527,
       "topMovers": [
         {
-          "ticker": "APP",
-          "perf1W": 17.629
+          "ticker": "CHTR",
+          "perf1W": 16.947
         },
         {
-          "ticker": "CHTR",
-          "perf1W": 15.626
+          "ticker": "APP",
+          "perf1W": 15.753
         },
         {
           "ticker": "SKYD",
-          "perf1W": 8.424
+          "perf1W": 10.14
         }
       ]
     },
     {
       "sector": "Healthcare",
       "stockCount": 59,
-      "mcw1W": -2.8639108761681804,
-      "mcw1M": -4.813072723857517,
-      "mcw3M": 9.40436026732713,
-      "ew1W": -2.3727118644067806,
-      "ew1M": -4.729406779661017,
-      "ew3M": 8.558372881355936,
-      "breadth1W": 23.728813559322035,
+      "mcw1W": -3.2186921154457244,
+      "mcw1M": -4.973177493580571,
+      "mcw3M": 9.044967978046172,
+      "ew1W": -2.939372881355932,
+      "ew1M": -4.740406779661016,
+      "ew3M": 7.9699152542372875,
+      "breadth1W": 15.254237288135593,
       "breadth1M": 13.559322033898304,
-      "breadth3M": 69.49152542372882,
+      "breadth3M": 66.10169491525424,
       "topMovers": [
         {
           "ticker": "DXCM",
-          "perf1W": 6.346
+          "perf1W": 7.06
         },
         {
-          "ticker": "COO",
-          "perf1W": 4.742
+          "ticker": "HSIC",
+          "perf1W": 2.277
         },
         {
-          "ticker": "ZTS",
-          "perf1W": 4.11
+          "ticker": "HCA",
+          "perf1W": 2.267
         }
       ]
     },
     {
       "sector": "Industrials",
       "stockCount": 75,
-      "mcw1W": -4.979114456520316,
-      "mcw1M": -4.582938530794113,
-      "mcw3M": -2.783831163348584,
-      "ew1W": -4.827626666666667,
-      "ew1M": -3.843693333333333,
-      "ew3M": -0.5422533333333329,
-      "breadth1W": 5.333333333333334,
-      "breadth1M": 17.333333333333336,
-      "breadth3M": 54.666666666666664,
+      "mcw1W": -4.232572547991702,
+      "mcw1M": -4.284488931036316,
+      "mcw3M": -1.961273073340888,
+      "ew1W": -4.004173333333331,
+      "ew1M": -3.5188133333333336,
+      "ew3M": 0.25544000000000006,
+      "breadth1W": 12,
+      "breadth1M": 21.333333333333336,
+      "breadth3M": 61.33333333333333,
       "topMovers": [
         {
           "ticker": "CPRT",
-          "perf1W": 12.438
-        },
-        {
-          "ticker": "VRSK",
-          "perf1W": 7.385
+          "perf1W": 12.826
         },
         {
           "ticker": "AXON",
-          "perf1W": 4.673
+          "perf1W": 7.338
+        },
+        {
+          "ticker": "UAL",
+          "perf1W": 5.825
         }
       ]
     },
     {
       "sector": "Real Estate",
       "stockCount": 30,
-      "mcw1W": -1.943649027687063,
-      "mcw1M": -3.126269945830187,
-      "mcw3M": 0.7577205758688982,
-      "ew1W": -2.021333333333333,
-      "ew1M": -3.233966666666667,
-      "ew3M": -0.6765666666666664,
-      "breadth1W": 13.333333333333334,
-      "breadth1M": 10,
-      "breadth3M": 36.666666666666664,
+      "mcw1W": -1.8737783804739394,
+      "mcw1M": -2.414495590255099,
+      "mcw3M": 1.5820609222222493,
+      "ew1W": -2.0919333333333334,
+      "ew1M": -2.6335333333333333,
+      "ew3M": -0.36529999999999974,
+      "breadth1W": 10,
+      "breadth1M": 16.666666666666664,
+      "breadth3M": 33.33333333333333,
       "topMovers": [
         {
-          "ticker": "SBAC",
-          "perf1W": 3.678
+          "ticker": "AMT",
+          "perf1W": 0.756
         },
         {
-          "ticker": "VMRK",
-          "perf1W": 0.489
+          "ticker": "BXP",
+          "perf1W": 0.494
         },
         {
-          "ticker": "CCI",
-          "perf1W": 0.326
+          "ticker": "WY",
+          "perf1W": 0.396
         }
       ]
     },
     {
       "sector": "Utilities",
       "stockCount": 30,
-      "mcw1W": -3.4984157229204698,
-      "mcw1M": -2.4165976085296297,
-      "mcw3M": 2.5191469142409386,
-      "ew1W": -3.1095666666666664,
-      "ew1M": -1.8473,
-      "ew3M": 2.989233333333334,
-      "breadth1W": 6.666666666666667,
-      "breadth1M": 30,
-      "breadth3M": 76.66666666666667,
+      "mcw1W": -5.963610392753619,
+      "mcw1M": -5.086650618486164,
+      "mcw3M": 0.17553607078877215,
+      "ew1W": -5.616233333333333,
+      "ew1M": -4.5072,
+      "ew3M": 0.697533333333333,
+      "breadth1W": 3.3333333333333335,
+      "breadth1M": 10,
+      "breadth3M": 63.33333333333333,
       "topMovers": [
         {
-          "ticker": "VST",
-          "perf1W": 2.518
-        },
-        {
           "ticker": "AWK",
-          "perf1W": 0.611
+          "perf1W": 0.541
         },
         {
-          "ticker": "CMS",
-          "perf1W": -0.776
+          "ticker": "NRG",
+          "perf1W": -2.636
+        },
+        {
+          "ticker": "VST",
+          "perf1W": -2.79
         }
       ]
     },
     {
       "sector": "Energy",
       "stockCount": 21,
-      "mcw1W": -3.7488453344377213,
-      "mcw1M": -4.58350402467856,
-      "mcw3M": -6.288906337989649,
-      "ew1W": -3.6744285714285714,
-      "ew1M": -4.2048571428571435,
-      "ew3M": -8.99109523809524,
-      "breadth1W": 9.523809523809524,
-      "breadth1M": 19.047619047619047,
+      "mcw1W": -6.493141941656703,
+      "mcw1M": -7.649028487049052,
+      "mcw3M": -8.75747078190158,
+      "ew1W": -6.880142857142856,
+      "ew1M": -7.935380952380952,
+      "ew3M": -11.625952380952382,
+      "breadth1W": 0,
+      "breadth1M": 0,
       "breadth3M": 9.523809523809524,
       "topMovers": [
         {
-          "ticker": "OKE",
-          "perf1W": 1.677
-        },
-        {
-          "ticker": "TRGP",
-          "perf1W": 1.485
+          "ticker": "EQT",
+          "perf1W": -1.913
         },
         {
           "ticker": "EXE",
-          "perf1W": -0.236
+          "perf1W": -3.648
+        },
+        {
+          "ticker": "BKR",
+          "perf1W": -5.152
         }
       ]
     },
     {
       "sector": "Basic Materials",
       "stockCount": 20,
-      "mcw1W": -5.012821353656199,
-      "mcw1M": -5.670040388350217,
-      "mcw3M": 0.5490782722068117,
-      "ew1W": -5.700699999999999,
-      "ew1M": -7.371049999999999,
-      "ew3M": -3.1341000000000006,
-      "breadth1W": 0,
-      "breadth1M": 5,
+      "mcw1W": -5.297322406990159,
+      "mcw1M": -5.950682281928225,
+      "mcw3M": 0.6440756637360173,
+      "ew1W": -6.08,
+      "ew1M": -7.624400000000001,
+      "ew3M": -2.9431999999999996,
+      "breadth1W": 5,
+      "breadth1M": 10,
       "breadth3M": 45,
       "topMovers": [
         {
-          "ticker": "VMC",
-          "perf1W": -3.113
-        },
-        {
           "ticker": "MLM",
-          "perf1W": -3.251
+          "perf1W": 0.901
         },
         {
-          "ticker": "VYLR",
-          "perf1W": -3.607
+          "ticker": "VMC",
+          "perf1W": -1.383
+        },
+        {
+          "ticker": "SHW",
+          "perf1W": -2.908
         }
       ]
     }
@@ -304,575 +304,578 @@
     {
       "sector": "Communication Services",
       "signal": "INFLOW",
-      "rotationScore": 15.45,
-      "rankShift": 10,
-      "momentumAccel": -0.05,
-      "institutionalSpread": -4.33,
-      "breadthDivergence": 10.53,
+      "rotationScore": 20.39,
+      "rankShift": 9,
+      "momentumAccel": 0.63,
+      "institutionalSpread": -3.52,
+      "breadthDivergence": 3.16,
       "rank1W": 1,
+      "rank3M": 10
+    },
+    {
+      "sector": "Technology",
+      "signal": "NEUTRAL",
+      "rotationScore": 0.47,
+      "rankShift": 8,
+      "momentumAccel": -1.58,
+      "institutionalSpread": -0.86,
+      "breadthDivergence": -14.83,
+      "rank1W": 3,
       "rank3M": 11
     },
     {
       "sector": "Real Estate",
       "signal": "NEUTRAL",
-      "rotationScore": -8.91,
-      "rankShift": 3,
-      "momentumAccel": -1.27,
-      "institutionalSpread": 0.1,
-      "breadthDivergence": -25.33,
+      "rotationScore": -9.53,
+      "rankShift": 2,
+      "momentumAccel": -1.21,
+      "institutionalSpread": 0.22,
+      "breadthDivergence": -19.33,
       "rank1W": 2,
-      "rank3M": 5
+      "rank3M": 4
     },
     {
       "sector": "Financial",
       "signal": "OUTFLOW",
-      "rotationScore": -12.61,
+      "rotationScore": -11.46,
       "rankShift": 2,
-      "momentumAccel": -1.94,
-      "institutionalSpread": 0.88,
-      "breadthDivergence": -29.86,
-      "rank1W": 5,
-      "rank3M": 7
+      "momentumAccel": -2.27,
+      "institutionalSpread": 1.32,
+      "breadthDivergence": -28.73,
+      "rank1W": 6,
+      "rank3M": 8
     },
     {
       "sector": "Energy",
       "signal": "OUTFLOW",
-      "rotationScore": -14.33,
-      "rankShift": 1,
-      "momentumAccel": -1.65,
-      "institutionalSpread": -0.26,
-      "breadthDivergence": 5.71,
-      "rank1W": 8,
-      "rank3M": 9
-    },
-    {
-      "sector": "Technology",
-      "signal": "OUTFLOW",
-      "rotationScore": -21.61,
-      "rankShift": 3,
-      "momentumAccel": -1.94,
-      "institutionalSpread": -1.36,
-      "breadthDivergence": -19.78,
-      "rank1W": 7,
-      "rank3M": 10
-    },
-    {
-      "sector": "Consumer Defensive",
-      "signal": "OUTFLOW",
-      "rotationScore": -29.76,
+      "rotationScore": -28.69,
       "rankShift": -2,
-      "momentumAccel": -1.91,
-      "institutionalSpread": 0.6,
-      "breadthDivergence": -43.87,
-      "rank1W": 3,
-      "rank3M": 1
-    },
-    {
-      "sector": "Basic Materials",
-      "signal": "OUTFLOW",
-      "rotationScore": -35.21,
-      "rankShift": -4,
-      "momentumAccel": -2.83,
-      "institutionalSpread": 1.3,
-      "breadthDivergence": -42,
-      "rank1W": 10,
-      "rank3M": 6
+      "momentumAccel": -2.98,
+      "institutionalSpread": 0.33,
+      "breadthDivergence": -9.52,
+      "rank1W": 11,
+      "rank3M": 9
     },
     {
       "sector": "Industrials",
       "signal": "OUTFLOW",
-      "rotationScore": -35.83,
-      "rankShift": -1,
-      "momentumAccel": -2.41,
-      "institutionalSpread": -0.5,
-      "breadthDivergence": -42.13,
+      "rotationScore": -32.09,
+      "rankShift": 0,
+      "momentumAccel": -2.14,
+      "institutionalSpread": -0.55,
+      "breadthDivergence": -43.73,
+      "rank1W": 7,
+      "rank3M": 7
+    },
+    {
+      "sector": "Basic Materials",
+      "signal": "OUTFLOW",
+      "rotationScore": -34.48,
+      "rankShift": -4,
+      "momentumAccel": -2.99,
+      "institutionalSpread": 1.32,
+      "breadthDivergence": -37,
       "rank1W": 9,
-      "rank3M": 8
+      "rank3M": 5
+    },
+    {
+      "sector": "Consumer Defensive",
+      "signal": "OUTFLOW",
+      "rotationScore": -35.96,
+      "rankShift": -3,
+      "momentumAccel": -2.28,
+      "institutionalSpread": 0.53,
+      "breadthDivergence": -47.74,
+      "rank1W": 5,
+      "rank3M": 2
     },
     {
       "sector": "Healthcare",
       "signal": "OUTFLOW",
-      "rotationScore": -39.71,
-      "rankShift": -2,
-      "momentumAccel": -2.54,
+      "rotationScore": -43.36,
+      "rankShift": -3,
+      "momentumAccel": -2.67,
       "institutionalSpread": -0.25,
       "breadthDivergence": -51.86,
       "rank1W": 4,
-      "rank3M": 2
+      "rank3M": 1
     },
     {
       "sector": "Utilities",
       "signal": "OUTFLOW",
-      "rotationScore": -42.68,
-      "rankShift": -3,
-      "momentumAccel": -1.93,
-      "institutionalSpread": -0.5,
+      "rotationScore": -50,
+      "rankShift": -4,
+      "momentumAccel": -3.1,
+      "institutionalSpread": -0.49,
       "breadthDivergence": -56,
-      "rank1W": 6,
-      "rank3M": 3
+      "rank1W": 10,
+      "rank3M": 6
     },
     {
       "sector": "Consumer Cyclical",
       "signal": "OUTFLOW",
-      "rotationScore": -62.87,
-      "rankShift": -7,
-      "momentumAccel": -2.95,
-      "institutionalSpread": -1.85,
-      "breadthDivergence": -35.64,
-      "rank1W": 11,
-      "rank3M": 4
+      "rotationScore": -55.63,
+      "rankShift": -5,
+      "momentumAccel": -2.61,
+      "institutionalSpread": -1.89,
+      "breadthDivergence": -34.91,
+      "rank1W": 8,
+      "rank3M": 3
     }
   ],
   "diagnostics": [
     {
       "sector": "Communication Services",
       "ticker": "XLC",
-      "perf1W": -1.5294924495242317,
-      "perf1WAnnualized": -79.53360737526005,
-      "perf3MAnnualized": -52.21226911798049,
-      "momentumRegime": "DECELERATING",
+      "perf1W": -0.07497075276516517,
+      "perf1WAnnualized": -3.8984791437885886,
+      "perf3MAnnualized": -46.85062421421665,
+      "momentumRegime": "ACCELERATING",
       "breadth1W": 57.89473684210527,
-      "breadth3M": 47.368421052631575,
-      "breadthDirection": "BROADENING",
-      "mcw1W": -1.5294924495242317,
-      "ew1W": 2.472578947368421,
-      "sizeSpread": -4.002071396892653,
+      "breadth3M": 57.89473684210527,
+      "breadthDirection": "STABLE",
+      "mcw1W": -0.07497075276516517,
+      "ew1W": 3.131526315789474,
+      "sizeSpread": -3.2064970685546395,
       "sizeLeadership": "SMALL_CAP_LED",
-      "sharesPctChange": 0.0011992880162220354,
-      "priceChange": -1.5294924495242317,
+      "sharesPctChange": -0.00010795810383936502,
+      "priceChange": -0.07497075276516517,
       "flowPriceSignal": "NEUTRAL",
       "rank1W": 1,
-      "rank3M": 11,
-      "rankVelocity": 10,
+      "rank3M": 10,
+      "rankVelocity": 9,
       "rankSignal": "RAPID_ASCENT",
-      "darkPoolShortRatio": 0.7070951883302138,
-      "darkPoolShortRatio5d": 0.6616455169471636,
-      "darkPoolShortRatio20d": 0.5681123142441715,
+      "darkPoolShortRatio": 0.6572759478427168,
+      "darkPoolShortRatio5d": 0.6768840151270119,
+      "darkPoolShortRatio20d": 0.5771998374952454,
       "darkPoolTrend": "INCREASING",
       "darkPoolSignal": "HEAVY_SHORTING",
-      "putCallRatio": 7.476190476190476,
-      "putCallOIRatio": 3.053763440860215,
-      "impliedVolatility": 0.005214947916666667,
+      "putCallRatio": 4.621621621621622,
+      "putCallOIRatio": 2.8118811881188117,
+      "impliedVolatility": 0.46510680297851564,
       "optionsSignal": "EXTREME_FEAR",
-      "institutionalIntent": "DARK_ACCUMULATION",
-      "intentEvidence": "Institutional put writing: DP short 66% (MM hedging bought puts) + P/C 7.48 + IV 1% (premium sellers in control)",
-      "phase": "EARLY_ACCUMULATION",
-      "evidence": [
-        "Momentum decelerating: 1W ann. -80% vs 3M ann. -52%",
-        "Breadth broadening: 58% positive this week vs 47% over 3M",
-        "Small-cap led: EW +2.47% vs MCW -1.53%",
-        "Rapid ascent: ranked #1 now, was #11 over 3M",
-        "Dark pool heavy shorting: 5d avg 66%, 20d avg 57% (↑ increasing week-over-week)",
-        "Extreme fear in options: P/C ratio 7.48, OI P/C 3.05, IV 1%",
-        "🔍 Intent: Institutional put writing: DP short 66% (MM hedging bought puts) + P/C 7.48 + IV 1% (premium sellers in control)"
-      ]
-    },
-    {
-      "sector": "Healthcare",
-      "ticker": "XLV",
-      "perf1W": -2.8639108761681804,
-      "perf1WAnnualized": -148.92336556074537,
-      "perf3MAnnualized": 37.61744106930852,
-      "momentumRegime": "DECELERATING",
-      "breadth1W": 23.728813559322035,
-      "breadth3M": 69.49152542372882,
-      "breadthDirection": "NARROWING",
-      "mcw1W": -2.8639108761681804,
-      "ew1W": -2.3727118644067806,
-      "sizeSpread": -0.4911990117613998,
-      "sizeLeadership": "BROAD_BASED",
-      "sharesPctChange": 0.002269703735440592,
-      "priceChange": -2.8639108761681804,
-      "flowPriceSignal": "NEUTRAL",
-      "rank1W": 4,
-      "rank3M": 2,
-      "rankVelocity": -2,
-      "rankSignal": "FALLING",
-      "darkPoolShortRatio": 0.5992382503232458,
-      "darkPoolShortRatio5d": 0.6799952119790498,
-      "darkPoolShortRatio20d": 0.6038356178691464,
-      "darkPoolTrend": "INCREASING",
-      "darkPoolSignal": "HEAVY_SHORTING",
-      "putCallRatio": 11.870967741935484,
-      "putCallOIRatio": 0.42857142857142855,
-      "impliedVolatility": 0.009123158854166665,
-      "optionsSignal": "EXTREME_FEAR",
-      "institutionalIntent": "DARK_ACCUMULATION",
-      "intentEvidence": "Institutional put writing: DP short 68% (MM hedging bought puts) + P/C 11.87 + IV 1% (premium sellers in control)",
-      "phase": "EARLY_ACCUMULATION",
-      "evidence": [
-        "Momentum decelerating: 1W ann. -149% vs 3M ann. +38%",
-        "Breadth narrowing: 24% positive this week vs 69% over 3M",
-        "Falling: ranked #4 now vs #2 over 3M",
-        "Dark pool heavy shorting: 5d avg 68%, 20d avg 60% (↑ increasing week-over-week)",
-        "Extreme fear in options: P/C ratio 11.87, OI P/C 0.43, IV 1%",
-        "🔍 Intent: Institutional put writing: DP short 68% (MM hedging bought puts) + P/C 11.87 + IV 1% (premium sellers in control)"
-      ]
-    },
-    {
-      "sector": "Utilities",
-      "ticker": "XLU",
-      "perf1W": -3.4984157229204698,
-      "perf1WAnnualized": -181.91761759186443,
-      "perf3MAnnualized": 10.076587656963754,
-      "momentumRegime": "DECELERATING",
-      "breadth1W": 6.666666666666667,
-      "breadth3M": 76.66666666666667,
-      "breadthDirection": "NARROWING",
-      "mcw1W": -3.4984157229204698,
-      "ew1W": -3.1095666666666664,
-      "sizeSpread": -0.3888490562538034,
-      "sizeLeadership": "BROAD_BASED",
-      "sharesPctChange": 0.0003470322619237445,
-      "priceChange": -3.4984157229204698,
-      "flowPriceSignal": "NEUTRAL",
-      "rank1W": 6,
-      "rank3M": 3,
-      "rankVelocity": -3,
-      "rankSignal": "FALLING",
-      "darkPoolShortRatio": 0.6373820142460433,
-      "darkPoolShortRatio5d": 0.6531463999137055,
-      "darkPoolShortRatio20d": 0.6150190394202257,
-      "darkPoolTrend": "INCREASING",
-      "darkPoolSignal": "HEAVY_SHORTING",
-      "putCallRatio": 7.133333333333334,
-      "putCallOIRatio": 0.25396825396825395,
-      "impliedVolatility": 0.17127043579101567,
-      "optionsSignal": "EXTREME_FEAR",
-      "institutionalIntent": "DARK_ACCUMULATION",
-      "intentEvidence": "Institutional put writing: DP short 65% (MM hedging bought puts) + P/C 7.13 + IV 17% (premium sellers in control)",
-      "phase": "EARLY_ACCUMULATION",
-      "evidence": [
-        "Momentum decelerating: 1W ann. -182% vs 3M ann. +10%",
-        "Breadth narrowing: 7% positive this week vs 77% over 3M",
-        "Falling: ranked #6 now vs #3 over 3M",
-        "Dark pool heavy shorting: 5d avg 65%, 20d avg 62% (↑ increasing week-over-week)",
-        "Extreme fear in options: P/C ratio 7.13, OI P/C 0.25, IV 17%",
-        "🔍 Intent: Institutional put writing: DP short 65% (MM hedging bought puts) + P/C 7.13 + IV 17% (premium sellers in control)"
-      ]
-    },
-    {
-      "sector": "Energy",
-      "ticker": "XLE",
-      "perf1W": -3.7488453344377213,
-      "perf1WAnnualized": -194.9399573907615,
-      "perf3MAnnualized": -25.155625351958594,
-      "momentumRegime": "DECELERATING",
-      "breadth1W": 9.523809523809524,
-      "breadth3M": 9.523809523809524,
-      "breadthDirection": "STABLE",
-      "mcw1W": -3.7488453344377213,
-      "ew1W": -3.6744285714285714,
-      "sizeSpread": -0.0744167630091499,
-      "sizeLeadership": "BROAD_BASED",
-      "sharesPctChange": -0.0003087805425845097,
-      "priceChange": -3.7488453344377213,
-      "flowPriceSignal": "NEUTRAL",
-      "rank1W": 8,
-      "rank3M": 9,
-      "rankVelocity": 1,
-      "rankSignal": "STABLE",
-      "darkPoolShortRatio": 0.5664168970570971,
-      "darkPoolShortRatio5d": 0.6582075234782359,
-      "darkPoolShortRatio20d": 0.5606768009995857,
-      "darkPoolTrend": "INCREASING",
-      "darkPoolSignal": "HEAVY_SHORTING",
-      "putCallRatio": 0.5825242718446602,
-      "putCallOIRatio": 11.168888888888889,
-      "impliedVolatility": 0.31453627365112297,
-      "optionsSignal": "EXTREME_FEAR",
-      "institutionalIntent": "NONE",
-      "intentEvidence": "",
+      "institutionalIntent": "HEDGED_MOMENTUM",
+      "intentEvidence": "Hedged breakout: DP short 68% + accel momentum + protective puts P/C 4.62 + IV 47%",
       "phase": "DISTRIBUTION",
       "evidence": [
-        "Momentum decelerating: 1W ann. -195% vs 3M ann. -25%",
-        "Dark pool heavy shorting: 5d avg 66%, 20d avg 56% (↑ increasing week-over-week)",
-        "Extreme fear in options: P/C ratio 0.58, OI P/C 11.17, IV 31%"
+        "Momentum accelerating: 1W ann. -4% vs 3M ann. -47%",
+        "Small-cap led: EW +3.13% vs MCW -0.07%",
+        "Rapid ascent: ranked #1 now, was #10 over 3M",
+        "Dark pool heavy shorting: 5d avg 68%, 20d avg 58% (↑ increasing week-over-week)",
+        "Extreme fear in options: P/C ratio 4.62, OI P/C 2.81, IV 47%",
+        "🔍 Intent: Hedged breakout: DP short 68% + accel momentum + protective puts P/C 4.62 + IV 47%"
       ]
     },
     {
       "sector": "Financial",
       "ticker": "XLF",
-      "perf1W": -3.023663408417083,
-      "perf1WAnnualized": -157.2304972376883,
-      "perf3MAnnualized": -6.61747872268671,
+      "perf1W": -3.756049052630962,
+      "perf1WAnnualized": -195.31455073681002,
+      "perf3MAnnualized": -10.254743945782515,
       "momentumRegime": "DECELERATING",
       "breadth1W": 9.859154929577464,
-      "breadth3M": 42.25352112676056,
+      "breadth3M": 39.436619718309856,
       "breadthDirection": "NARROWING",
-      "mcw1W": -3.023663408417083,
-      "ew1W": -3.670774647887324,
-      "sizeSpread": 0.6471112394702412,
+      "mcw1W": -3.756049052630962,
+      "ew1W": -4.826845070422536,
+      "sizeSpread": 1.070796017791574,
       "sizeLeadership": "LARGE_CAP_LED",
-      "sharesPctChange": 0.0026860599284331986,
-      "priceChange": -3.023663408417083,
+      "sharesPctChange": 0.0032652551764738853,
+      "priceChange": -3.756049052630962,
       "flowPriceSignal": "NEUTRAL",
-      "rank1W": 5,
-      "rank3M": 7,
+      "rank1W": 6,
+      "rank3M": 8,
       "rankVelocity": 2,
       "rankSignal": "RISING",
-      "darkPoolShortRatio": 0.5901565751826533,
-      "darkPoolShortRatio5d": 0.5713728694416549,
-      "darkPoolShortRatio20d": 0.5955087378422774,
+      "darkPoolShortRatio": 0.6700991223731552,
+      "darkPoolShortRatio5d": 0.5834832139665729,
+      "darkPoolShortRatio20d": 0.5938564348686493,
       "darkPoolTrend": "STABLE",
       "darkPoolSignal": "ELEVATED_SHORTING",
-      "putCallRatio": 12.46938775510204,
-      "putCallOIRatio": 1.048936170212766,
-      "impliedVolatility": 0.22479377485795451,
-      "optionsSignal": "EXTREME_FEAR",
+      "putCallRatio": 1.6325136612021858,
+      "putCallOIRatio": 1.0260145681581685,
+      "impliedVolatility": 0.24073024902343748,
+      "optionsSignal": "HEAVY_PUT_BUYING",
       "institutionalIntent": "NONE",
       "intentEvidence": "",
       "phase": "EARLY_DECLINE",
       "evidence": [
-        "Momentum decelerating: 1W ann. -157% vs 3M ann. -7%",
-        "Breadth narrowing: 10% positive this week vs 42% over 3M",
-        "Large-cap led: MCW -3.02% vs EW -3.67%",
-        "Rising: ranked #5 now vs #7 over 3M",
-        "Dark pool elevated shorting: 5d avg 57%, 20d avg 60%",
-        "Extreme fear in options: P/C ratio 12.47, OI P/C 1.05, IV 22%"
+        "Momentum decelerating: 1W ann. -195% vs 3M ann. -10%",
+        "Breadth narrowing: 10% positive this week vs 39% over 3M",
+        "Large-cap led: MCW -3.76% vs EW -4.83%",
+        "Rising: ranked #6 now vs #8 over 3M",
+        "Dark pool elevated shorting: 5d avg 58%, 20d avg 59%",
+        "Heavy put buying: P/C ratio 1.63, IV 24%"
       ]
     },
     {
       "sector": "Technology",
       "ticker": "XLK",
-      "perf1W": -3.532063929732771,
-      "perf1WAnnualized": -183.6673243461041,
-      "perf3MAnnualized": -51.056585334468565,
+      "perf1W": -2.740067808188799,
+      "perf1WAnnualized": -142.48352602581753,
+      "perf3MAnnualized": -48.494469797771686,
       "momentumRegime": "DECELERATING",
-      "breadth1W": 11.235955056179774,
-      "breadth3M": 37.07865168539326,
+      "breadth1W": 17.97752808988764,
+      "breadth3M": 34.831460674157306,
       "breadthDirection": "NARROWING",
-      "mcw1W": -3.532063929732771,
-      "ew1W": -4.785303370786518,
-      "sizeSpread": 1.2532394410537466,
+      "mcw1W": -2.740067808188799,
+      "ew1W": -4.482988764044944,
+      "sizeSpread": 1.7429209558561456,
       "sizeLeadership": "LARGE_CAP_LED",
-      "sharesPctChange": 0.00896033497296062,
-      "priceChange": -3.532063929732771,
-      "flowPriceSignal": "NEUTRAL",
-      "rank1W": 7,
-      "rank3M": 10,
-      "rankVelocity": 3,
-      "rankSignal": "RISING",
-      "darkPoolShortRatio": 0.5773088134197936,
-      "darkPoolShortRatio5d": 0.43664353749658125,
-      "darkPoolShortRatio20d": 0.4391757568359457,
-      "darkPoolTrend": "STABLE",
-      "darkPoolSignal": "NEUTRAL_DP",
-      "putCallRatio": 0.9230769230769231,
-      "putCallOIRatio": 0.8686868686868687,
-      "impliedVolatility": 0.007131914062499999,
-      "optionsSignal": "NEUTRAL_OPT",
-      "institutionalIntent": "NONE",
-      "intentEvidence": "",
-      "phase": "EARLY_DECLINE",
-      "evidence": [
-        "Momentum decelerating: 1W ann. -184% vs 3M ann. -51%",
-        "Breadth narrowing: 11% positive this week vs 37% over 3M",
-        "Large-cap led: MCW -3.53% vs EW -4.79%",
-        "Rising: ranked #7 now vs #10 over 3M"
-      ]
-    },
-    {
-      "sector": "Consumer Defensive",
-      "ticker": "XLP",
-      "perf1W": -2.393789140597394,
-      "perf1WAnnualized": -124.4770353110645,
-      "perf3MAnnualized": 38.78959541606148,
-      "momentumRegime": "DECELERATING",
-      "breadth1W": 9.67741935483871,
-      "breadth3M": 70.96774193548387,
-      "breadthDirection": "NARROWING",
-      "mcw1W": -2.393789140597394,
-      "ew1W": -2.721935483870968,
-      "sizeSpread": 0.32814634327357384,
-      "sizeLeadership": "BROAD_BASED",
-      "sharesPctChange": 0.006690890439491218,
-      "priceChange": -2.393789140597394,
+      "sharesPctChange": 0.007681842771811402,
+      "priceChange": -2.740067808188799,
       "flowPriceSignal": "NEUTRAL",
       "rank1W": 3,
-      "rank3M": 1,
-      "rankVelocity": -2,
-      "rankSignal": "FALLING",
-      "darkPoolShortRatio": 0.7290496165152723,
-      "darkPoolShortRatio5d": 0.6892914499500359,
-      "darkPoolShortRatio20d": 0.649511916555524,
-      "darkPoolTrend": "INCREASING",
-      "darkPoolSignal": "HEAVY_SHORTING",
-      "putCallRatio": 0.6045197740112994,
-      "putCallOIRatio": 0.2911986930773943,
-      "impliedVolatility": 0.006665586825284092,
-      "optionsSignal": "NEUTRAL_OPT",
-      "institutionalIntent": "NONE",
-      "intentEvidence": "",
-      "phase": "EARLY_DECLINE",
-      "evidence": [
-        "Momentum decelerating: 1W ann. -124% vs 3M ann. +39%",
-        "Breadth narrowing: 10% positive this week vs 71% over 3M",
-        "Falling: ranked #3 now vs #1 over 3M",
-        "Dark pool heavy shorting: 5d avg 69%, 20d avg 65% (↑ increasing week-over-week)"
-      ]
-    },
-    {
-      "sector": "Consumer Cyclical",
-      "ticker": "XLY",
-      "perf1W": -5.034448521990466,
-      "perf1WAnnualized": -261.79132314350426,
-      "perf3MAnnualized": 4.452428862888718,
-      "momentumRegime": "DECELERATING",
-      "breadth1W": 30.909090909090907,
-      "breadth3M": 60,
-      "breadthDirection": "NARROWING",
-      "mcw1W": -5.034448521990466,
-      "ew1W": -2.546581818181819,
-      "sizeSpread": -2.4878667038086473,
-      "sizeLeadership": "SMALL_CAP_LED",
-      "sharesPctChange": 0.0031519617922787482,
-      "priceChange": -5.034448521990466,
-      "flowPriceSignal": "NEUTRAL",
-      "rank1W": 11,
-      "rank3M": 4,
-      "rankVelocity": -7,
-      "rankSignal": "RAPID_DESCENT",
-      "darkPoolShortRatio": 0.5677344727610489,
-      "darkPoolShortRatio5d": 0.5024833714491453,
-      "darkPoolShortRatio20d": 0.5561070952385173,
-      "darkPoolTrend": "DECREASING",
-      "darkPoolSignal": "ELEVATED_SHORTING",
-      "putCallRatio": 0.5,
-      "putCallOIRatio": 0.14285714285714285,
-      "impliedVolatility": 0,
-      "optionsSignal": "NEUTRAL_OPT",
-      "institutionalIntent": "NONE",
-      "intentEvidence": "",
-      "phase": "EARLY_DECLINE",
-      "evidence": [
-        "Momentum decelerating: 1W ann. -262% vs 3M ann. +4%",
-        "Breadth narrowing: 31% positive this week vs 60% over 3M",
-        "Small-cap led: EW -2.55% vs MCW -5.03%",
-        "Rapid descent: ranked #11 now, was #4 over 3M",
-        "Dark pool elevated shorting: 5d avg 50%, 20d avg 56% (↓ declining)"
-      ]
-    },
-    {
-      "sector": "Industrials",
-      "ticker": "XLI",
-      "perf1W": -4.979114456520316,
-      "perf1WAnnualized": -258.9139517390564,
-      "perf3MAnnualized": -11.135324653394337,
-      "momentumRegime": "DECELERATING",
-      "breadth1W": 5.333333333333334,
-      "breadth3M": 54.666666666666664,
-      "breadthDirection": "NARROWING",
-      "mcw1W": -4.979114456520316,
-      "ew1W": -4.827626666666667,
-      "sizeSpread": -0.15148778985364864,
-      "sizeLeadership": "BROAD_BASED",
-      "sharesPctChange": 0.004427870212170719,
-      "priceChange": -4.979114456520316,
-      "flowPriceSignal": "NEUTRAL",
-      "rank1W": 9,
-      "rank3M": 8,
-      "rankVelocity": -1,
-      "rankSignal": "STABLE",
-      "darkPoolShortRatio": 0.6583859152097981,
-      "darkPoolShortRatio5d": 0.49508251648581664,
-      "darkPoolShortRatio20d": 0.5640831769552016,
-      "darkPoolTrend": "DECREASING",
+      "rank3M": 11,
+      "rankVelocity": 8,
+      "rankSignal": "RAPID_ASCENT",
+      "darkPoolShortRatio": 0.3752557772134052,
+      "darkPoolShortRatio5d": 0.42613619635466937,
+      "darkPoolShortRatio20d": 0.4351598191453102,
+      "darkPoolTrend": "STABLE",
       "darkPoolSignal": "NEUTRAL_DP",
-      "putCallRatio": 33.57142857142857,
-      "putCallOIRatio": 6.357512953367876,
-      "impliedVolatility": 0.0011179650297619048,
-      "optionsSignal": "EXTREME_FEAR",
-      "institutionalIntent": "NONE",
-      "intentEvidence": "",
-      "phase": "EARLY_DECLINE",
-      "evidence": [
-        "Momentum decelerating: 1W ann. -259% vs 3M ann. -11%",
-        "Breadth narrowing: 5% positive this week vs 55% over 3M",
-        "Extreme fear in options: P/C ratio 33.57, OI P/C 6.36, IV 0%"
-      ]
-    },
-    {
-      "sector": "Real Estate",
-      "ticker": "XLRE",
-      "perf1W": -1.943649027687063,
-      "perf1WAnnualized": -101.06974943972727,
-      "perf3MAnnualized": 3.0308823034755927,
-      "momentumRegime": "DECELERATING",
-      "breadth1W": 13.333333333333334,
-      "breadth3M": 36.666666666666664,
-      "breadthDirection": "NARROWING",
-      "mcw1W": -1.943649027687063,
-      "ew1W": -2.021333333333333,
-      "sizeSpread": 0.07768430564627016,
-      "sizeLeadership": "BROAD_BASED",
-      "sharesPctChange": 0.00167462695685556,
-      "priceChange": -1.943649027687063,
-      "flowPriceSignal": "NEUTRAL",
-      "rank1W": 2,
-      "rank3M": 5,
-      "rankVelocity": 3,
-      "rankSignal": "RISING",
-      "darkPoolShortRatio": 0.7605309729449466,
-      "darkPoolShortRatio5d": 0.7663743851633271,
-      "darkPoolShortRatio20d": 0.677672094342711,
-      "darkPoolTrend": "INCREASING",
-      "darkPoolSignal": "HEAVY_SHORTING",
-      "putCallRatio": 0.20208333333333334,
-      "putCallOIRatio": 1.5968586387434556,
-      "impliedVolatility": 0.00586931640625,
+      "putCallRatio": 0.2964071856287425,
+      "putCallOIRatio": 0.8948824343015215,
+      "impliedVolatility": 0.41488215332031253,
       "optionsSignal": "CALL_HEAVY",
       "institutionalIntent": "NONE",
       "intentEvidence": "",
       "phase": "EARLY_DECLINE",
       "evidence": [
-        "Momentum decelerating: 1W ann. -101% vs 3M ann. +3%",
-        "Breadth narrowing: 13% positive this week vs 37% over 3M",
-        "Rising: ranked #2 now vs #5 over 3M",
-        "Dark pool heavy shorting: 5d avg 77%, 20d avg 68% (↑ increasing week-over-week)",
-        "Call-heavy options flow: P/C ratio 0.20 (bullish positioning), IV 1%"
+        "Momentum decelerating: 1W ann. -142% vs 3M ann. -48%",
+        "Breadth narrowing: 18% positive this week vs 35% over 3M",
+        "Large-cap led: MCW -2.74% vs EW -4.48%",
+        "Rapid ascent: ranked #3 now, was #11 over 3M",
+        "Call-heavy options flow: P/C ratio 0.30 (bullish positioning), IV 41%"
       ]
     },
     {
-      "sector": "Basic Materials",
-      "ticker": "XLB",
-      "perf1W": -5.012821353656199,
-      "perf1WAnnualized": -260.6667103901224,
-      "perf3MAnnualized": 2.196313088827247,
+      "sector": "Consumer Defensive",
+      "ticker": "XLP",
+      "perf1W": -3.251671117086521,
+      "perf1WAnnualized": -169.08689808849908,
+      "perf3MAnnualized": 35.230719573850465,
       "momentumRegime": "DECELERATING",
-      "breadth1W": 0,
-      "breadth3M": 45,
+      "breadth1W": 9.67741935483871,
+      "breadth3M": 70.96774193548387,
       "breadthDirection": "NARROWING",
-      "mcw1W": -5.012821353656199,
-      "ew1W": -5.700699999999999,
-      "sizeSpread": 0.6878786463438002,
-      "sizeLeadership": "LARGE_CAP_LED",
-      "sharesPctChange": 0.0006743981758011647,
-      "priceChange": -5.012821353656199,
+      "mcw1W": -3.251671117086521,
+      "ew1W": -3.7112258064516133,
+      "sizeSpread": 0.45955468936509236,
+      "sizeLeadership": "BROAD_BASED",
+      "sharesPctChange": 0.0072089988347341025,
+      "priceChange": -3.251671117086521,
       "flowPriceSignal": "NEUTRAL",
-      "rank1W": 10,
-      "rank3M": 6,
-      "rankVelocity": -4,
+      "rank1W": 5,
+      "rank3M": 2,
+      "rankVelocity": -3,
+      "rankSignal": "FALLING",
+      "darkPoolShortRatio": 0.5943354429887007,
+      "darkPoolShortRatio5d": 0.6738863833363482,
+      "darkPoolShortRatio20d": 0.6560612178036427,
+      "darkPoolTrend": "STABLE",
+      "darkPoolSignal": "HEAVY_SHORTING",
+      "putCallRatio": 0.9905808477237049,
+      "putCallOIRatio": 0.29242393302021646,
+      "impliedVolatility": 0.3794842582622327,
+      "optionsSignal": "NEUTRAL_OPT",
+      "institutionalIntent": "NONE",
+      "intentEvidence": "",
+      "phase": "EARLY_DECLINE",
+      "evidence": [
+        "Momentum decelerating: 1W ann. -169% vs 3M ann. +35%",
+        "Breadth narrowing: 10% positive this week vs 71% over 3M",
+        "Falling: ranked #5 now vs #2 over 3M",
+        "Dark pool heavy shorting: 5d avg 67%, 20d avg 66%"
+      ]
+    },
+    {
+      "sector": "Consumer Cyclical",
+      "ticker": "XLY",
+      "perf1W": -4.312825262195298,
+      "perf1WAnnualized": -224.2669136341555,
+      "perf3MAnnualized": 7.188274371186023,
+      "momentumRegime": "DECELERATING",
+      "breadth1W": 32.72727272727273,
+      "breadth3M": 60,
+      "breadthDirection": "NARROWING",
+      "mcw1W": -4.312825262195298,
+      "ew1W": -1.9274727272727272,
+      "sizeSpread": -2.3853525349225704,
+      "sizeLeadership": "SMALL_CAP_LED",
+      "sharesPctChange": 0.002330248569513303,
+      "priceChange": -4.312825262195298,
+      "flowPriceSignal": "NEUTRAL",
+      "rank1W": 8,
+      "rank3M": 3,
+      "rankVelocity": -5,
       "rankSignal": "RAPID_DESCENT",
-      "darkPoolShortRatio": 0.6695661039875952,
-      "darkPoolShortRatio5d": 0.5644012955580742,
-      "darkPoolShortRatio20d": 0.6200001841069416,
+      "darkPoolShortRatio": 0.5471947213935381,
+      "darkPoolShortRatio5d": 0.5025016034922583,
+      "darkPoolShortRatio20d": 0.5539042829524935,
       "darkPoolTrend": "DECREASING",
       "darkPoolSignal": "ELEVATED_SHORTING",
-      "putCallRatio": 0.44171779141104295,
-      "putCallOIRatio": 18.203703703703702,
-      "impliedVolatility": 0.006517018229166668,
+      "putCallRatio": 0.375,
+      "putCallOIRatio": 0.13636363636363635,
+      "impliedVolatility": 0.4543755734863281,
+      "optionsSignal": "CALL_HEAVY",
+      "institutionalIntent": "NONE",
+      "intentEvidence": "",
+      "phase": "EARLY_DECLINE",
+      "evidence": [
+        "Momentum decelerating: 1W ann. -224% vs 3M ann. +7%",
+        "Breadth narrowing: 33% positive this week vs 60% over 3M",
+        "Small-cap led: EW -1.93% vs MCW -4.31%",
+        "Rapid descent: ranked #8 now, was #3 over 3M",
+        "Dark pool elevated shorting: 5d avg 50%, 20d avg 55% (↓ declining)",
+        "Call-heavy options flow: P/C ratio 0.38 (bullish positioning), IV 45%"
+      ]
+    },
+    {
+      "sector": "Healthcare",
+      "ticker": "XLV",
+      "perf1W": -3.2186921154457244,
+      "perf1WAnnualized": -167.37199000317767,
+      "perf3MAnnualized": 36.17987191218469,
+      "momentumRegime": "DECELERATING",
+      "breadth1W": 15.254237288135593,
+      "breadth3M": 66.10169491525424,
+      "breadthDirection": "NARROWING",
+      "mcw1W": -3.2186921154457244,
+      "ew1W": -2.939372881355932,
+      "sizeSpread": -0.27931923408979253,
+      "sizeLeadership": "BROAD_BASED",
+      "sharesPctChange": 0.002321548816645992,
+      "priceChange": -3.2186921154457244,
+      "flowPriceSignal": "NEUTRAL",
+      "rank1W": 4,
+      "rank3M": 1,
+      "rankVelocity": -3,
+      "rankSignal": "FALLING",
+      "darkPoolShortRatio": 0.6134077812581288,
+      "darkPoolShortRatio5d": 0.6403182309540881,
+      "darkPoolShortRatio20d": 0.6032574539445898,
+      "darkPoolTrend": "INCREASING",
+      "darkPoolSignal": "HEAVY_SHORTING",
+      "putCallRatio": 3.7222222222222223,
+      "putCallOIRatio": 1.0987841945288754,
+      "impliedVolatility": 0.2820114001028878,
       "optionsSignal": "EXTREME_FEAR",
       "institutionalIntent": "NONE",
       "intentEvidence": "",
       "phase": "EARLY_DECLINE",
       "evidence": [
-        "Momentum decelerating: 1W ann. -261% vs 3M ann. +2%",
-        "Breadth narrowing: 0% positive this week vs 45% over 3M",
-        "Large-cap led: MCW -5.01% vs EW -5.70%",
+        "Momentum decelerating: 1W ann. -167% vs 3M ann. +36%",
+        "Breadth narrowing: 15% positive this week vs 66% over 3M",
+        "Falling: ranked #4 now vs #1 over 3M",
+        "Dark pool heavy shorting: 5d avg 64%, 20d avg 60% (↑ increasing week-over-week)",
+        "Extreme fear in options: P/C ratio 3.72, OI P/C 1.10, IV 28%"
+      ]
+    },
+    {
+      "sector": "Industrials",
+      "ticker": "XLI",
+      "perf1W": -4.232572547991702,
+      "perf1WAnnualized": -220.09377249556852,
+      "perf3MAnnualized": -7.845092293363552,
+      "momentumRegime": "DECELERATING",
+      "breadth1W": 12,
+      "breadth3M": 61.33333333333333,
+      "breadthDirection": "NARROWING",
+      "mcw1W": -4.232572547991702,
+      "ew1W": -4.004173333333331,
+      "sizeSpread": -0.22839921465837065,
+      "sizeLeadership": "BROAD_BASED",
+      "sharesPctChange": 0.0037184436254741374,
+      "priceChange": -4.232572547991702,
+      "flowPriceSignal": "NEUTRAL",
+      "rank1W": 7,
+      "rank3M": 7,
+      "rankVelocity": 0,
+      "rankSignal": "STABLE",
+      "darkPoolShortRatio": 0.5009210752053582,
+      "darkPoolShortRatio5d": 0.5091696704677489,
+      "darkPoolShortRatio20d": 0.5570058514347938,
+      "darkPoolTrend": "DECREASING",
+      "darkPoolSignal": "ELEVATED_SHORTING",
+      "putCallRatio": 5.666666666666667,
+      "putCallOIRatio": 6.196969696969697,
+      "impliedVolatility": 0.34481803286345103,
+      "optionsSignal": "EXTREME_FEAR",
+      "institutionalIntent": "NONE",
+      "intentEvidence": "",
+      "phase": "EARLY_DECLINE",
+      "evidence": [
+        "Momentum decelerating: 1W ann. -220% vs 3M ann. -8%",
+        "Breadth narrowing: 12% positive this week vs 61% over 3M",
+        "Dark pool elevated shorting: 5d avg 51%, 20d avg 56% (↓ declining)",
+        "Extreme fear in options: P/C ratio 5.67, OI P/C 6.20, IV 34%"
+      ]
+    },
+    {
+      "sector": "Real Estate",
+      "ticker": "XLRE",
+      "perf1W": -1.8737783804739394,
+      "perf1WAnnualized": -97.43647578464486,
+      "perf3MAnnualized": 6.328243688888997,
+      "momentumRegime": "DECELERATING",
+      "breadth1W": 10,
+      "breadth3M": 33.33333333333333,
+      "breadthDirection": "NARROWING",
+      "mcw1W": -1.8737783804739394,
+      "ew1W": -2.0919333333333334,
+      "sizeSpread": 0.218154952859394,
+      "sizeLeadership": "BROAD_BASED",
+      "sharesPctChange": 0.0011959271736061638,
+      "priceChange": -1.8737783804739394,
+      "flowPriceSignal": "NEUTRAL",
+      "rank1W": 2,
+      "rank3M": 4,
+      "rankVelocity": 2,
+      "rankSignal": "RISING",
+      "darkPoolShortRatio": 0.7186343671237394,
+      "darkPoolShortRatio5d": 0.7485718597750746,
+      "darkPoolShortRatio20d": 0.6872154775982666,
+      "darkPoolTrend": "INCREASING",
+      "darkPoolSignal": "HEAVY_SHORTING",
+      "putCallRatio": 0.25773195876288657,
+      "putCallOIRatio": 1.5997804342522566,
+      "impliedVolatility": 0.21039607971191404,
+      "optionsSignal": "CALL_HEAVY",
+      "institutionalIntent": "NONE",
+      "intentEvidence": "",
+      "phase": "EARLY_DECLINE",
+      "evidence": [
+        "Momentum decelerating: 1W ann. -97% vs 3M ann. +6%",
+        "Breadth narrowing: 10% positive this week vs 33% over 3M",
+        "Rising: ranked #2 now vs #4 over 3M",
+        "Dark pool heavy shorting: 5d avg 75%, 20d avg 69% (↑ increasing week-over-week)",
+        "Call-heavy options flow: P/C ratio 0.26 (bullish positioning), IV 21%"
+      ]
+    },
+    {
+      "sector": "Utilities",
+      "ticker": "XLU",
+      "perf1W": -5.963610392753619,
+      "perf1WAnnualized": -310.1077404231882,
+      "perf3MAnnualized": 0.7021442831550886,
+      "momentumRegime": "DECELERATING",
+      "breadth1W": 3.3333333333333335,
+      "breadth3M": 63.33333333333333,
+      "breadthDirection": "NARROWING",
+      "mcw1W": -5.963610392753619,
+      "ew1W": -5.616233333333333,
+      "sizeSpread": -0.3473770594202863,
+      "sizeLeadership": "BROAD_BASED",
+      "sharesPctChange": 0.0027857694199624372,
+      "priceChange": -5.963610392753619,
+      "flowPriceSignal": "NEUTRAL",
+      "rank1W": 10,
+      "rank3M": 6,
+      "rankVelocity": -4,
+      "rankSignal": "RAPID_DESCENT",
+      "darkPoolShortRatio": 0.5632956745388579,
+      "darkPoolShortRatio5d": 0.64263443214738,
+      "darkPoolShortRatio20d": 0.61106937184828,
+      "darkPoolTrend": "INCREASING",
+      "darkPoolSignal": "HEAVY_SHORTING",
+      "putCallRatio": 0.2160970231532525,
+      "putCallOIRatio": 0.4820846905537459,
+      "impliedVolatility": 0.24601990966796872,
+      "optionsSignal": "CALL_HEAVY",
+      "institutionalIntent": "NONE",
+      "intentEvidence": "",
+      "phase": "EARLY_DECLINE",
+      "evidence": [
+        "Momentum decelerating: 1W ann. -310% vs 3M ann. +1%",
+        "Breadth narrowing: 3% positive this week vs 63% over 3M",
         "Rapid descent: ranked #10 now, was #6 over 3M",
-        "Dark pool elevated shorting: 5d avg 56%, 20d avg 62% (↓ declining)",
-        "Extreme fear in options: P/C ratio 0.44, OI P/C 18.20, IV 1%"
+        "Dark pool heavy shorting: 5d avg 64%, 20d avg 61% (↑ increasing week-over-week)",
+        "Call-heavy options flow: P/C ratio 0.22 (bullish positioning), IV 25%"
+      ]
+    },
+    {
+      "sector": "Basic Materials",
+      "ticker": "XLB",
+      "perf1W": -5.297322406990159,
+      "perf1WAnnualized": -275.4607651634883,
+      "perf3MAnnualized": 2.5763026549440693,
+      "momentumRegime": "DECELERATING",
+      "breadth1W": 5,
+      "breadth3M": 45,
+      "breadthDirection": "NARROWING",
+      "mcw1W": -5.297322406990159,
+      "ew1W": -6.08,
+      "sizeSpread": 0.7826775930098409,
+      "sizeLeadership": "LARGE_CAP_LED",
+      "sharesPctChange": 0.00044561835833832294,
+      "priceChange": -5.297322406990159,
+      "flowPriceSignal": "NEUTRAL",
+      "rank1W": 9,
+      "rank3M": 5,
+      "rankVelocity": -4,
+      "rankSignal": "RAPID_DESCENT",
+      "darkPoolShortRatio": 0.5555098021175163,
+      "darkPoolShortRatio5d": 0.5462478806239768,
+      "darkPoolShortRatio20d": 0.6135537674457474,
+      "darkPoolTrend": "DECREASING",
+      "darkPoolSignal": "ELEVATED_SHORTING",
+      "putCallRatio": 0.39285714285714285,
+      "putCallOIRatio": 4.872549019607843,
+      "impliedVolatility": 0.6529168823242187,
+      "optionsSignal": "EXTREME_FEAR",
+      "institutionalIntent": "NONE",
+      "intentEvidence": "",
+      "phase": "EARLY_DECLINE",
+      "evidence": [
+        "Momentum decelerating: 1W ann. -275% vs 3M ann. +3%",
+        "Breadth narrowing: 5% positive this week vs 45% over 3M",
+        "Large-cap led: MCW -5.30% vs EW -6.08%",
+        "Rapid descent: ranked #9 now, was #5 over 3M",
+        "Dark pool elevated shorting: 5d avg 55%, 20d avg 61% (↓ declining)",
+        "Extreme fear in options: P/C ratio 0.39, OI P/C 4.87, IV 65%"
+      ]
+    },
+    {
+      "sector": "Energy",
+      "ticker": "XLE",
+      "perf1W": -6.493141941656703,
+      "perf1WAnnualized": -337.6433809661486,
+      "perf3MAnnualized": -35.02988312760632,
+      "momentumRegime": "DECELERATING",
+      "breadth1W": 0,
+      "breadth3M": 9.523809523809524,
+      "breadthDirection": "NARROWING",
+      "mcw1W": -6.493141941656703,
+      "ew1W": -6.880142857142856,
+      "sizeSpread": 0.38700091548615223,
+      "sizeLeadership": "BROAD_BASED",
+      "sharesPctChange": 0.004443751260987049,
+      "priceChange": -6.493141941656703,
+      "flowPriceSignal": "NEUTRAL",
+      "rank1W": 11,
+      "rank3M": 9,
+      "rankVelocity": -2,
+      "rankSignal": "FALLING",
+      "darkPoolShortRatio": 0.6273319644467437,
+      "darkPoolShortRatio5d": 0.6487479189669346,
+      "darkPoolShortRatio20d": 0.5598747472842722,
+      "darkPoolTrend": "INCREASING",
+      "darkPoolSignal": "HEAVY_SHORTING",
+      "putCallRatio": 1.4382470119521913,
+      "putCallOIRatio": 10.043478260869565,
+      "impliedVolatility": 0.34278000976562495,
+      "optionsSignal": "EXTREME_FEAR",
+      "institutionalIntent": "TRUE_DISTRIBUTION",
+      "intentEvidence": "Institutional exit: DP short 65% + decel momentum + panic puts P/C 1.44 + IV 34%",
+      "phase": "CONFIRMED_DOWNTREND",
+      "evidence": [
+        "Momentum decelerating: 1W ann. -338% vs 3M ann. -35%",
+        "Breadth narrowing: 0% positive this week vs 10% over 3M",
+        "Falling: ranked #11 now vs #9 over 3M",
+        "Dark pool heavy shorting: 5d avg 65%, 20d avg 56% (↑ increasing week-over-week)",
+        "Extreme fear in options: P/C ratio 1.44, OI P/C 10.04, IV 34%",
+        "🔍 Intent: Institutional exit: DP short 65% + decel momentum + panic puts P/C 1.44 + IV 34%"
       ]
     }
   ],
@@ -880,101 +883,101 @@
     {
       "etfTicker": "XLE",
       "sector": "Energy",
-      "etfPerf1W": -4.56,
-      "stockAvg1W": -3.75,
-      "divergence": -0.81,
-      "relVolume": 0.24,
-      "volumeSignal": "LOW"
-    },
-    {
-      "etfTicker": "XLK",
-      "sector": "Technology",
-      "etfPerf1W": -3.81,
-      "stockAvg1W": -3.53,
-      "divergence": -0.28,
-      "relVolume": 0.05,
-      "volumeSignal": "LOW"
-    },
-    {
-      "etfTicker": "XLY",
-      "sector": "Consumer Cyclical",
-      "etfPerf1W": -4.53,
-      "stockAvg1W": -5.03,
-      "divergence": 0.5,
-      "relVolume": 0.03,
-      "volumeSignal": "LOW"
-    },
-    {
-      "etfTicker": "XLF",
-      "sector": "Financial",
-      "etfPerf1W": -2.99,
-      "stockAvg1W": -3.02,
-      "divergence": 0.03,
-      "relVolume": 0.02,
-      "volumeSignal": "LOW"
-    },
-    {
-      "etfTicker": "XLV",
-      "sector": "Healthcare",
-      "etfPerf1W": -3.05,
-      "stockAvg1W": -2.86,
-      "divergence": -0.19,
-      "relVolume": 0.02,
-      "volumeSignal": "LOW"
-    },
-    {
-      "etfTicker": "XLP",
-      "sector": "Consumer Defensive",
-      "etfPerf1W": -3.04,
-      "stockAvg1W": -2.39,
-      "divergence": -0.65,
-      "relVolume": 0.02,
-      "volumeSignal": "LOW"
-    },
-    {
-      "etfTicker": "XLI",
-      "sector": "Industrials",
-      "etfPerf1W": -4.9,
-      "stockAvg1W": -4.98,
-      "divergence": 0.08,
-      "relVolume": 0,
-      "volumeSignal": "LOW"
-    },
-    {
-      "etfTicker": "XLB",
-      "sector": "Basic Materials",
-      "etfPerf1W": -5.21,
-      "stockAvg1W": -5.01,
-      "divergence": -0.2,
-      "relVolume": 0,
-      "volumeSignal": "LOW"
+      "etfPerf1W": -6.5,
+      "stockAvg1W": -6.49,
+      "divergence": -0.01,
+      "relVolume": 1.83,
+      "volumeSignal": "HIGH"
     },
     {
       "etfTicker": "XLC",
       "sector": "Communication Services",
-      "etfPerf1W": 0.83,
-      "stockAvg1W": -1.53,
-      "divergence": 2.36,
-      "relVolume": 0,
-      "volumeSignal": "LOW"
+      "etfPerf1W": 2.73,
+      "stockAvg1W": -0.07,
+      "divergence": 2.8,
+      "relVolume": 1.48,
+      "volumeSignal": "NORMAL"
     },
     {
       "etfTicker": "XLRE",
       "sector": "Real Estate",
-      "etfPerf1W": -1.18,
-      "stockAvg1W": -1.94,
-      "divergence": 0.76,
-      "relVolume": 0,
-      "volumeSignal": "LOW"
+      "etfPerf1W": -1.78,
+      "stockAvg1W": -1.87,
+      "divergence": 0.09,
+      "relVolume": 1.2,
+      "volumeSignal": "NORMAL"
+    },
+    {
+      "etfTicker": "XLK",
+      "sector": "Technology",
+      "etfPerf1W": -2.95,
+      "stockAvg1W": -2.74,
+      "divergence": -0.21,
+      "relVolume": 1.13,
+      "volumeSignal": "NORMAL"
+    },
+    {
+      "etfTicker": "XLF",
+      "sector": "Financial",
+      "etfPerf1W": -3.79,
+      "stockAvg1W": -3.76,
+      "divergence": -0.03,
+      "relVolume": 1.09,
+      "volumeSignal": "NORMAL"
+    },
+    {
+      "etfTicker": "XLB",
+      "sector": "Basic Materials",
+      "etfPerf1W": -5.19,
+      "stockAvg1W": -5.3,
+      "divergence": 0.11,
+      "relVolume": 1.02,
+      "volumeSignal": "NORMAL"
     },
     {
       "etfTicker": "XLU",
       "sector": "Utilities",
-      "etfPerf1W": -3.42,
-      "stockAvg1W": -3.5,
-      "divergence": 0.08,
-      "relVolume": 0,
-      "volumeSignal": "LOW"
+      "etfPerf1W": -5.85,
+      "stockAvg1W": -5.96,
+      "divergence": 0.11,
+      "relVolume": 1,
+      "volumeSignal": "NORMAL"
+    },
+    {
+      "etfTicker": "XLV",
+      "sector": "Healthcare",
+      "etfPerf1W": -3.19,
+      "stockAvg1W": -3.22,
+      "divergence": 0.03,
+      "relVolume": 0.99,
+      "volumeSignal": "NORMAL"
+    },
+    {
+      "etfTicker": "XLY",
+      "sector": "Consumer Cyclical",
+      "etfPerf1W": -3.9,
+      "stockAvg1W": -4.31,
+      "divergence": 0.41,
+      "relVolume": 0.95,
+      "volumeSignal": "NORMAL"
+    },
+    {
+      "etfTicker": "XLP",
+      "sector": "Consumer Defensive",
+      "etfPerf1W": -3.61,
+      "stockAvg1W": -3.25,
+      "divergence": -0.36,
+      "relVolume": 0.93,
+      "volumeSignal": "NORMAL"
+    },
+    {
+      "etfTicker": "XLI",
+      "sector": "Industrials",
+      "etfPerf1W": -4.17,
+      "stockAvg1W": -4.23,
+      "divergence": 0.06,
+      "relVolume": 0.91,
+      "volumeSignal": "NORMAL"
     }
   ],
   "assetClassFlows": [
@@ -986,12 +989,12 @@
         "IEF",
         "SHY"
       ],
-      "avgPerf1W": 0.76,
-      "avgPerf1M": 0.53,
-      "avgPerf3M": 0.52,
-      "avgRelVolume": 0.1,
-      "flowScore": 1.48,
-      "signal": "NEUTRAL",
+      "avgPerf1W": 0.92,
+      "avgPerf1M": 0.69,
+      "avgPerf3M": 0.68,
+      "avgRelVolume": 1.11,
+      "flowScore": 3.17,
+      "signal": "INFLOW",
       "trendPhase": "NEUTRAL"
     },
     {
@@ -1003,8 +1006,8 @@
       "avgPerf1W": 0.08,
       "avgPerf1M": 0.01,
       "avgPerf3M": 0.01,
-      "avgRelVolume": 0.21,
-      "flowScore": 0.11,
+      "avgRelVolume": 1.49,
+      "flowScore": 0.18,
       "signal": "NEUTRAL",
       "trendPhase": "NEUTRAL"
     },
@@ -1014,26 +1017,11 @@
       "tickers": [
         "SPY"
       ],
-      "avgPerf1W": -3.34,
-      "avgPerf1M": -7.37,
-      "avgPerf3M": -7.5,
-      "avgRelVolume": 0.21,
-      "flowScore": -11.25,
-      "signal": "OUTFLOW",
-      "trendPhase": "ESTABLISHED_DOWNTREND"
-    },
-    {
-      "assetClass": "Gold",
-      "label": "Gold, Gold Miners",
-      "tickers": [
-        "GLD",
-        "GDX"
-      ],
-      "avgPerf1W": -2.24,
-      "avgPerf1M": -6.04,
-      "avgPerf3M": -13.81,
-      "avgRelVolume": 0.51,
-      "flowScore": -12.34,
+      "avgPerf1W": -3.13,
+      "avgPerf1M": -7.18,
+      "avgPerf3M": -7.31,
+      "avgRelVolume": 1.23,
+      "flowScore": -24.9,
       "signal": "OUTFLOW",
       "trendPhase": "ESTABLISHED_DOWNTREND"
     },
@@ -1044,11 +1032,26 @@
         "EFA",
         "EEM"
       ],
-      "avgPerf1W": -3.64,
-      "avgPerf1M": -6.99,
-      "avgPerf3M": -10.77,
-      "avgRelVolume": 0.02,
-      "flowScore": -12.72,
+      "avgPerf1W": -3.08,
+      "avgPerf1M": -6.79,
+      "avgPerf3M": -10.09,
+      "avgRelVolume": 1.14,
+      "flowScore": -25.24,
+      "signal": "OUTFLOW",
+      "trendPhase": "ESTABLISHED_DOWNTREND"
+    },
+    {
+      "assetClass": "Gold",
+      "label": "Gold, Gold Miners",
+      "tickers": [
+        "GLD",
+        "GDX"
+      ],
+      "avgPerf1W": -3.29,
+      "avgPerf1M": -7.06,
+      "avgPerf3M": -14.74,
+      "avgRelVolume": 0.94,
+      "flowScore": -25.52,
       "signal": "OUTFLOW",
       "trendPhase": "ESTABLISHED_DOWNTREND"
     },
@@ -1059,11 +1062,11 @@
         "DBC",
         "USO"
       ],
-      "avgPerf1W": -4.47,
-      "avgPerf1M": -6.7,
-      "avgPerf3M": -14.57,
-      "avgRelVolume": 0.62,
-      "flowScore": -17.83,
+      "avgPerf1W": -5.23,
+      "avgPerf1M": -7.87,
+      "avgPerf3M": -15.53,
+      "avgRelVolume": 1,
+      "flowScore": -30.66,
       "signal": "OUTFLOW",
       "trendPhase": "ESTABLISHED_DOWNTREND"
     },
@@ -1074,11 +1077,11 @@
         "IBIT",
         "BITO"
       ],
-      "avgPerf1W": -3.8,
-      "avgPerf1M": -37.31,
-      "avgPerf3M": -41.09,
-      "avgRelVolume": 0.51,
-      "flowScore": -46.13,
+      "avgPerf1W": -4.66,
+      "avgPerf1M": -37.86,
+      "avgPerf3M": -41.62,
+      "avgRelVolume": 0.61,
+      "flowScore": -56.79,
       "signal": "OUTFLOW",
       "trendPhase": "ESTABLISHED_DOWNTREND"
     }
@@ -1088,165 +1091,165 @@
       "ticker": "XLK",
       "sector": "Technology",
       "totalAssets": 110050762752,
-      "sharesOutstanding": 713688474.3968872,
-      "sharesPct5Day": 0.00896033497296062,
-      "sharesPct1Month": 0.04066431797679163,
-      "sharesPct3Month": 0.09746306512903548,
+      "sharesOutstanding": 705137199.6668162,
+      "sharesPct5Day": 0.007681842771811402,
+      "sharesPct1Month": 0.03470658396801282,
+      "sharesPct3Month": 0.08431347884216878,
       "sharesPct1Year": 0,
-      "flow5Day": 8489761995.7704315,
-      "flow1Month": 1714671444.0703278,
-      "flow3Month": 3197077320.705475,
-      "flow6Month": 9760406512.503601,
+      "flow5Day": 3243831947.2948303,
+      "flow1Month": 3828213301.443466,
+      "flow3Month": 2242344605.9869843,
+      "flow6Month": 8544174565.889725,
       "flow1Year": 17574088666.42
     },
     {
       "ticker": "XLF",
       "sector": "Financial",
       "totalAssets": 53617238016,
-      "sharesOutstanding": 980743333.0162795,
-      "sharesPct5Day": 0.0026860599284331986,
-      "sharesPct1Month": 0.011927593671881922,
-      "sharesPct3Month": 0.027526028339742555,
+      "sharesOutstanding": 987244301.5282637,
+      "sharesPct5Day": 0.0032652551764738853,
+      "sharesPct1Month": 0.014528415319803777,
+      "sharesPct3Month": 0.03433710125821632,
       "sharesPct1Year": 0,
-      "flow5Day": 1828290978.2841034,
-      "flow1Month": 3362652063.028305,
-      "flow3Month": 4677064616.4692,
-      "flow6Month": 1248025652.6585693,
+      "flow5Day": 2032610971.7314453,
+      "flow1Month": 3983087973.343338,
+      "flow3Month": 5079717574.0366745,
+      "flow6Month": 1592875048.1369553,
       "flow1Year": 511214526.69000244
     },
     {
       "ticker": "XLE",
       "sector": "Energy",
       "totalAssets": 39193612288,
-      "sharesOutstanding": 634303484.18838,
-      "sharesPct5Day": -0.0003087805425845097,
-      "sharesPct1Month": -0.0013572095157434072,
-      "sharesPct3Month": -0.003079248118701305,
+      "sharesOutstanding": 666331388.7793268,
+      "sharesPct5Day": 0.004443751260987049,
+      "sharesPct1Month": 0.019852451357911756,
+      "sharesPct3Month": 0.04725830089672644,
       "sharesPct1Year": 0,
-      "flow5Day": 648756275.3385315,
-      "flow1Month": -6867003325.170868,
-      "flow3Month": 2786915391.206993,
-      "flow6Month": -2365823122.71537,
+      "flow5Day": 2548114357.938637,
+      "flow1Month": -3850430784.9190445,
+      "flow3Month": 3526475334.617775,
+      "flow6Month": -368226049.2435379,
       "flow1Year": 12709415661.099998
     },
     {
       "ticker": "XLV",
       "sector": "Healthcare",
       "totalAssets": 47356424192,
-      "sharesOutstanding": 263618482.47606325,
-      "sharesPct5Day": 0.002269703735440592,
-      "sharesPct1Month": 0.010064363052147257,
-      "sharesPct3Month": 0.023170345736839345,
+      "sharesOutstanding": 263882894.19369218,
+      "sharesPct5Day": 0.002321548816645992,
+      "sharesPct1Month": 0.010296084526930972,
+      "sharesPct3Month": 0.024196594829855138,
       "sharesPct1Year": 0,
-      "flow5Day": 747241407.3688431,
-      "flow1Month": 655470761.1486664,
-      "flow3Month": 864961346.439743,
-      "flow6Month": 1388982447.2118683,
+      "flow5Day": 1512299229.7801208,
+      "flow1Month": 719549194.2291565,
+      "flow3Month": 934390449.0651779,
+      "flow6Month": 1435042008.0783768,
       "flow1Year": 7644712942.230003
     },
     {
       "ticker": "XLY",
       "sector": "Consumer Cyclical",
       "totalAssets": 23077040128,
-      "sharesOutstanding": 201792935.71178734,
-      "sharesPct5Day": 0.0031519617922787482,
-      "sharesPct1Month": 0.014018867463723068,
-      "sharesPct3Month": 0.032439860737098786,
+      "sharesOutstanding": 200199879.65645877,
+      "sharesPct5Day": 0.002330248569513303,
+      "sharesPct1Month": 0.010334976121154173,
+      "sharesPct3Month": 0.024289255434151332,
       "sharesPct1Year": 0,
-      "flow5Day": 1224839175.4614563,
-      "flow1Month": 1918268072.128872,
-      "flow3Month": 1489151342.640442,
-      "flow6Month": 1046128577.7003708,
+      "flow5Day": 900379723.2100067,
+      "flow1Month": 1739324473.2979584,
+      "flow3Month": 1348749227.9544182,
+      "flow6Month": 870821394.1504173,
       "flow1Year": -1267326380.6800003
     },
     {
       "ticker": "XLP",
       "sector": "Consumer Defensive",
       "totalAssets": 16066493440,
-      "sharesOutstanding": 178695289.06684464,
-      "sharesPct5Day": 0.006690890439491218,
-      "sharesPct1Month": 0.0301252377966696,
-      "sharesPct3Month": 0.07119619804219043,
+      "sharesOutstanding": 179956243.72759858,
+      "sharesPct5Day": 0.0072089988347341025,
+      "sharesPct1Month": 0.032516596022471,
+      "sharesPct3Month": 0.07875504218160101,
       "sharesPct1Year": 0,
-      "flow5Day": 313620755.26281357,
-      "flow1Month": 1223876186.835989,
-      "flow3Month": 1764444045.3280811,
-      "flow6Month": 1293314587.5087376,
+      "flow5Day": 579379055.1673508,
+      "flow1Month": 1395568157.505085,
+      "flow3Month": 1846462002.7479362,
+      "flow6Month": 1396830355.2439117,
       "flow1Year": 1371163973.7299995
     },
     {
       "ticker": "XLI",
       "sector": "Industrials",
       "totalAssets": 30358349824,
-      "sharesOutstanding": 186866612.2368583,
-      "sharesPct5Day": 0.004427870212170719,
-      "sharesPct1Month": 0.01978041835935895,
-      "sharesPct3Month": 0.04611648230635623,
+      "sharesOutstanding": 185643917.47080046,
+      "sharesPct5Day": 0.0037184436254741374,
+      "sharesPct1Month": 0.016570649844857285,
+      "sharesPct3Month": 0.039271593686116456,
       "sharesPct1Year": 0,
-      "flow5Day": 1733756020.1286125,
-      "flow1Month": 321420125.2936592,
-      "flow3Month": 1870153202.954708,
-      "flow6Month": 569580895.0711708,
+      "flow5Day": 1266636101.651802,
+      "flow1Month": 519716970.37094116,
+      "flow3Month": 1655395569.5429916,
+      "flow6Month": 373385014.5223961,
       "flow1Year": 4805259859.150002
     },
     {
       "ticker": "XLB",
       "sector": "Basic Materials",
       "totalAssets": 7998436864,
-      "sharesOutstanding": 160772600.28140703,
-      "sharesPct5Day": 0.0006743981758011647,
-      "sharesPct1Month": 0.0029741716116166547,
-      "sharesPct3Month": 0.006785164883389714,
+      "sharesOutstanding": 160417907.4207782,
+      "sharesPct5Day": 0.00044561835833832294,
+      "sharesPct1Month": 0.0019636959772124513,
+      "sharesPct3Month": 0.004564018310241522,
       "sharesPct1Year": 0,
-      "flow5Day": 375405561.62452126,
-      "flow1Month": 45187305.4758749,
-      "flow3Month": 320344477.573349,
-      "flow6Month": 5931643.111186981,
+      "flow5Day": 415206933.6132355,
+      "flow1Month": 53159414.92267132,
+      "flow3Month": 318789105.8754997,
+      "flow6Month": -11740227.72896862,
       "flow1Year": 2640659884.4799995
     },
     {
       "ticker": "XLC",
       "sector": "Communication Services",
       "totalAssets": 22505758720,
-      "sharesOutstanding": 205475748.3794394,
-      "sharesPct5Day": 0.0011992880162220354,
-      "sharesPct1Month": 0.00529847221175196,
-      "sharesPct3Month": 0.012123738854703348,
+      "sharesOutstanding": 202791122.00396466,
+      "sharesPct5Day": -0.00010795810383936502,
+      "sharesPct1Month": -0.0004748413627846992,
+      "sharesPct3Month": -0.0011000800436506196,
       "sharesPct1Year": 0,
-      "flow5Day": -186460304.22535706,
-      "flow1Month": 705871318.9487762,
-      "flow3Month": 592272933.1090508,
-      "flow6Month": -255200486.528965,
+      "flow5Day": -614569917.8376389,
+      "flow1Month": 588126220.0692406,
+      "flow3Month": 777006749.7560196,
+      "flow6Month": -556518763.2519302,
       "flow1Year": -4646983628.919998
     },
     {
       "ticker": "XLRE",
       "sector": "Real Estate",
       "totalAssets": 8250606080,
-      "sharesOutstanding": 190237631.54254094,
-      "sharesPct5Day": 0.00167462695685556,
-      "sharesPct1Month": 0.007410552306399629,
-      "sharesPct3Month": 0.01700252555724997,
+      "sharesOutstanding": 189364380.99609822,
+      "sharesPct5Day": 0.0011959271736061638,
+      "sharesPct1Month": 0.0052835633375613675,
+      "sharesPct3Month": 0.012334164182187878,
       "sharesPct1Year": 0,
-      "flow5Day": 97751541.61768055,
-      "flow1Month": 267119801.36742973,
-      "flow3Month": 607279602.1770515,
-      "flow6Month": 269704007.14388275,
+      "flow5Day": 146933697.09648323,
+      "flow1Month": 232102770.65171623,
+      "flow3Month": 518510492.10221577,
+      "flow6Month": 232900216.16921616,
       "flow1Year": 866670669.4499998
     },
     {
       "ticker": "XLU",
       "sector": "Utilities",
       "totalAssets": 23268374528,
-      "sharesOutstanding": 542639331.3432835,
-      "sharesPct5Day": 0.0003470322619237445,
-      "sharesPct1Month": 0.0015287457343708328,
-      "sharesPct3Month": 0.0034811954032721894,
+      "sharesOutstanding": 556526537.383401,
+      "sharesPct5Day": 0.0027857694199624372,
+      "sharesPct1Month": 0.012374592839713882,
+      "sharesPct3Month": 0.029162249674535047,
       "sharesPct1Year": 0,
-      "flow5Day": 922396929.7773781,
-      "flow1Month": -513003675.01669693,
-      "flow3Month": 1394942357.7831345,
-      "flow6Month": 1410907345.9306755,
+      "flow5Day": 1362255658.0229645,
+      "flow1Month": 128046306.2053833,
+      "flow3Month": 1945190553.9527893,
+      "flow6Month": 1956324554.0653343,
       "flow1Year": 1503126517.1100006
     }
   ],
@@ -1255,78 +1258,78 @@
       "ticker": "XLK",
       "sector": "Technology",
       "totalAssets": 110050762752,
-      "price": 154.2,
-      "date": "2026-12-11"
+      "price": 156.07,
+      "date": "2026-12-12"
     },
     {
       "ticker": "XLF",
       "sector": "Financial",
       "totalAssets": 53617238016,
-      "price": 54.67,
-      "date": "2026-12-11"
+      "price": 54.31,
+      "date": "2026-12-12"
     },
     {
       "ticker": "XLE",
       "sector": "Energy",
       "totalAssets": 39193612288,
-      "price": 61.79,
-      "date": "2026-12-11"
+      "price": 58.82,
+      "date": "2026-12-12"
     },
     {
       "ticker": "XLV",
       "sector": "Healthcare",
       "totalAssets": 47356424192,
-      "price": 179.64,
-      "date": "2026-12-11"
+      "price": 179.46,
+      "date": "2026-12-12"
     },
     {
       "ticker": "XLY",
       "sector": "Consumer Cyclical",
       "totalAssets": 23077040128,
-      "price": 114.36,
-      "date": "2026-12-11"
+      "price": 115.27,
+      "date": "2026-12-12"
     },
     {
       "ticker": "XLP",
       "sector": "Consumer Defensive",
       "totalAssets": 16066493440,
-      "price": 89.91,
-      "date": "2026-12-11"
+      "price": 89.28,
+      "date": "2026-12-12"
     },
     {
       "ticker": "XLI",
       "sector": "Industrials",
       "totalAssets": 30358349824,
-      "price": 162.46,
-      "date": "2026-12-11"
+      "price": 163.53,
+      "date": "2026-12-12"
     },
     {
       "ticker": "XLB",
       "sector": "Basic Materials",
       "totalAssets": 7998436864,
-      "price": 49.75,
-      "date": "2026-12-11"
+      "price": 49.86,
+      "date": "2026-12-12"
     },
     {
       "ticker": "XLC",
       "sector": "Communication Services",
       "totalAssets": 22505758720,
-      "price": 109.53,
-      "date": "2026-12-11"
+      "price": 110.98,
+      "date": "2026-12-12"
     },
     {
       "ticker": "XLRE",
       "sector": "Real Estate",
       "totalAssets": 8250606080,
-      "price": 43.37,
-      "date": "2026-12-11"
+      "price": 43.57,
+      "date": "2026-12-12"
     },
     {
       "ticker": "XLU",
       "sector": "Utilities",
       "totalAssets": 23268374528,
-      "price": 42.88,
-      "date": "2026-12-11"
+      "price": 41.81,
+      "date": "2026-12-12"
     }
   ],
   "nportData": [
@@ -1688,811 +1691,811 @@
       "ticker": "XLB",
       "sector": "Basic Materials",
       "source": "FINRA",
-      "shortVolume": 3520552,
-      "totalVolume": 4940949,
-      "shortRatio": 0.712525468285546,
-      "date": "2026-12-10"
+      "shortVolume": 1513669,
+      "totalVolume": 3682367,
+      "shortRatio": 0.411058702188022,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLC",
       "sector": "Communication Services",
       "source": "FINRA",
-      "shortVolume": 1716101,
-      "totalVolume": 2308031,
-      "shortRatio": 0.7435346405659196,
-      "date": "2026-12-10"
+      "shortVolume": 963771,
+      "totalVolume": 1822602,
+      "shortRatio": 0.5287885122478742,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLE",
       "sector": "Energy",
       "source": "FINRA",
-      "shortVolume": 4074212,
-      "totalVolume": 8129222,
-      "shortRatio": 0.5011810478296693,
-      "date": "2026-12-10"
+      "shortVolume": 9951384,
+      "totalVolume": 17021762,
+      "shortRatio": 0.5846271378955951,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLF",
       "sector": "Financial",
       "source": "FINRA",
-      "shortVolume": 8560959,
-      "totalVolume": 15359264,
-      "shortRatio": 0.5573808093929501,
-      "date": "2026-12-10"
+      "shortVolume": 9134911,
+      "totalVolume": 13334701,
+      "shortRatio": 0.6850480561956357,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLI",
       "sector": "Industrials",
       "source": "FINRA",
-      "shortVolume": 2840382,
-      "totalVolume": 4248658,
-      "shortRatio": 0.6685362766313504,
-      "date": "2026-12-10"
+      "shortVolume": 982992,
+      "totalVolume": 2020878,
+      "shortRatio": 0.4864182795794699,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLK",
       "sector": "Technology",
       "source": "FINRA",
-      "shortVolume": 2999574,
-      "totalVolume": 5069509,
-      "shortRatio": 0.5916892543242354,
-      "date": "2026-12-10"
+      "shortVolume": 1311472,
+      "totalVolume": 4006757,
+      "shortRatio": 0.32731508299604894,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLP",
       "sector": "Consumer Defensive",
       "source": "FINRA",
-      "shortVolume": 6334957,
-      "totalVolume": 8272328,
-      "shortRatio": 0.7658009933842082,
-      "date": "2026-12-10"
+      "shortVolume": 2545259,
+      "totalVolume": 4579299,
+      "shortRatio": 0.5558184778936689,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLRE",
       "sector": "Real Estate",
       "source": "FINRA",
-      "shortVolume": 969675,
-      "totalVolume": 1339161,
-      "shortRatio": 0.7240914273937189,
-      "date": "2026-12-10"
+      "shortVolume": 2634620,
+      "totalVolume": 3787877,
+      "shortRatio": 0.6955400082948839,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLU",
       "sector": "Utilities",
       "source": "FINRA",
-      "shortVolume": 5162154,
-      "totalVolume": 7546483,
-      "shortRatio": 0.6840476550467284,
-      "date": "2026-12-10"
+      "shortVolume": 4798061,
+      "totalVolume": 9361506,
+      "shortRatio": 0.5125308897948685,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLV",
       "sector": "Healthcare",
       "source": "FINRA",
-      "shortVolume": 1693183,
-      "totalVolume": 2813050,
-      "shortRatio": 0.6019029167629442,
-      "date": "2026-12-10"
+      "shortVolume": 1713324,
+      "totalVolume": 2832355,
+      "shortRatio": 0.6049114606043381,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLY",
       "sector": "Consumer Cyclical",
       "source": "FINRA",
-      "shortVolume": 1490520,
-      "totalVolume": 2647248,
-      "shortRatio": 0.5630450943772551,
-      "date": "2026-12-10"
+      "shortVolume": 1055390,
+      "totalVolume": 2153036,
+      "shortRatio": 0.4901868802936876,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLB",
       "sector": "Basic Materials",
       "source": "NYSE_ARCA",
-      "shortVolume": 3734327,
-      "totalVolume": 5892397,
-      "shortRatio": 0.6337534623006562,
-      "date": "2026-12-10"
+      "shortVolume": 2551162,
+      "totalVolume": 3641361,
+      "shortRatio": 0.7006067236947944,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLC",
       "sector": "Communication Services",
       "source": "NYSE_ARCA",
-      "shortVolume": 808005,
-      "totalVolume": 1261417,
-      "shortRatio": 0.6405534410904562,
-      "date": "2026-12-10"
+      "shortVolume": 1724003,
+      "totalVolume": 2267085,
+      "shortRatio": 0.7604492112117544,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLE",
       "sector": "Energy",
       "source": "NYSE_ARCA",
-      "shortVolume": 5956077,
-      "totalVolume": 9542598,
-      "shortRatio": 0.6241567547957065,
-      "date": "2026-12-10"
+      "shortVolume": 11259549,
+      "totalVolume": 16762221,
+      "shortRatio": 0.6717217843625853,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLF",
       "sector": "Financial",
       "source": "NYSE_ARCA",
-      "shortVolume": 8294212,
-      "totalVolume": 13212204,
-      "shortRatio": 0.6277689929704385,
-      "date": "2026-12-10"
+      "shortVolume": 5959225,
+      "totalVolume": 9186541,
+      "shortRatio": 0.6486908402194036,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLI",
       "sector": "Industrials",
       "source": "NYSE_ARCA",
-      "shortVolume": 1726803,
-      "totalVolume": 2687044,
-      "shortRatio": 0.6426403884714951,
-      "date": "2026-12-10"
+      "shortVolume": 837833,
+      "totalVolume": 1613797,
+      "shortRatio": 0.5191687678190008,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLK",
       "sector": "Technology",
       "source": "NYSE_ARCA",
-      "shortVolume": 2074404,
-      "totalVolume": 3719194,
-      "shortRatio": 0.5577563310760342,
-      "date": "2026-12-10"
+      "shortVolume": 1070951,
+      "totalVolume": 2341943,
+      "shortRatio": 0.45729165910528136,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLP",
       "sector": "Consumer Defensive",
       "source": "NYSE_ARCA",
-      "shortVolume": 3357060,
-      "totalVolume": 5014899,
-      "shortRatio": 0.6694172704176096,
-      "date": "2026-12-10"
+      "shortVolume": 2407626,
+      "totalVolume": 3740154,
+      "shortRatio": 0.643723761107163,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLRE",
       "sector": "Real Estate",
       "source": "NYSE_ARCA",
-      "shortVolume": 1410609,
-      "totalVolume": 1786972,
-      "shortRatio": 0.7893850603143194,
-      "date": "2026-12-10"
+      "shortVolume": 1283117,
+      "totalVolume": 1669836,
+      "shortRatio": 0.7684089934580401,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLU",
       "sector": "Utilities",
       "source": "NYSE_ARCA",
-      "shortVolume": 4575139,
-      "totalVolume": 7711501,
-      "shortRatio": 0.5932877399613902,
-      "date": "2026-12-10"
+      "shortVolume": 4455975,
+      "totalVolume": 7057733,
+      "shortRatio": 0.6313606649613976,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLV",
       "sector": "Healthcare",
       "source": "NYSE_ARCA",
-      "shortVolume": 1513774,
-      "totalVolume": 2546909,
-      "shortRatio": 0.594357317045878,
-      "date": "2026-12-10"
+      "shortVolume": 1497580,
+      "totalVolume": 2404006,
+      "shortRatio": 0.6229518561933706,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLY",
       "sector": "Consumer Cyclical",
       "source": "NYSE_ARCA",
-      "shortVolume": 1384951,
-      "totalVolume": 2418489,
-      "shortRatio": 0.5726513537998312,
-      "date": "2026-12-10"
+      "shortVolume": 1198163,
+      "totalVolume": 1960415,
+      "shortRatio": 0.6111782454225253,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLB",
       "sector": "Basic Materials",
       "source": "NASDAQ",
-      "shortVolume": 1701,
-      "totalVolume": 4389,
-      "shortRatio": 0.3875598086124402,
-      "date": "2026-12-10"
+      "shortVolume": 10625,
+      "totalVolume": 12697,
+      "shortRatio": 0.8368118453177916,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLC",
       "sector": "Communication Services",
       "source": "NASDAQ",
-      "shortVolume": 979,
-      "totalVolume": 1620,
-      "shortRatio": 0.604320987654321,
-      "date": "2026-12-10"
+      "shortVolume": 1905,
+      "totalVolume": 2474,
+      "shortRatio": 0.7700080840743735,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLE",
       "sector": "Energy",
       "source": "NASDAQ",
-      "shortVolume": 10056,
-      "totalVolume": 54249,
-      "shortRatio": 0.18536747221146935,
-      "date": "2026-12-10"
+      "shortVolume": 34881,
+      "totalVolume": 82957,
+      "shortRatio": 0.4204708463420808,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLF",
       "sector": "Financial",
       "source": "NASDAQ",
-      "shortVolume": 26020,
-      "totalVolume": 33129,
-      "shortRatio": 0.7854145914455612,
-      "date": "2026-12-10"
+      "shortVolume": 18901,
+      "totalVolume": 32193,
+      "shortRatio": 0.5871152113813563,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLI",
       "sector": "Industrials",
       "source": "NASDAQ",
-      "shortVolume": 4498,
-      "totalVolume": 8072,
-      "shortRatio": 0.5572348860257681,
-      "date": "2026-12-10"
+      "shortVolume": 4043,
+      "totalVolume": 8350,
+      "shortRatio": 0.48419161676646705,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLK",
       "sector": "Technology",
       "source": "NASDAQ",
-      "shortVolume": 7519,
-      "totalVolume": 13340,
-      "shortRatio": 0.5636431784107946,
-      "date": "2026-12-10"
+      "shortVolume": 2380,
+      "totalVolume": 6440,
+      "shortRatio": 0.3695652173913043,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLP",
       "sector": "Consumer Defensive",
       "source": "NASDAQ",
-      "shortVolume": 19938,
-      "totalVolume": 34164,
-      "shortRatio": 0.5835967685282754,
-      "date": "2026-12-10"
+      "shortVolume": 9265,
+      "totalVolume": 29620,
+      "shortRatio": 0.31279540850776505,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLRE",
       "sector": "Real Estate",
       "source": "NASDAQ",
-      "shortVolume": 12116,
-      "totalVolume": 19564,
-      "shortRatio": 0.6193007564915151,
-      "date": "2026-12-10"
+      "shortVolume": 21859,
+      "totalVolume": 24346,
+      "shortRatio": 0.8978476957200362,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLU",
       "sector": "Utilities",
       "source": "NASDAQ",
-      "shortVolume": 10157,
-      "totalVolume": 34964,
-      "shortRatio": 0.2904987987644434,
-      "date": "2026-12-10"
+      "shortVolume": 25782,
+      "totalVolume": 54912,
+      "shortRatio": 0.46951486013986016,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLV",
       "sector": "Healthcare",
       "source": "NASDAQ",
-      "shortVolume": 19609,
-      "totalVolume": 24487,
-      "shortRatio": 0.8007922571160208,
-      "date": "2026-12-10"
+      "shortVolume": 12687,
+      "totalVolume": 18856,
+      "shortRatio": 0.6728362324989393,
+      "date": "2026-12-11"
     },
     {
       "ticker": "XLY",
       "sector": "Consumer Cyclical",
       "source": "NASDAQ",
-      "shortVolume": 4621,
-      "totalVolume": 7219,
-      "shortRatio": 0.6401163596065937,
-      "date": "2026-12-10"
+      "shortVolume": 1982,
+      "totalVolume": 8546,
+      "shortRatio": 0.23192136672127311,
+      "date": "2026-12-11"
     }
   ],
   "darkPoolAggregates": [
     {
       "ticker": "XLK",
       "sector": "Technology",
-      "date": "2026-12-10",
-      "finraRatio": 0.5916892543242354,
-      "arcaRatio": 0.5577563310760342,
-      "nasdaqRatio": 0.5636431784107946,
-      "combinedShortRatio": 0.5773088134197936,
-      "combinedShortVolume": 5081497,
-      "combinedTotalVolume": 8802043,
-      "sourcesAgree": true,
-      "maxDivergence": 0.033932923248201186
+      "date": "2026-12-11",
+      "finraRatio": 0.32731508299604894,
+      "arcaRatio": 0.45729165910528136,
+      "nasdaqRatio": 0.3695652173913043,
+      "combinedShortRatio": 0.3752557772134052,
+      "combinedShortVolume": 2384803,
+      "combinedTotalVolume": 6355140,
+      "sourcesAgree": false,
+      "maxDivergence": 0.1299765761092324
     },
     {
       "ticker": "XLF",
       "sector": "Financial",
-      "date": "2026-12-10",
-      "finraRatio": 0.5573808093929501,
-      "arcaRatio": 0.6277689929704385,
-      "nasdaqRatio": 0.7854145914455612,
-      "combinedShortRatio": 0.5901565751826533,
-      "combinedShortVolume": 16881191,
-      "combinedTotalVolume": 28604597,
-      "sourcesAgree": false,
-      "maxDivergence": 0.22803378205261116
+      "date": "2026-12-11",
+      "finraRatio": 0.6850480561956357,
+      "arcaRatio": 0.6486908402194036,
+      "nasdaqRatio": 0.5871152113813563,
+      "combinedShortRatio": 0.6700991223731552,
+      "combinedShortVolume": 15113037,
+      "combinedTotalVolume": 22553435,
+      "sourcesAgree": true,
+      "maxDivergence": 0.09793284481427944
     },
     {
       "ticker": "XLE",
       "sector": "Energy",
-      "date": "2026-12-10",
-      "finraRatio": 0.5011810478296693,
-      "arcaRatio": 0.6241567547957065,
-      "nasdaqRatio": 0.18536747221146935,
-      "combinedShortRatio": 0.5664168970570971,
-      "combinedShortVolume": 10040345,
-      "combinedTotalVolume": 17726069,
+      "date": "2026-12-11",
+      "finraRatio": 0.5846271378955951,
+      "arcaRatio": 0.6717217843625853,
+      "nasdaqRatio": 0.4204708463420808,
+      "combinedShortRatio": 0.6273319644467437,
+      "combinedShortVolume": 21245814,
+      "combinedTotalVolume": 33866940,
       "sourcesAgree": false,
-      "maxDivergence": 0.4387892825842372
+      "maxDivergence": 0.2512509380205045
     },
     {
       "ticker": "XLV",
       "sector": "Healthcare",
-      "date": "2026-12-10",
-      "finraRatio": 0.6019029167629442,
-      "arcaRatio": 0.594357317045878,
-      "nasdaqRatio": 0.8007922571160208,
-      "combinedShortRatio": 0.5992382503232458,
-      "combinedShortVolume": 3226566,
-      "combinedTotalVolume": 5384446,
-      "sourcesAgree": false,
-      "maxDivergence": 0.20643494007014274
+      "date": "2026-12-11",
+      "finraRatio": 0.6049114606043381,
+      "arcaRatio": 0.6229518561933706,
+      "nasdaqRatio": 0.6728362324989393,
+      "combinedShortRatio": 0.6134077812581288,
+      "combinedShortVolume": 3223591,
+      "combinedTotalVolume": 5255217,
+      "sourcesAgree": true,
+      "maxDivergence": 0.06792477189460122
     },
     {
       "ticker": "XLY",
       "sector": "Consumer Cyclical",
-      "date": "2026-12-10",
-      "finraRatio": 0.5630450943772551,
-      "arcaRatio": 0.5726513537998312,
-      "nasdaqRatio": 0.6401163596065937,
-      "combinedShortRatio": 0.5677344727610489,
-      "combinedShortVolume": 2880092,
-      "combinedTotalVolume": 5072956,
-      "sourcesAgree": true,
-      "maxDivergence": 0.0770712652293386
+      "date": "2026-12-11",
+      "finraRatio": 0.4901868802936876,
+      "arcaRatio": 0.6111782454225253,
+      "nasdaqRatio": 0.23192136672127311,
+      "combinedShortRatio": 0.5471947213935381,
+      "combinedShortVolume": 2255535,
+      "combinedTotalVolume": 4121997,
+      "sourcesAgree": false,
+      "maxDivergence": 0.3792568787012522
     },
     {
       "ticker": "XLP",
       "sector": "Consumer Defensive",
-      "date": "2026-12-10",
-      "finraRatio": 0.7658009933842082,
-      "arcaRatio": 0.6694172704176096,
-      "nasdaqRatio": 0.5835967685282754,
-      "combinedShortRatio": 0.7290496165152723,
-      "combinedShortVolume": 9711955,
-      "combinedTotalVolume": 13321391,
+      "date": "2026-12-11",
+      "finraRatio": 0.5558184778936689,
+      "arcaRatio": 0.643723761107163,
+      "nasdaqRatio": 0.31279540850776505,
+      "combinedShortRatio": 0.5943354429887007,
+      "combinedShortVolume": 4962150,
+      "combinedTotalVolume": 8349073,
       "sourcesAgree": false,
-      "maxDivergence": 0.1822042248559328
+      "maxDivergence": 0.33092835259939796
     },
     {
       "ticker": "XLI",
       "sector": "Industrials",
-      "date": "2026-12-10",
-      "finraRatio": 0.6685362766313504,
-      "arcaRatio": 0.6426403884714951,
-      "nasdaqRatio": 0.5572348860257681,
-      "combinedShortRatio": 0.6583859152097981,
-      "combinedShortVolume": 4571683,
-      "combinedTotalVolume": 6943774,
-      "sourcesAgree": false,
-      "maxDivergence": 0.1113013906055823
+      "date": "2026-12-11",
+      "finraRatio": 0.4864182795794699,
+      "arcaRatio": 0.5191687678190008,
+      "nasdaqRatio": 0.48419161676646705,
+      "combinedShortRatio": 0.5009210752053582,
+      "combinedShortVolume": 1824868,
+      "combinedTotalVolume": 3643025,
+      "sourcesAgree": true,
+      "maxDivergence": 0.03497715105253374
     },
     {
       "ticker": "XLB",
       "sector": "Basic Materials",
-      "date": "2026-12-10",
-      "finraRatio": 0.712525468285546,
-      "arcaRatio": 0.6337534623006562,
-      "nasdaqRatio": 0.3875598086124402,
-      "combinedShortRatio": 0.6695661039875952,
-      "combinedShortVolume": 7256580,
-      "combinedTotalVolume": 10837735,
+      "date": "2026-12-11",
+      "finraRatio": 0.411058702188022,
+      "arcaRatio": 0.7006067236947944,
+      "nasdaqRatio": 0.8368118453177916,
+      "combinedShortRatio": 0.5555098021175163,
+      "combinedShortVolume": 4075456,
+      "combinedTotalVolume": 7336425,
       "sourcesAgree": false,
-      "maxDivergence": 0.32496565967310576
+      "maxDivergence": 0.42575314312976964
     },
     {
       "ticker": "XLC",
       "sector": "Communication Services",
-      "date": "2026-12-10",
-      "finraRatio": 0.7435346405659196,
-      "arcaRatio": 0.6405534410904562,
-      "nasdaqRatio": 0.604320987654321,
-      "combinedShortRatio": 0.7070951883302138,
-      "combinedShortVolume": 2525085,
-      "combinedTotalVolume": 3571068,
+      "date": "2026-12-11",
+      "finraRatio": 0.5287885122478742,
+      "arcaRatio": 0.7604492112117544,
+      "nasdaqRatio": 0.7700080840743735,
+      "combinedShortRatio": 0.6572759478427168,
+      "combinedShortVolume": 2689679,
+      "combinedTotalVolume": 4092161,
       "sourcesAgree": false,
-      "maxDivergence": 0.1392136529115986
+      "maxDivergence": 0.24121957182649933
     },
     {
       "ticker": "XLRE",
       "sector": "Real Estate",
-      "date": "2026-12-10",
-      "finraRatio": 0.7240914273937189,
-      "arcaRatio": 0.7893850603143194,
-      "nasdaqRatio": 0.6193007564915151,
-      "combinedShortRatio": 0.7605309729449466,
-      "combinedShortVolume": 2392400,
-      "combinedTotalVolume": 3145697,
+      "date": "2026-12-11",
+      "finraRatio": 0.6955400082948839,
+      "arcaRatio": 0.7684089934580401,
+      "nasdaqRatio": 0.8978476957200362,
+      "combinedShortRatio": 0.7186343671237394,
+      "combinedShortVolume": 3939596,
+      "combinedTotalVolume": 5482059,
       "sourcesAgree": false,
-      "maxDivergence": 0.17008430382280437
+      "maxDivergence": 0.20230768742515226
     },
     {
       "ticker": "XLU",
       "sector": "Utilities",
-      "date": "2026-12-10",
-      "finraRatio": 0.6840476550467284,
-      "arcaRatio": 0.5932877399613902,
-      "nasdaqRatio": 0.2904987987644434,
-      "combinedShortRatio": 0.6373820142460433,
-      "combinedShortVolume": 9747450,
-      "combinedTotalVolume": 15292948,
+      "date": "2026-12-11",
+      "finraRatio": 0.5125308897948685,
+      "arcaRatio": 0.6313606649613976,
+      "nasdaqRatio": 0.46951486013986016,
+      "combinedShortRatio": 0.5632956745388579,
+      "combinedShortVolume": 9279818,
+      "combinedTotalVolume": 16474151,
       "sourcesAgree": false,
-      "maxDivergence": 0.393548856282285
+      "maxDivergence": 0.1618458048215375
     }
   ],
   "darkPoolTrends": [
     {
       "ticker": "XLK",
       "sector": "Technology",
-      "shortRatio1d": 0.5773088134197936,
-      "shortRatio5d": 0.43664353749658125,
-      "shortRatio20d": 0.4391757568359457,
+      "shortRatio1d": 0.3752557772134052,
+      "shortRatio5d": 0.42613619635466937,
+      "shortRatio20d": 0.4351598191453102,
       "trend": "STABLE",
-      "trendStrength": -0.0025322193393644277,
+      "trendStrength": -0.00902362279064084,
       "daysOfData": 25,
-      "sourcesAgree": true,
-      "maxDivergence": 0.033932923248201186
+      "sourcesAgree": false,
+      "maxDivergence": 0.1299765761092324
     },
     {
       "ticker": "XLF",
       "sector": "Financial",
-      "shortRatio1d": 0.5901565751826533,
-      "shortRatio5d": 0.5713728694416549,
-      "shortRatio20d": 0.5955087378422774,
+      "shortRatio1d": 0.6700991223731552,
+      "shortRatio5d": 0.5834832139665729,
+      "shortRatio20d": 0.5938564348686493,
       "trend": "STABLE",
-      "trendStrength": -0.02413586840062254,
+      "trendStrength": -0.010373220902076374,
       "daysOfData": 25,
-      "sourcesAgree": false,
-      "maxDivergence": 0.22803378205261116
+      "sourcesAgree": true,
+      "maxDivergence": 0.09793284481427944
     },
     {
       "ticker": "XLE",
       "sector": "Energy",
-      "shortRatio1d": 0.5664168970570971,
-      "shortRatio5d": 0.6582075234782359,
-      "shortRatio20d": 0.5606768009995857,
+      "shortRatio1d": 0.6273319644467437,
+      "shortRatio5d": 0.6487479189669346,
+      "shortRatio20d": 0.5598747472842722,
       "trend": "INCREASING",
-      "trendStrength": 0.09753072247865013,
+      "trendStrength": 0.0888731716826624,
       "daysOfData": 25,
       "sourcesAgree": false,
-      "maxDivergence": 0.4387892825842372
+      "maxDivergence": 0.2512509380205045
     },
     {
       "ticker": "XLV",
       "sector": "Healthcare",
-      "shortRatio1d": 0.5992382503232458,
-      "shortRatio5d": 0.6799952119790498,
-      "shortRatio20d": 0.6038356178691464,
+      "shortRatio1d": 0.6134077812581288,
+      "shortRatio5d": 0.6403182309540881,
+      "shortRatio20d": 0.6032574539445898,
       "trend": "INCREASING",
-      "trendStrength": 0.07615959410990336,
+      "trendStrength": 0.03706077700949828,
       "daysOfData": 25,
-      "sourcesAgree": false,
-      "maxDivergence": 0.20643494007014274
+      "sourcesAgree": true,
+      "maxDivergence": 0.06792477189460122
     },
     {
       "ticker": "XLY",
       "sector": "Consumer Cyclical",
-      "shortRatio1d": 0.5677344727610489,
-      "shortRatio5d": 0.5024833714491453,
-      "shortRatio20d": 0.5561070952385173,
+      "shortRatio1d": 0.5471947213935381,
+      "shortRatio5d": 0.5025016034922583,
+      "shortRatio20d": 0.5539042829524935,
       "trend": "DECREASING",
-      "trendStrength": -0.05362372378937197,
+      "trendStrength": -0.051402679460235245,
       "daysOfData": 25,
-      "sourcesAgree": true,
-      "maxDivergence": 0.0770712652293386
+      "sourcesAgree": false,
+      "maxDivergence": 0.3792568787012522
     },
     {
       "ticker": "XLP",
       "sector": "Consumer Defensive",
-      "shortRatio1d": 0.7290496165152723,
-      "shortRatio5d": 0.6892914499500359,
-      "shortRatio20d": 0.649511916555524,
-      "trend": "INCREASING",
-      "trendStrength": 0.0397795333945119,
+      "shortRatio1d": 0.5943354429887007,
+      "shortRatio5d": 0.6738863833363482,
+      "shortRatio20d": 0.6560612178036427,
+      "trend": "STABLE",
+      "trendStrength": 0.017825165532705523,
       "daysOfData": 25,
       "sourcesAgree": false,
-      "maxDivergence": 0.1822042248559328
+      "maxDivergence": 0.33092835259939796
     },
     {
       "ticker": "XLI",
       "sector": "Industrials",
-      "shortRatio1d": 0.6583859152097981,
-      "shortRatio5d": 0.49508251648581664,
-      "shortRatio20d": 0.5640831769552016,
+      "shortRatio1d": 0.5009210752053582,
+      "shortRatio5d": 0.5091696704677489,
+      "shortRatio20d": 0.5570058514347938,
       "trend": "DECREASING",
-      "trendStrength": -0.06900066046938497,
+      "trendStrength": -0.047836180967044895,
       "daysOfData": 25,
-      "sourcesAgree": false,
-      "maxDivergence": 0.1113013906055823
+      "sourcesAgree": true,
+      "maxDivergence": 0.03497715105253374
     },
     {
       "ticker": "XLB",
       "sector": "Basic Materials",
-      "shortRatio1d": 0.6695661039875952,
-      "shortRatio5d": 0.5644012955580742,
-      "shortRatio20d": 0.6200001841069416,
+      "shortRatio1d": 0.5555098021175163,
+      "shortRatio5d": 0.5462478806239768,
+      "shortRatio20d": 0.6135537674457474,
       "trend": "DECREASING",
-      "trendStrength": -0.05559888854886741,
+      "trendStrength": -0.06730588682177063,
       "daysOfData": 25,
       "sourcesAgree": false,
-      "maxDivergence": 0.32496565967310576
+      "maxDivergence": 0.42575314312976964
     },
     {
       "ticker": "XLC",
       "sector": "Communication Services",
-      "shortRatio1d": 0.7070951883302138,
-      "shortRatio5d": 0.6616455169471636,
-      "shortRatio20d": 0.5681123142441715,
+      "shortRatio1d": 0.6572759478427168,
+      "shortRatio5d": 0.6768840151270119,
+      "shortRatio20d": 0.5771998374952454,
       "trend": "INCREASING",
-      "trendStrength": 0.09353320270299204,
+      "trendStrength": 0.09968417763176651,
       "daysOfData": 25,
       "sourcesAgree": false,
-      "maxDivergence": 0.1392136529115986
+      "maxDivergence": 0.24121957182649933
     },
     {
       "ticker": "XLRE",
       "sector": "Real Estate",
-      "shortRatio1d": 0.7605309729449466,
-      "shortRatio5d": 0.7663743851633271,
-      "shortRatio20d": 0.677672094342711,
+      "shortRatio1d": 0.7186343671237394,
+      "shortRatio5d": 0.7485718597750746,
+      "shortRatio20d": 0.6872154775982666,
       "trend": "INCREASING",
-      "trendStrength": 0.08870229082061609,
+      "trendStrength": 0.061356382176807944,
       "daysOfData": 25,
       "sourcesAgree": false,
-      "maxDivergence": 0.17008430382280437
+      "maxDivergence": 0.20230768742515226
     },
     {
       "ticker": "XLU",
       "sector": "Utilities",
-      "shortRatio1d": 0.6373820142460433,
-      "shortRatio5d": 0.6531463999137055,
-      "shortRatio20d": 0.6150190394202257,
+      "shortRatio1d": 0.5632956745388579,
+      "shortRatio5d": 0.64263443214738,
+      "shortRatio20d": 0.61106937184828,
       "trend": "INCREASING",
-      "trendStrength": 0.038127360493479756,
+      "trendStrength": 0.0315650602991,
       "daysOfData": 25,
       "sourcesAgree": false,
-      "maxDivergence": 0.393548856282285
+      "maxDivergence": 0.1618458048215375
     }
   ],
   "optionsData": [
     {
       "ticker": "XLK",
       "sector": "Technology",
-      "putVolume": 372,
-      "callVolume": 403,
-      "putCallRatio": 0.9230769230769231,
-      "putOpenInterest": 516,
-      "callOpenInterest": 594,
-      "putCallOIRatio": 0.8686868686868687,
-      "impliedVolatility": 0.007131914062499999,
-      "date": "2026-12-11"
+      "putVolume": 99,
+      "callVolume": 334,
+      "putCallRatio": 0.2964071856287425,
+      "putOpenInterest": 647,
+      "callOpenInterest": 723,
+      "putCallOIRatio": 0.8948824343015215,
+      "impliedVolatility": 0.41488215332031253,
+      "date": "2026-12-12"
     },
     {
       "ticker": "XLF",
       "sector": "Financial",
-      "putVolume": 1222,
-      "callVolume": 98,
-      "putCallRatio": 12.46938775510204,
+      "putVolume": 1195,
+      "callVolume": 732,
+      "putCallRatio": 1.6325136612021858,
       "putOpenInterest": 2958,
-      "callOpenInterest": 2820,
-      "putCallOIRatio": 1.048936170212766,
-      "impliedVolatility": 0.22479377485795451,
-      "date": "2026-12-11"
+      "callOpenInterest": 2883,
+      "putCallOIRatio": 1.0260145681581685,
+      "impliedVolatility": 0.24073024902343748,
+      "date": "2026-12-12"
     },
     {
       "ticker": "XLE",
       "sector": "Energy",
-      "putVolume": 60,
-      "callVolume": 103,
-      "putCallRatio": 0.5825242718446602,
-      "putOpenInterest": 2513,
-      "callOpenInterest": 225,
-      "putCallOIRatio": 11.168888888888889,
-      "impliedVolatility": 0.31453627365112297,
-      "date": "2026-12-11"
+      "putVolume": 361,
+      "callVolume": 251,
+      "putCallRatio": 1.4382470119521913,
+      "putOpenInterest": 2541,
+      "callOpenInterest": 253,
+      "putCallOIRatio": 10.043478260869565,
+      "impliedVolatility": 0.34278000976562495,
+      "date": "2026-12-12"
     },
     {
       "ticker": "XLV",
       "sector": "Healthcare",
-      "putVolume": 736,
-      "callVolume": 62,
-      "putCallRatio": 11.870967741935484,
-      "putOpenInterest": 282,
+      "putVolume": 335,
+      "callVolume": 90,
+      "putCallRatio": 3.7222222222222223,
+      "putOpenInterest": 723,
       "callOpenInterest": 658,
-      "putCallOIRatio": 0.42857142857142855,
-      "impliedVolatility": 0.009123158854166665,
-      "date": "2026-12-11"
+      "putCallOIRatio": 1.0987841945288754,
+      "impliedVolatility": 0.2820114001028878,
+      "date": "2026-12-12"
     },
     {
       "ticker": "XLY",
       "sector": "Consumer Cyclical",
       "putVolume": 3,
-      "callVolume": 6,
-      "putCallRatio": 0.5,
+      "callVolume": 8,
+      "putCallRatio": 0.375,
       "putOpenInterest": 3,
-      "callOpenInterest": 21,
-      "putCallOIRatio": 0.14285714285714285,
-      "impliedVolatility": 0,
-      "date": "2026-12-11"
+      "callOpenInterest": 22,
+      "putCallOIRatio": 0.13636363636363635,
+      "impliedVolatility": 0.4543755734863281,
+      "date": "2026-12-12"
     },
     {
       "ticker": "XLP",
       "sector": "Consumer Defensive",
-      "putVolume": 535,
-      "callVolume": 885,
-      "putCallRatio": 0.6045197740112994,
-      "putOpenInterest": 1426,
+      "putVolume": 631,
+      "callVolume": 637,
+      "putCallRatio": 0.9905808477237049,
+      "putOpenInterest": 1432,
       "callOpenInterest": 4897,
-      "putCallOIRatio": 0.2911986930773943,
-      "impliedVolatility": 0.006665586825284092,
-      "date": "2026-12-11"
+      "putCallOIRatio": 0.29242393302021646,
+      "impliedVolatility": 0.3794842582622327,
+      "date": "2026-12-12"
     },
     {
       "ticker": "XLI",
       "sector": "Industrials",
-      "putVolume": 235,
-      "callVolume": 7,
-      "putCallRatio": 33.57142857142857,
+      "putVolume": 119,
+      "callVolume": 21,
+      "putCallRatio": 5.666666666666667,
       "putOpenInterest": 1227,
-      "callOpenInterest": 193,
-      "putCallOIRatio": 6.357512953367876,
-      "impliedVolatility": 0.0011179650297619048,
-      "date": "2026-12-11"
+      "callOpenInterest": 198,
+      "putCallOIRatio": 6.196969696969697,
+      "impliedVolatility": 0.34481803286345103,
+      "date": "2026-12-12"
     },
     {
       "ticker": "XLB",
       "sector": "Basic Materials",
-      "putVolume": 72,
-      "callVolume": 163,
-      "putCallRatio": 0.44171779141104295,
-      "putOpenInterest": 983,
-      "callOpenInterest": 54,
-      "putCallOIRatio": 18.203703703703702,
-      "impliedVolatility": 0.006517018229166668,
-      "date": "2026-12-11"
+      "putVolume": 66,
+      "callVolume": 168,
+      "putCallRatio": 0.39285714285714285,
+      "putOpenInterest": 994,
+      "callOpenInterest": 204,
+      "putCallOIRatio": 4.872549019607843,
+      "impliedVolatility": 0.6529168823242187,
+      "date": "2026-12-12"
     },
     {
       "ticker": "XLC",
       "sector": "Communication Services",
-      "putVolume": 157,
-      "callVolume": 21,
-      "putCallRatio": 7.476190476190476,
+      "putVolume": 171,
+      "callVolume": 37,
+      "putCallRatio": 4.621621621621622,
       "putOpenInterest": 284,
-      "callOpenInterest": 93,
-      "putCallOIRatio": 3.053763440860215,
-      "impliedVolatility": 0.005214947916666667,
-      "date": "2026-12-11"
+      "callOpenInterest": 101,
+      "putCallOIRatio": 2.8118811881188117,
+      "impliedVolatility": 0.46510680297851564,
+      "date": "2026-12-12"
     },
     {
       "ticker": "XLRE",
       "sector": "Real Estate",
-      "putVolume": 97,
-      "callVolume": 480,
-      "putCallRatio": 0.20208333333333334,
+      "putVolume": 100,
+      "callVolume": 388,
+      "putCallRatio": 0.25773195876288657,
       "putOpenInterest": 13115,
-      "callOpenInterest": 8213,
-      "putCallOIRatio": 1.5968586387434556,
-      "impliedVolatility": 0.00586931640625,
-      "date": "2026-12-11"
+      "callOpenInterest": 8198,
+      "putCallOIRatio": 1.5997804342522566,
+      "impliedVolatility": 0.21039607971191404,
+      "date": "2026-12-12"
     },
     {
       "ticker": "XLU",
       "sector": "Utilities",
-      "putVolume": 214,
-      "callVolume": 30,
-      "putCallRatio": 7.133333333333334,
-      "putOpenInterest": 48,
-      "callOpenInterest": 189,
-      "putCallOIRatio": 0.25396825396825395,
-      "impliedVolatility": 0.17127043579101567,
-      "date": "2026-12-11"
+      "putVolume": 196,
+      "callVolume": 907,
+      "putCallRatio": 0.2160970231532525,
+      "putOpenInterest": 148,
+      "callOpenInterest": 307,
+      "putCallOIRatio": 0.4820846905537459,
+      "impliedVolatility": 0.24601990966796872,
+      "date": "2026-12-12"
     }
   ],
   "sectorTrends": [
     {
       "ticker": "XLC",
       "label": "Communication Services",
-      "sma20": 2.01,
-      "sma50": 1.88,
-      "sma200": -1.81,
-      "rsi": 54.39,
+      "sma20": 3.19,
+      "sma50": 3.21,
+      "sma200": -0.48,
+      "rsi": 57.68,
+      "trendPhase": "EARLY_UPTREND"
+    },
+    {
+      "ticker": "XLRE",
+      "label": "Real Estate",
+      "sma20": -0.32,
+      "sma50": 1.19,
+      "sma200": -0.03,
+      "rsi": 49.03,
       "trendPhase": "NEUTRAL"
     },
     {
       "ticker": "XLP",
       "label": "Consumer Defensive",
-      "sma20": -1.77,
-      "sma50": 0.98,
-      "sma200": 5.35,
-      "rsi": 45.51,
-      "trendPhase": "NEUTRAL"
-    },
-    {
-      "ticker": "XLRE",
-      "label": "Real Estate",
-      "sma20": -0.87,
-      "sma50": 0.86,
-      "sma200": -0.49,
-      "rsi": 46.74,
-      "trendPhase": "NEUTRAL"
-    },
-    {
-      "ticker": "XLU",
-      "label": "Utilities",
-      "sma20": -1.77,
-      "sma50": 0.01,
-      "sma200": -2.96,
-      "rsi": 42.57,
-      "trendPhase": "NEUTRAL"
+      "sma20": -2.31,
+      "sma50": 0.4,
+      "sma200": 4.74,
+      "rsi": 43.34,
+      "trendPhase": "PULLBACK_IN_UPTREND"
     },
     {
       "ticker": "XLV",
       "label": "Healthcare",
-      "sma20": -1.77,
-      "sma50": -0.39,
-      "sma200": 10.48,
-      "rsi": 44.06,
+      "sma20": -1.91,
+      "sma50": -0.53,
+      "sma200": 10.32,
+      "rsi": 43.53,
       "trendPhase": "NEUTRAL"
     },
     {
       "ticker": "XLY",
       "label": "Consumer Cyclical",
-      "sma20": -2.9,
-      "sma50": -1.54,
-      "sma200": -0.8,
-      "rsi": 41.05,
+      "sma20": -2.29,
+      "sma50": -0.91,
+      "sma200": -0.15,
+      "rsi": 43.42,
       "trendPhase": "NEUTRAL"
-    },
-    {
-      "ticker": "XLF",
-      "label": "Financial",
-      "sma20": -2.92,
-      "sma50": -2.56,
-      "sma200": 0.87,
-      "rsi": 38.01,
-      "trendPhase": "EARLY_DOWNTREND"
-    },
-    {
-      "ticker": "XLB",
-      "label": "Basic Materials",
-      "sma20": -2.28,
-      "sma50": -2.59,
-      "sma200": -2.49,
-      "rsi": 41.84,
-      "trendPhase": "ESTABLISHED_DOWNTREND"
     },
     {
       "ticker": "XLI",
       "label": "Industrials",
-      "sma20": -2,
-      "sma50": -2.9,
-      "sma200": -6.04,
-      "rsi": 42.36,
+      "sma20": -1.29,
+      "sma50": -2.18,
+      "sma200": -5.33,
+      "rsi": 44.59,
       "trendPhase": "ESTABLISHED_DOWNTREND"
+    },
+    {
+      "ticker": "XLU",
+      "label": "Utilities",
+      "sma20": -4.13,
+      "sma50": -2.46,
+      "sma200": -5.39,
+      "rsi": 33.75,
+      "trendPhase": "ESTABLISHED_DOWNTREND"
+    },
+    {
+      "ticker": "XLB",
+      "label": "Basic Materials",
+      "sma20": -2.27,
+      "sma50": -2.57,
+      "sma200": -2.47,
+      "rsi": 41.91,
+      "trendPhase": "ESTABLISHED_DOWNTREND"
+    },
+    {
+      "ticker": "XLF",
+      "label": "Financial",
+      "sma20": -3.68,
+      "sma50": -3.35,
+      "sma200": 0.05,
+      "rsi": 35.39,
+      "trendPhase": "EARLY_DOWNTREND"
     },
     {
       "ticker": "XLE",
       "label": "Energy",
-      "sma20": -3.32,
-      "sma50": -6.77,
-      "sma200": -0.36,
-      "rsi": 36.02,
-      "trendPhase": "EARLY_DOWNTREND"
+      "sma20": -5.19,
+      "sma50": -8.63,
+      "sma200": -2.38,
+      "rsi": 32.25,
+      "trendPhase": "ESTABLISHED_DOWNTREND"
     },
     {
       "ticker": "XLK",
       "label": "Technology",
-      "sma20": -3.72,
-      "sma50": -11.84,
-      "sma200": -10.4,
-      "rsi": 39.6,
+      "sma20": -2.9,
+      "sma50": -11.06,
+      "sma200": -9.6,
+      "rsi": 41.19,
       "trendPhase": "ESTABLISHED_DOWNTREND"
     }
   ],
@@ -2500,28 +2503,28 @@
     {
       "ticker": "TLT",
       "label": "20+ Yr Treasury",
-      "sma20": 1.06,
-      "sma50": 1.51,
-      "sma200": -2.4,
-      "rsi": 56.62,
+      "sma20": 1.34,
+      "sma50": 1.8,
+      "sma200": -2.12,
+      "rsi": 58.29,
       "trendPhase": "NEUTRAL"
     },
     {
       "ticker": "IEF",
       "label": "7-10 Yr Treasury",
-      "sma20": 0.6,
-      "sma50": 0.95,
-      "sma200": -1.62,
-      "rsi": 57.42,
+      "sma20": 0.75,
+      "sma50": 1.1,
+      "sma200": -1.47,
+      "rsi": 58.94,
       "trendPhase": "NEUTRAL"
     },
     {
       "ticker": "SHY",
       "label": "1-3 Yr Treasury",
-      "sma20": 0.07,
-      "sma50": 0.07,
-      "sma200": -0.59,
-      "rsi": 52.94,
+      "sma20": 0.09,
+      "sma50": 0.09,
+      "sma200": -0.56,
+      "rsi": 53.82,
       "trendPhase": "NEUTRAL"
     },
     {
@@ -2534,84 +2537,84 @@
       "trendPhase": "NEUTRAL"
     },
     {
-      "ticker": "GDX",
-      "label": "Gold Miners",
-      "sma20": 3.14,
-      "sma50": -2.08,
-      "sma200": -7.83,
-      "rsi": 50.08,
+      "ticker": "EFA",
+      "label": "Developed Markets",
+      "sma20": -2.02,
+      "sma50": -3.8,
+      "sma200": -4.54,
+      "rsi": 37.6,
       "trendPhase": "ESTABLISHED_DOWNTREND"
     },
     {
-      "ticker": "EFA",
-      "label": "Developed Markets",
-      "sma20": -2.23,
-      "sma50": -3.83,
-      "sma200": -4.51,
-      "rsi": 37.79,
+      "ticker": "GDX",
+      "label": "Gold Miners",
+      "sma20": 1.26,
+      "sma50": -3.92,
+      "sma200": -9.58,
+      "rsi": 47.63,
       "trendPhase": "ESTABLISHED_DOWNTREND"
     },
     {
       "ticker": "GLD",
       "label": "Gold",
-      "sma20": 0.61,
-      "sma50": -5.08,
-      "sma200": -13.93,
-      "rsi": 45.94,
+      "sma20": 0.37,
+      "sma50": -5.32,
+      "sma200": -14.15,
+      "rsi": 45.33,
       "trendPhase": "ESTABLISHED_DOWNTREND"
     },
     {
       "ticker": "SPY",
       "label": "S&P 500",
-      "sma20": -2.95,
-      "sma50": -6.02,
-      "sma200": -4.29,
-      "rsi": 35.89,
-      "trendPhase": "ESTABLISHED_DOWNTREND"
-    },
-    {
-      "ticker": "DBC",
-      "label": "Commodity Index",
-      "sma20": -1.44,
-      "sma50": -7.21,
-      "sma200": -2.57,
-      "rsi": 36.18,
+      "sma20": -2.76,
+      "sma50": -5.83,
+      "sma200": -4.09,
+      "rsi": 36.79,
       "trendPhase": "ESTABLISHED_DOWNTREND"
     },
     {
       "ticker": "EEM",
       "label": "Emerging Markets",
-      "sma20": -2.37,
-      "sma50": -7.23,
-      "sma200": -10.76,
-      "rsi": 41.28,
+      "sma20": -1.64,
+      "sma50": -6.52,
+      "sma200": -10.06,
+      "rsi": 42.87,
+      "trendPhase": "ESTABLISHED_DOWNTREND"
+    },
+    {
+      "ticker": "DBC",
+      "label": "Commodity Index",
+      "sma20": -3.04,
+      "sma50": -8.81,
+      "sma200": -4.57,
+      "rsi": 31.07,
       "trendPhase": "ESTABLISHED_DOWNTREND"
     },
     {
       "ticker": "USO",
       "label": "Oil",
-      "sma20": -6.62,
-      "sma50": -12.66,
-      "sma200": -3.1,
-      "rsi": 34.78,
+      "sma20": -6.83,
+      "sma50": -12.86,
+      "sma200": -3.33,
+      "rsi": 34.52,
       "trendPhase": "ESTABLISHED_DOWNTREND"
     },
     {
       "ticker": "IBIT",
       "label": "Bitcoin ETF",
-      "sma20": -17.79,
-      "sma50": -33.94,
-      "sma200": -34.26,
-      "rsi": 23.84,
+      "sma20": -18.5,
+      "sma50": -34.53,
+      "sma200": -34.86,
+      "rsi": 23.47,
       "trendPhase": "ESTABLISHED_DOWNTREND"
     },
     {
       "ticker": "BITO",
       "label": "Bitcoin Futures",
-      "sma20": -17.92,
-      "sma50": -34.26,
-      "sma200": -35.57,
-      "rsi": 23.49,
+      "sma20": -18.62,
+      "sma50": -34.84,
+      "sma200": -36.14,
+      "rsi": 23.13,
       "trendPhase": "ESTABLISHED_DOWNTREND"
     }
   ],
@@ -2621,25 +2624,25 @@
         {
           "ticker": "XLC",
           "label": "Communication Services",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "No clear signal — wait for trend to develop",
+          "action": "BUY",
+          "confidence": 75,
+          "rationale": "New uptrend forming with capital inflow confirmation",
           "factors": [
-            "Trend: neutral",
-            "RSI 54 (neutral)",
-            "Rotation: INFLOW (rank Δ: +10)"
+            "Trend: early uptrend",
+            "RSI 58 (neutral)",
+            "Rotation: INFLOW (rank Δ: +9)"
           ]
         },
         {
           "ticker": "XLP",
           "label": "Consumer Defensive",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "No clear signal — wait for trend to develop",
+          "action": "BUY",
+          "confidence": 70,
+          "rationale": "Pullback in uptrend with depressed RSI — mean reversion entry",
           "factors": [
-            "Trend: neutral",
-            "RSI 46 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -2)"
+            "Trend: pullback in uptrend",
+            "RSI 43 (neutral)",
+            "Rotation: OUTFLOW (rank Δ: -3)"
           ]
         },
         {
@@ -2650,20 +2653,8 @@
           "rationale": "No clear signal — wait for trend to develop",
           "factors": [
             "Trend: neutral",
-            "RSI 47 (neutral)",
-            "Rotation: NEUTRAL (rank Δ: +3)"
-          ]
-        },
-        {
-          "ticker": "XLU",
-          "label": "Utilities",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "No clear signal — wait for trend to develop",
-          "factors": [
-            "Trend: neutral",
-            "RSI 43 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -3)"
+            "RSI 49 (neutral)",
+            "Rotation: NEUTRAL (rank Δ: +2)"
           ]
         },
         {
@@ -2675,7 +2666,7 @@
           "factors": [
             "Trend: neutral",
             "RSI 44 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -2)"
+            "Rotation: OUTFLOW (rank Δ: -3)"
           ]
         },
         {
@@ -2686,8 +2677,34 @@
           "rationale": "No clear signal — wait for trend to develop",
           "factors": [
             "Trend: neutral",
-            "RSI 41 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -7)",
+            "RSI 43 (neutral)",
+            "Rotation: OUTFLOW (rank Δ: -5)",
+            "MAs stacked bearish (price < all MAs)"
+          ]
+        },
+        {
+          "ticker": "XLI",
+          "label": "Industrials",
+          "action": "SELL",
+          "confidence": 80,
+          "rationale": "Below both SMA50 and SMA200 — confirmed bear trend, avoid",
+          "factors": [
+            "Trend: established downtrend",
+            "RSI 45 (neutral)",
+            "Rotation: OUTFLOW (rank Δ: 0)",
+            "MAs stacked bearish (price < all MAs)"
+          ]
+        },
+        {
+          "ticker": "XLU",
+          "label": "Utilities",
+          "action": "SELL",
+          "confidence": 80,
+          "rationale": "Below both SMA50 and SMA200 — confirmed bear trend, avoid",
+          "factors": [
+            "Trend: established downtrend",
+            "RSI 34 (depressed)",
+            "Rotation: OUTFLOW (rank Δ: -4)",
             "MAs stacked bearish (price < all MAs)"
           ]
         },
@@ -2705,15 +2722,15 @@
           ]
         },
         {
-          "ticker": "XLI",
-          "label": "Industrials",
+          "ticker": "XLE",
+          "label": "Energy",
           "action": "SELL",
           "confidence": 80,
           "rationale": "Below both SMA50 and SMA200 — confirmed bear trend, avoid",
           "factors": [
             "Trend: established downtrend",
-            "RSI 42 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -1)",
+            "RSI 32 (depressed)",
+            "Rotation: OUTFLOW (rank Δ: -2)",
             "MAs stacked bearish (price < all MAs)"
           ]
         },
@@ -2725,8 +2742,8 @@
           "rationale": "Below both SMA50 and SMA200 — confirmed bear trend, avoid",
           "factors": [
             "Trend: established downtrend",
-            "RSI 40 (depressed)",
-            "Rotation: OUTFLOW (rank Δ: +3)",
+            "RSI 41 (neutral)",
+            "Rotation: NEUTRAL (rank Δ: +8)",
             "MAs stacked bearish (price < all MAs)"
           ]
         },
@@ -2738,21 +2755,8 @@
           "rationale": "Trend breaking below SMA50 with capital outflow",
           "factors": [
             "Trend: early downtrend",
-            "RSI 38 (depressed)",
+            "RSI 35 (depressed)",
             "Rotation: OUTFLOW (rank Δ: +2)"
-          ]
-        },
-        {
-          "ticker": "XLE",
-          "label": "Energy",
-          "action": "SELL",
-          "confidence": 75,
-          "rationale": "Trend breaking below SMA50 with capital outflow",
-          "factors": [
-            "Trend: early downtrend",
-            "RSI 36 (depressed)",
-            "Rotation: OUTFLOW (rank Δ: +1)",
-            "MAs stacked bearish (price < all MAs)"
           ]
         }
       ],
@@ -2760,37 +2764,37 @@
         {
           "ticker": "TLT",
           "label": "20+ Yr Treasury",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "No clear signal — wait for trend to develop",
+          "action": "BUY",
+          "confidence": 45,
+          "rationale": "No clear trend but capital flowing in — small position justified",
           "factors": [
             "Trend: neutral",
-            "RSI 57 (neutral)",
-            "Flow: NEUTRAL (score 1.5)"
+            "RSI 58 (neutral)",
+            "Flow: INFLOW (score 3.2)"
           ]
         },
         {
           "ticker": "IEF",
           "label": "7-10 Yr Treasury",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "No clear signal — wait for trend to develop",
+          "action": "BUY",
+          "confidence": 45,
+          "rationale": "No clear trend but capital flowing in — small position justified",
           "factors": [
             "Trend: neutral",
-            "RSI 57 (neutral)",
-            "Flow: NEUTRAL (score 1.5)"
+            "RSI 59 (neutral)",
+            "Flow: INFLOW (score 3.2)"
           ]
         },
         {
           "ticker": "SHY",
           "label": "1-3 Yr Treasury",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "No clear signal — wait for trend to develop",
+          "action": "BUY",
+          "confidence": 45,
+          "rationale": "No clear trend but capital flowing in — small position justified",
           "factors": [
             "Trend: neutral",
-            "RSI 53 (neutral)",
-            "Flow: NEUTRAL (score 1.5)"
+            "RSI 54 (neutral)",
+            "Flow: INFLOW (score 3.2)"
           ]
         },
         {
@@ -2802,20 +2806,8 @@
           "factors": [
             "Trend: neutral",
             "RSI 50 (neutral)",
-            "Flow: NEUTRAL (score 0.1)",
+            "Flow: NEUTRAL (score 0.2)",
             "MAs stacked bearish (price < all MAs)"
-          ]
-        },
-        {
-          "ticker": "GDX",
-          "label": "Gold Miners",
-          "action": "SELL",
-          "confidence": 80,
-          "rationale": "Below both SMA50 and SMA200 — confirmed bear trend, avoid",
-          "factors": [
-            "Trend: established downtrend",
-            "RSI 50 (neutral)",
-            "Flow: OUTFLOW (score -12.3)"
           ]
         },
         {
@@ -2827,8 +2819,20 @@
           "factors": [
             "Trend: established downtrend",
             "RSI 38 (depressed)",
-            "Flow: OUTFLOW (score -12.7)",
+            "Flow: OUTFLOW (score -25.2)",
             "MAs stacked bearish (price < all MAs)"
+          ]
+        },
+        {
+          "ticker": "GDX",
+          "label": "Gold Miners",
+          "action": "SELL",
+          "confidence": 80,
+          "rationale": "Below both SMA50 and SMA200 — confirmed bear trend, avoid",
+          "factors": [
+            "Trend: established downtrend",
+            "RSI 48 (neutral)",
+            "Flow: OUTFLOW (score -25.5)"
           ]
         },
         {
@@ -2839,8 +2843,8 @@
           "rationale": "Below both SMA50 and SMA200 — confirmed bear trend, avoid",
           "factors": [
             "Trend: established downtrend",
-            "RSI 46 (neutral)",
-            "Flow: OUTFLOW (score -12.3)"
+            "RSI 45 (neutral)",
+            "Flow: OUTFLOW (score -25.5)"
           ]
         },
         {
@@ -2851,21 +2855,8 @@
           "rationale": "Below both SMA50 and SMA200 — confirmed bear trend, avoid",
           "factors": [
             "Trend: established downtrend",
-            "RSI 36 (depressed)",
-            "Flow: OUTFLOW (score -11.3)",
-            "MAs stacked bearish (price < all MAs)"
-          ]
-        },
-        {
-          "ticker": "DBC",
-          "label": "Commodity Index",
-          "action": "SELL",
-          "confidence": 80,
-          "rationale": "Below both SMA50 and SMA200 — confirmed bear trend, avoid",
-          "factors": [
-            "Trend: established downtrend",
-            "RSI 36 (depressed)",
-            "Flow: OUTFLOW (score -17.8)",
+            "RSI 37 (depressed)",
+            "Flow: OUTFLOW (score -24.9)",
             "MAs stacked bearish (price < all MAs)"
           ]
         },
@@ -2877,8 +2868,21 @@
           "rationale": "Below both SMA50 and SMA200 — confirmed bear trend, avoid",
           "factors": [
             "Trend: established downtrend",
-            "RSI 41 (neutral)",
-            "Flow: OUTFLOW (score -12.7)",
+            "RSI 43 (neutral)",
+            "Flow: OUTFLOW (score -25.2)",
+            "MAs stacked bearish (price < all MAs)"
+          ]
+        },
+        {
+          "ticker": "DBC",
+          "label": "Commodity Index",
+          "action": "SELL",
+          "confidence": 80,
+          "rationale": "Below both SMA50 and SMA200 — confirmed bear trend, avoid",
+          "factors": [
+            "Trend: established downtrend",
+            "RSI 31 (depressed)",
+            "Flow: OUTFLOW (score -30.7)",
             "MAs stacked bearish (price < all MAs)"
           ]
         },
@@ -2891,7 +2895,7 @@
           "factors": [
             "Trend: established downtrend",
             "RSI 35 (depressed)",
-            "Flow: OUTFLOW (score -17.8)",
+            "Flow: OUTFLOW (score -30.7)",
             "MAs stacked bearish (price < all MAs)"
           ]
         },
@@ -2903,8 +2907,8 @@
           "rationale": "Below both SMA50 and SMA200 — confirmed bear trend, avoid",
           "factors": [
             "Trend: established downtrend",
-            "RSI 24 (oversold)",
-            "Flow: OUTFLOW (score -46.1)",
+            "RSI 23 (oversold)",
+            "Flow: OUTFLOW (score -56.8)",
             "MAs stacked bearish (price < all MAs)",
             "Oversold but trend is down — bounce likely short-lived"
           ]
@@ -2918,7 +2922,7 @@
           "factors": [
             "Trend: established downtrend",
             "RSI 23 (oversold)",
-            "Flow: OUTFLOW (score -46.1)",
+            "Flow: OUTFLOW (score -56.8)",
             "MAs stacked bearish (price < all MAs)",
             "Oversold but trend is down — bounce likely short-lived"
           ]
@@ -2928,17 +2932,68 @@
     "deploy_contrarian": {
       "sector": [
         {
-          "ticker": "XLK",
-          "label": "Technology",
+          "ticker": "XLU",
+          "label": "Utilities",
           "action": "BUY",
           "confidence": 65,
           "rationale": "Below all MAs with depressed RSI — accumulation zone",
           "factors": [
             "Trend: established downtrend",
-            "RSI 40 (depressed)",
-            "Rotation: OUTFLOW (rank Δ: +3)",
+            "RSI 34 (depressed)",
+            "Rotation: OUTFLOW (rank Δ: -4)",
             "MAs stacked bearish (price < all MAs)",
             "Price washed out — smart money often accumulates here"
+          ]
+        },
+        {
+          "ticker": "XLE",
+          "label": "Energy",
+          "action": "BUY",
+          "confidence": 65,
+          "rationale": "Below all MAs with depressed RSI — accumulation zone",
+          "factors": [
+            "Trend: established downtrend",
+            "RSI 32 (depressed)",
+            "Rotation: OUTFLOW (rank Δ: -2)",
+            "MAs stacked bearish (price < all MAs)",
+            "Price washed out — smart money often accumulates here"
+          ]
+        },
+        {
+          "ticker": "XLP",
+          "label": "Consumer Defensive",
+          "action": "BUY",
+          "confidence": 55,
+          "rationale": "Pullback but RSI not washed out yet — partial contrarian entry",
+          "factors": [
+            "Trend: pullback in uptrend",
+            "RSI 43 (neutral)",
+            "Rotation: OUTFLOW (rank Δ: -3)"
+          ]
+        },
+        {
+          "ticker": "XLC",
+          "label": "Communication Services",
+          "action": "HOLD",
+          "confidence": 45,
+          "rationale": "Trend forming — contrarian prefers buying deeper discounts",
+          "factors": [
+            "Trend: early uptrend",
+            "RSI 58 (neutral)",
+            "Rotation: INFLOW (rank Δ: +9)"
+          ]
+        },
+        {
+          "ticker": "XLI",
+          "label": "Industrials",
+          "action": "HOLD",
+          "confidence": 45,
+          "rationale": "Downtrend but not yet oversold enough — wait for capitulation",
+          "factors": [
+            "Trend: established downtrend",
+            "RSI 45 (neutral)",
+            "Rotation: OUTFLOW (rank Δ: 0)",
+            "MAs stacked bearish (price < all MAs)"
           ]
         },
         {
@@ -2955,15 +3010,15 @@
           ]
         },
         {
-          "ticker": "XLI",
-          "label": "Industrials",
+          "ticker": "XLK",
+          "label": "Technology",
           "action": "HOLD",
           "confidence": 45,
           "rationale": "Downtrend but not yet oversold enough — wait for capitulation",
           "factors": [
             "Trend: established downtrend",
-            "RSI 42 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -1)",
+            "RSI 41 (neutral)",
+            "Rotation: NEUTRAL (rank Δ: +8)",
             "MAs stacked bearish (price < all MAs)"
           ]
         },
@@ -2975,45 +3030,8 @@
           "rationale": "Breaking down but not oversold — too early for contrarian entry",
           "factors": [
             "Trend: early downtrend",
-            "RSI 38 (depressed)",
+            "RSI 35 (depressed)",
             "Rotation: OUTFLOW (rank Δ: +2)"
-          ]
-        },
-        {
-          "ticker": "XLE",
-          "label": "Energy",
-          "action": "HOLD",
-          "confidence": 40,
-          "rationale": "Breaking down but not oversold — too early for contrarian entry",
-          "factors": [
-            "Trend: early downtrend",
-            "RSI 36 (depressed)",
-            "Rotation: OUTFLOW (rank Δ: +1)",
-            "MAs stacked bearish (price < all MAs)"
-          ]
-        },
-        {
-          "ticker": "XLC",
-          "label": "Communication Services",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "No extreme — contrarian has no edge here",
-          "factors": [
-            "Trend: neutral",
-            "RSI 54 (neutral)",
-            "Rotation: INFLOW (rank Δ: +10)"
-          ]
-        },
-        {
-          "ticker": "XLP",
-          "label": "Consumer Defensive",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "No extreme — contrarian has no edge here",
-          "factors": [
-            "Trend: neutral",
-            "RSI 46 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -2)"
           ]
         },
         {
@@ -3024,20 +3042,8 @@
           "rationale": "No extreme — contrarian has no edge here",
           "factors": [
             "Trend: neutral",
-            "RSI 47 (neutral)",
-            "Rotation: NEUTRAL (rank Δ: +3)"
-          ]
-        },
-        {
-          "ticker": "XLU",
-          "label": "Utilities",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "No extreme — contrarian has no edge here",
-          "factors": [
-            "Trend: neutral",
-            "RSI 43 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -3)"
+            "RSI 49 (neutral)",
+            "Rotation: NEUTRAL (rank Δ: +2)"
           ]
         },
         {
@@ -3049,7 +3055,7 @@
           "factors": [
             "Trend: neutral",
             "RSI 44 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -2)"
+            "Rotation: OUTFLOW (rank Δ: -3)"
           ]
         },
         {
@@ -3060,8 +3066,8 @@
           "rationale": "No extreme — contrarian has no edge here",
           "factors": [
             "Trend: neutral",
-            "RSI 41 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -7)",
+            "RSI 43 (neutral)",
+            "Rotation: OUTFLOW (rank Δ: -5)",
             "MAs stacked bearish (price < all MAs)"
           ]
         }
@@ -3072,11 +3078,11 @@
           "label": "Bitcoin ETF",
           "action": "BUY",
           "confidence": 80,
-          "rationale": "Capitulation signal — RSI 24 oversold, -34.3% below SMA200",
+          "rationale": "Capitulation signal — RSI 23 oversold, -34.9% below SMA200",
           "factors": [
             "Trend: established downtrend",
-            "RSI 24 (oversold)",
-            "Flow: OUTFLOW (score -46.1)",
+            "RSI 23 (oversold)",
+            "Flow: OUTFLOW (score -56.8)",
             "MAs stacked bearish (price < all MAs)",
             "Deep discount to long-term average = mean reversion opportunity",
             "Outflow = panic selling — contrarian buy zone"
@@ -3087,11 +3093,11 @@
           "label": "Bitcoin Futures",
           "action": "BUY",
           "confidence": 80,
-          "rationale": "Capitulation signal — RSI 23 oversold, -35.6% below SMA200",
+          "rationale": "Capitulation signal — RSI 23 oversold, -36.1% below SMA200",
           "factors": [
             "Trend: established downtrend",
             "RSI 23 (oversold)",
-            "Flow: OUTFLOW (score -46.1)",
+            "Flow: OUTFLOW (score -56.8)",
             "MAs stacked bearish (price < all MAs)",
             "Deep discount to long-term average = mean reversion opportunity",
             "Outflow = panic selling — contrarian buy zone"
@@ -3106,7 +3112,7 @@
           "factors": [
             "Trend: established downtrend",
             "RSI 38 (depressed)",
-            "Flow: OUTFLOW (score -12.7)",
+            "Flow: OUTFLOW (score -25.2)",
             "MAs stacked bearish (price < all MAs)",
             "Price washed out — smart money often accumulates here"
           ]
@@ -3119,8 +3125,8 @@
           "rationale": "Below all MAs with depressed RSI — accumulation zone",
           "factors": [
             "Trend: established downtrend",
-            "RSI 36 (depressed)",
-            "Flow: OUTFLOW (score -11.3)",
+            "RSI 37 (depressed)",
+            "Flow: OUTFLOW (score -24.9)",
             "MAs stacked bearish (price < all MAs)",
             "Price washed out — smart money often accumulates here"
           ]
@@ -3133,8 +3139,8 @@
           "rationale": "Below all MAs with depressed RSI — accumulation zone",
           "factors": [
             "Trend: established downtrend",
-            "RSI 36 (depressed)",
-            "Flow: OUTFLOW (score -17.8)",
+            "RSI 31 (depressed)",
+            "Flow: OUTFLOW (score -30.7)",
             "MAs stacked bearish (price < all MAs)",
             "Price washed out — smart money often accumulates here"
           ]
@@ -3148,7 +3154,7 @@
           "factors": [
             "Trend: established downtrend",
             "RSI 35 (depressed)",
-            "Flow: OUTFLOW (score -17.8)",
+            "Flow: OUTFLOW (score -30.7)",
             "MAs stacked bearish (price < all MAs)",
             "Price washed out — smart money often accumulates here"
           ]
@@ -3161,8 +3167,8 @@
           "rationale": "Downtrend but not yet oversold enough — wait for capitulation",
           "factors": [
             "Trend: established downtrend",
-            "RSI 50 (neutral)",
-            "Flow: OUTFLOW (score -12.3)"
+            "RSI 48 (neutral)",
+            "Flow: OUTFLOW (score -25.5)"
           ]
         },
         {
@@ -3173,8 +3179,8 @@
           "rationale": "Downtrend but not yet oversold enough — wait for capitulation",
           "factors": [
             "Trend: established downtrend",
-            "RSI 46 (neutral)",
-            "Flow: OUTFLOW (score -12.3)"
+            "RSI 45 (neutral)",
+            "Flow: OUTFLOW (score -25.5)"
           ]
         },
         {
@@ -3185,8 +3191,8 @@
           "rationale": "Downtrend but not yet oversold enough — wait for capitulation",
           "factors": [
             "Trend: established downtrend",
-            "RSI 41 (neutral)",
-            "Flow: OUTFLOW (score -12.7)",
+            "RSI 43 (neutral)",
+            "Flow: OUTFLOW (score -25.2)",
             "MAs stacked bearish (price < all MAs)"
           ]
         },
@@ -3198,8 +3204,8 @@
           "rationale": "No extreme — contrarian has no edge here",
           "factors": [
             "Trend: neutral",
-            "RSI 57 (neutral)",
-            "Flow: NEUTRAL (score 1.5)"
+            "RSI 58 (neutral)",
+            "Flow: INFLOW (score 3.2)"
           ]
         },
         {
@@ -3210,8 +3216,8 @@
           "rationale": "No extreme — contrarian has no edge here",
           "factors": [
             "Trend: neutral",
-            "RSI 57 (neutral)",
-            "Flow: NEUTRAL (score 1.5)"
+            "RSI 59 (neutral)",
+            "Flow: INFLOW (score 3.2)"
           ]
         },
         {
@@ -3222,8 +3228,8 @@
           "rationale": "No extreme — contrarian has no edge here",
           "factors": [
             "Trend: neutral",
-            "RSI 53 (neutral)",
-            "Flow: NEUTRAL (score 1.5)"
+            "RSI 54 (neutral)",
+            "Flow: INFLOW (score 3.2)"
           ]
         },
         {
@@ -3235,7 +3241,7 @@
           "factors": [
             "Trend: neutral",
             "RSI 50 (neutral)",
-            "Flow: NEUTRAL (score 0.1)",
+            "Flow: NEUTRAL (score 0.2)",
             "MAs stacked bearish (price < all MAs)"
           ]
         }
@@ -3247,38 +3253,51 @@
           "ticker": "XLC",
           "label": "Communication Services",
           "action": "BUY",
-          "confidence": 70,
-          "rationale": "Rapidly improving relative rank (+10) — rotating into leadership",
+          "confidence": 80,
+          "rationale": "Strong rotation in (rank Δ: +9) with trend inflection — high-conviction entry",
           "factors": [
-            "Trend: neutral",
-            "RSI 54 (neutral)",
-            "Rotation: INFLOW (rank Δ: +10)",
-            "Rank shift: +10 (moving toward top)"
-          ]
-        },
-        {
-          "ticker": "XLRE",
-          "label": "Real Estate",
-          "action": "BUY",
-          "confidence": 60,
-          "rationale": "Relative position improving (rank Δ: +3) with room to run",
-          "factors": [
-            "Trend: neutral",
-            "RSI 47 (neutral)",
-            "Rotation: NEUTRAL (rank Δ: +3)"
+            "Trend: early uptrend",
+            "RSI 58 (neutral)",
+            "Rotation: INFLOW (rank Δ: +9)",
+            "Rank shift: +9 (moving toward top)"
           ]
         },
         {
           "ticker": "XLK",
           "label": "Technology",
           "action": "BUY",
-          "confidence": 60,
-          "rationale": "Relative position improving (rank Δ: +3) with room to run",
+          "confidence": 70,
+          "rationale": "Rapidly improving relative rank (+8) — rotating into leadership",
           "factors": [
             "Trend: established downtrend",
-            "RSI 40 (depressed)",
-            "Rotation: OUTFLOW (rank Δ: +3)",
-            "MAs stacked bearish (price < all MAs)"
+            "RSI 41 (neutral)",
+            "Rotation: NEUTRAL (rank Δ: +8)",
+            "MAs stacked bearish (price < all MAs)",
+            "Rank shift: +8 (moving toward top)"
+          ]
+        },
+        {
+          "ticker": "XLP",
+          "label": "Consumer Defensive",
+          "action": "HOLD",
+          "confidence": 45,
+          "rationale": "Slight rank deterioration (Δ: -3) — monitor for acceleration",
+          "factors": [
+            "Trend: pullback in uptrend",
+            "RSI 43 (neutral)",
+            "Rotation: OUTFLOW (rank Δ: -3)"
+          ]
+        },
+        {
+          "ticker": "XLV",
+          "label": "Healthcare",
+          "action": "HOLD",
+          "confidence": 45,
+          "rationale": "Slight rank deterioration (Δ: -3) — monitor for acceleration",
+          "factors": [
+            "Trend: neutral",
+            "RSI 44 (neutral)",
+            "Rotation: OUTFLOW (rank Δ: -3)"
           ]
         },
         {
@@ -3286,11 +3305,12 @@
           "label": "Utilities",
           "action": "HOLD",
           "confidence": 45,
-          "rationale": "Slight rank deterioration (Δ: -3) — monitor for acceleration",
+          "rationale": "Slight rank deterioration (Δ: -4) — monitor for acceleration",
           "factors": [
-            "Trend: neutral",
-            "RSI 43 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -3)"
+            "Trend: established downtrend",
+            "RSI 34 (depressed)",
+            "Rotation: OUTFLOW (rank Δ: -4)",
+            "MAs stacked bearish (price < all MAs)"
           ]
         },
         {
@@ -3307,27 +3327,15 @@
           ]
         },
         {
-          "ticker": "XLP",
-          "label": "Consumer Defensive",
+          "ticker": "XLRE",
+          "label": "Real Estate",
           "action": "HOLD",
           "confidence": 40,
           "rationale": "No significant rank change — no rotation signal",
           "factors": [
             "Trend: neutral",
-            "RSI 46 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -2)"
-          ]
-        },
-        {
-          "ticker": "XLV",
-          "label": "Healthcare",
-          "action": "HOLD",
-          "confidence": 40,
-          "rationale": "No significant rank change — no rotation signal",
-          "factors": [
-            "Trend: neutral",
-            "RSI 44 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -2)"
+            "RSI 49 (neutral)",
+            "Rotation: NEUTRAL (rank Δ: +2)"
           ]
         },
         {
@@ -3338,21 +3346,8 @@
           "rationale": "No significant rank change — no rotation signal",
           "factors": [
             "Trend: early downtrend",
-            "RSI 38 (depressed)",
+            "RSI 35 (depressed)",
             "Rotation: OUTFLOW (rank Δ: +2)"
-          ]
-        },
-        {
-          "ticker": "XLE",
-          "label": "Energy",
-          "action": "HOLD",
-          "confidence": 40,
-          "rationale": "No significant rank change — no rotation signal",
-          "factors": [
-            "Trend: early downtrend",
-            "RSI 36 (depressed)",
-            "Rotation: OUTFLOW (rank Δ: +1)",
-            "MAs stacked bearish (price < all MAs)"
           ]
         },
         {
@@ -3360,13 +3355,13 @@
           "label": "Consumer Cyclical",
           "action": "SELL",
           "confidence": 65,
-          "rationale": "Falling from leadership (rank Δ: -7) — capital rotating elsewhere",
+          "rationale": "Falling from leadership (rank Δ: -5) — capital rotating elsewhere",
           "factors": [
             "Trend: neutral",
-            "RSI 41 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -7)",
+            "RSI 43 (neutral)",
+            "Rotation: OUTFLOW (rank Δ: -5)",
             "MAs stacked bearish (price < all MAs)",
-            "Rank shift: -7 (falling from leadership)"
+            "Rank shift: -5 (falling from leadership)"
           ]
         },
         {
@@ -3377,8 +3372,21 @@
           "rationale": "Stable but at bottom of rankings — no catalyst to rotate in",
           "factors": [
             "Trend: established downtrend",
-            "RSI 42 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -1)",
+            "RSI 45 (neutral)",
+            "Rotation: OUTFLOW (rank Δ: 0)",
+            "MAs stacked bearish (price < all MAs)"
+          ]
+        },
+        {
+          "ticker": "XLE",
+          "label": "Energy",
+          "action": "SELL",
+          "confidence": 55,
+          "rationale": "Stable but at bottom of rankings — no catalyst to rotate in",
+          "factors": [
+            "Trend: established downtrend",
+            "RSI 32 (depressed)",
+            "Rotation: OUTFLOW (rank Δ: -2)",
             "MAs stacked bearish (price < all MAs)"
           ]
         }
@@ -3387,37 +3395,37 @@
         {
           "ticker": "TLT",
           "label": "20+ Yr Treasury",
-          "action": "HOLD",
-          "confidence": 40,
-          "rationale": "No significant rank change — no rotation signal",
+          "action": "BUY",
+          "confidence": 60,
+          "rationale": "Relative position improving (rank Δ: +0) with room to run",
           "factors": [
             "Trend: neutral",
-            "RSI 57 (neutral)",
-            "Flow: NEUTRAL (score 1.5)"
+            "RSI 58 (neutral)",
+            "Flow: INFLOW (score 3.2)"
           ]
         },
         {
           "ticker": "IEF",
           "label": "7-10 Yr Treasury",
-          "action": "HOLD",
-          "confidence": 40,
-          "rationale": "No significant rank change — no rotation signal",
+          "action": "BUY",
+          "confidence": 60,
+          "rationale": "Relative position improving (rank Δ: +0) with room to run",
           "factors": [
             "Trend: neutral",
-            "RSI 57 (neutral)",
-            "Flow: NEUTRAL (score 1.5)"
+            "RSI 59 (neutral)",
+            "Flow: INFLOW (score 3.2)"
           ]
         },
         {
           "ticker": "SHY",
           "label": "1-3 Yr Treasury",
-          "action": "HOLD",
-          "confidence": 40,
-          "rationale": "No significant rank change — no rotation signal",
+          "action": "BUY",
+          "confidence": 60,
+          "rationale": "Relative position improving (rank Δ: +0) with room to run",
           "factors": [
             "Trend: neutral",
-            "RSI 53 (neutral)",
-            "Flow: NEUTRAL (score 1.5)"
+            "RSI 54 (neutral)",
+            "Flow: INFLOW (score 3.2)"
           ]
         },
         {
@@ -3429,21 +3437,8 @@
           "factors": [
             "Trend: neutral",
             "RSI 50 (neutral)",
-            "Flow: NEUTRAL (score 0.1)",
+            "Flow: NEUTRAL (score 0.2)",
             "MAs stacked bearish (price < all MAs)"
-          ]
-        },
-        {
-          "ticker": "GDX",
-          "label": "Gold Miners",
-          "action": "SELL",
-          "confidence": 80,
-          "rationale": "Rapid rotation out (rank Δ: 0) with trend breakdown — exit",
-          "factors": [
-            "Trend: established downtrend",
-            "RSI 50 (neutral)",
-            "Flow: OUTFLOW (score -12.3)",
-            "Rank shift: 0 (falling from leadership)"
           ]
         },
         {
@@ -3455,8 +3450,21 @@
           "factors": [
             "Trend: established downtrend",
             "RSI 38 (depressed)",
-            "Flow: OUTFLOW (score -12.7)",
+            "Flow: OUTFLOW (score -25.2)",
             "MAs stacked bearish (price < all MAs)",
+            "Rank shift: 0 (falling from leadership)"
+          ]
+        },
+        {
+          "ticker": "GDX",
+          "label": "Gold Miners",
+          "action": "SELL",
+          "confidence": 80,
+          "rationale": "Rapid rotation out (rank Δ: 0) with trend breakdown — exit",
+          "factors": [
+            "Trend: established downtrend",
+            "RSI 48 (neutral)",
+            "Flow: OUTFLOW (score -25.5)",
             "Rank shift: 0 (falling from leadership)"
           ]
         },
@@ -3468,8 +3476,8 @@
           "rationale": "Rapid rotation out (rank Δ: 0) with trend breakdown — exit",
           "factors": [
             "Trend: established downtrend",
-            "RSI 46 (neutral)",
-            "Flow: OUTFLOW (score -12.3)",
+            "RSI 45 (neutral)",
+            "Flow: OUTFLOW (score -25.5)",
             "Rank shift: 0 (falling from leadership)"
           ]
         },
@@ -3481,22 +3489,8 @@
           "rationale": "Rapid rotation out (rank Δ: 0) with trend breakdown — exit",
           "factors": [
             "Trend: established downtrend",
-            "RSI 36 (depressed)",
-            "Flow: OUTFLOW (score -11.3)",
-            "MAs stacked bearish (price < all MAs)",
-            "Rank shift: 0 (falling from leadership)"
-          ]
-        },
-        {
-          "ticker": "DBC",
-          "label": "Commodity Index",
-          "action": "SELL",
-          "confidence": 80,
-          "rationale": "Rapid rotation out (rank Δ: 0) with trend breakdown — exit",
-          "factors": [
-            "Trend: established downtrend",
-            "RSI 36 (depressed)",
-            "Flow: OUTFLOW (score -17.8)",
+            "RSI 37 (depressed)",
+            "Flow: OUTFLOW (score -24.9)",
             "MAs stacked bearish (price < all MAs)",
             "Rank shift: 0 (falling from leadership)"
           ]
@@ -3509,8 +3503,22 @@
           "rationale": "Rapid rotation out (rank Δ: 0) with trend breakdown — exit",
           "factors": [
             "Trend: established downtrend",
-            "RSI 41 (neutral)",
-            "Flow: OUTFLOW (score -12.7)",
+            "RSI 43 (neutral)",
+            "Flow: OUTFLOW (score -25.2)",
+            "MAs stacked bearish (price < all MAs)",
+            "Rank shift: 0 (falling from leadership)"
+          ]
+        },
+        {
+          "ticker": "DBC",
+          "label": "Commodity Index",
+          "action": "SELL",
+          "confidence": 80,
+          "rationale": "Rapid rotation out (rank Δ: 0) with trend breakdown — exit",
+          "factors": [
+            "Trend: established downtrend",
+            "RSI 31 (depressed)",
+            "Flow: OUTFLOW (score -30.7)",
             "MAs stacked bearish (price < all MAs)",
             "Rank shift: 0 (falling from leadership)"
           ]
@@ -3524,7 +3532,7 @@
           "factors": [
             "Trend: established downtrend",
             "RSI 35 (depressed)",
-            "Flow: OUTFLOW (score -17.8)",
+            "Flow: OUTFLOW (score -30.7)",
             "MAs stacked bearish (price < all MAs)",
             "Rank shift: 0 (falling from leadership)"
           ]
@@ -3537,8 +3545,8 @@
           "rationale": "Rapid rotation out (rank Δ: 0) with trend breakdown — exit",
           "factors": [
             "Trend: established downtrend",
-            "RSI 24 (oversold)",
-            "Flow: OUTFLOW (score -46.1)",
+            "RSI 23 (oversold)",
+            "Flow: OUTFLOW (score -56.8)",
             "MAs stacked bearish (price < all MAs)",
             "Rank shift: 0 (falling from leadership)"
           ]
@@ -3552,7 +3560,7 @@
           "factors": [
             "Trend: established downtrend",
             "RSI 23 (oversold)",
-            "Flow: OUTFLOW (score -46.1)",
+            "Flow: OUTFLOW (score -56.8)",
             "MAs stacked bearish (price < all MAs)",
             "Rank shift: 0 (falling from leadership)"
           ]
@@ -3564,25 +3572,27 @@
         {
           "ticker": "XLC",
           "label": "Communication Services",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "Maintain weight — No clear signal — wait for trend to develop",
+          "action": "BUY",
+          "confidence": 70,
+          "rationale": "Overweight — New uptrend forming with capital inflow confirmation",
           "factors": [
-            "Trend: neutral",
-            "RSI 54 (neutral)",
-            "Rotation: INFLOW (rank Δ: +10)"
+            "Trend: early uptrend",
+            "RSI 58 (neutral)",
+            "Rotation: INFLOW (rank Δ: +9)",
+            "Rotate mode: shift weight from underperformers into this"
           ]
         },
         {
           "ticker": "XLP",
           "label": "Consumer Defensive",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "Maintain weight — No clear signal — wait for trend to develop",
+          "action": "BUY",
+          "confidence": 65,
+          "rationale": "Overweight — Pullback in uptrend with depressed RSI — mean reversion entry",
           "factors": [
-            "Trend: neutral",
-            "RSI 46 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -2)"
+            "Trend: pullback in uptrend",
+            "RSI 43 (neutral)",
+            "Rotation: OUTFLOW (rank Δ: -3)",
+            "Rotate mode: shift weight from underperformers into this"
           ]
         },
         {
@@ -3593,20 +3603,8 @@
           "rationale": "Maintain weight — No clear signal — wait for trend to develop",
           "factors": [
             "Trend: neutral",
-            "RSI 47 (neutral)",
-            "Rotation: NEUTRAL (rank Δ: +3)"
-          ]
-        },
-        {
-          "ticker": "XLU",
-          "label": "Utilities",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "Maintain weight — No clear signal — wait for trend to develop",
-          "factors": [
-            "Trend: neutral",
-            "RSI 43 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -3)"
+            "RSI 49 (neutral)",
+            "Rotation: NEUTRAL (rank Δ: +2)"
           ]
         },
         {
@@ -3618,7 +3616,7 @@
           "factors": [
             "Trend: neutral",
             "RSI 44 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -2)"
+            "Rotation: OUTFLOW (rank Δ: -3)"
           ]
         },
         {
@@ -3629,9 +3627,37 @@
           "rationale": "Maintain weight — No clear signal — wait for trend to develop",
           "factors": [
             "Trend: neutral",
-            "RSI 41 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -7)",
+            "RSI 43 (neutral)",
+            "Rotation: OUTFLOW (rank Δ: -5)",
             "MAs stacked bearish (price < all MAs)"
+          ]
+        },
+        {
+          "ticker": "XLI",
+          "label": "Industrials",
+          "action": "SELL",
+          "confidence": 75,
+          "rationale": "Underweight — Below both SMA50 and SMA200 — confirmed bear trend, avoid",
+          "factors": [
+            "Trend: established downtrend",
+            "RSI 45 (neutral)",
+            "Rotation: OUTFLOW (rank Δ: 0)",
+            "MAs stacked bearish (price < all MAs)",
+            "Rotate mode: shift weight from this to outperformers"
+          ]
+        },
+        {
+          "ticker": "XLU",
+          "label": "Utilities",
+          "action": "SELL",
+          "confidence": 75,
+          "rationale": "Underweight — Below both SMA50 and SMA200 — confirmed bear trend, avoid",
+          "factors": [
+            "Trend: established downtrend",
+            "RSI 34 (depressed)",
+            "Rotation: OUTFLOW (rank Δ: -4)",
+            "MAs stacked bearish (price < all MAs)",
+            "Rotate mode: shift weight from this to outperformers"
           ]
         },
         {
@@ -3649,15 +3675,15 @@
           ]
         },
         {
-          "ticker": "XLI",
-          "label": "Industrials",
+          "ticker": "XLE",
+          "label": "Energy",
           "action": "SELL",
           "confidence": 75,
           "rationale": "Underweight — Below both SMA50 and SMA200 — confirmed bear trend, avoid",
           "factors": [
             "Trend: established downtrend",
-            "RSI 42 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -1)",
+            "RSI 32 (depressed)",
+            "Rotation: OUTFLOW (rank Δ: -2)",
             "MAs stacked bearish (price < all MAs)",
             "Rotate mode: shift weight from this to outperformers"
           ]
@@ -3670,8 +3696,8 @@
           "rationale": "Underweight — Below both SMA50 and SMA200 — confirmed bear trend, avoid",
           "factors": [
             "Trend: established downtrend",
-            "RSI 40 (depressed)",
-            "Rotation: OUTFLOW (rank Δ: +3)",
+            "RSI 41 (neutral)",
+            "Rotation: NEUTRAL (rank Δ: +8)",
             "MAs stacked bearish (price < all MAs)",
             "Rotate mode: shift weight from this to outperformers"
           ]
@@ -3684,22 +3710,8 @@
           "rationale": "Underweight — Trend breaking below SMA50 with capital outflow",
           "factors": [
             "Trend: early downtrend",
-            "RSI 38 (depressed)",
+            "RSI 35 (depressed)",
             "Rotation: OUTFLOW (rank Δ: +2)",
-            "Rotate mode: shift weight from this to outperformers"
-          ]
-        },
-        {
-          "ticker": "XLE",
-          "label": "Energy",
-          "action": "SELL",
-          "confidence": 70,
-          "rationale": "Underweight — Trend breaking below SMA50 with capital outflow",
-          "factors": [
-            "Trend: early downtrend",
-            "RSI 36 (depressed)",
-            "Rotation: OUTFLOW (rank Δ: +1)",
-            "MAs stacked bearish (price < all MAs)",
             "Rotate mode: shift weight from this to outperformers"
           ]
         }
@@ -3708,37 +3720,40 @@
         {
           "ticker": "TLT",
           "label": "20+ Yr Treasury",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "Maintain weight — No clear signal — wait for trend to develop",
+          "action": "BUY",
+          "confidence": 40,
+          "rationale": "Overweight — No clear trend but capital flowing in — small position justified",
           "factors": [
             "Trend: neutral",
-            "RSI 57 (neutral)",
-            "Flow: NEUTRAL (score 1.5)"
+            "RSI 58 (neutral)",
+            "Flow: INFLOW (score 3.2)",
+            "Rotate mode: shift weight from underperformers into this"
           ]
         },
         {
           "ticker": "IEF",
           "label": "7-10 Yr Treasury",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "Maintain weight — No clear signal — wait for trend to develop",
+          "action": "BUY",
+          "confidence": 40,
+          "rationale": "Overweight — No clear trend but capital flowing in — small position justified",
           "factors": [
             "Trend: neutral",
-            "RSI 57 (neutral)",
-            "Flow: NEUTRAL (score 1.5)"
+            "RSI 59 (neutral)",
+            "Flow: INFLOW (score 3.2)",
+            "Rotate mode: shift weight from underperformers into this"
           ]
         },
         {
           "ticker": "SHY",
           "label": "1-3 Yr Treasury",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "Maintain weight — No clear signal — wait for trend to develop",
+          "action": "BUY",
+          "confidence": 40,
+          "rationale": "Overweight — No clear trend but capital flowing in — small position justified",
           "factors": [
             "Trend: neutral",
-            "RSI 53 (neutral)",
-            "Flow: NEUTRAL (score 1.5)"
+            "RSI 54 (neutral)",
+            "Flow: INFLOW (score 3.2)",
+            "Rotate mode: shift weight from underperformers into this"
           ]
         },
         {
@@ -3750,21 +3765,8 @@
           "factors": [
             "Trend: neutral",
             "RSI 50 (neutral)",
-            "Flow: NEUTRAL (score 0.1)",
+            "Flow: NEUTRAL (score 0.2)",
             "MAs stacked bearish (price < all MAs)"
-          ]
-        },
-        {
-          "ticker": "GDX",
-          "label": "Gold Miners",
-          "action": "SELL",
-          "confidence": 75,
-          "rationale": "Underweight — Below both SMA50 and SMA200 — confirmed bear trend, avoid",
-          "factors": [
-            "Trend: established downtrend",
-            "RSI 50 (neutral)",
-            "Flow: OUTFLOW (score -12.3)",
-            "Rotate mode: shift weight from this to outperformers"
           ]
         },
         {
@@ -3776,8 +3778,21 @@
           "factors": [
             "Trend: established downtrend",
             "RSI 38 (depressed)",
-            "Flow: OUTFLOW (score -12.7)",
+            "Flow: OUTFLOW (score -25.2)",
             "MAs stacked bearish (price < all MAs)",
+            "Rotate mode: shift weight from this to outperformers"
+          ]
+        },
+        {
+          "ticker": "GDX",
+          "label": "Gold Miners",
+          "action": "SELL",
+          "confidence": 75,
+          "rationale": "Underweight — Below both SMA50 and SMA200 — confirmed bear trend, avoid",
+          "factors": [
+            "Trend: established downtrend",
+            "RSI 48 (neutral)",
+            "Flow: OUTFLOW (score -25.5)",
             "Rotate mode: shift weight from this to outperformers"
           ]
         },
@@ -3789,8 +3804,8 @@
           "rationale": "Underweight — Below both SMA50 and SMA200 — confirmed bear trend, avoid",
           "factors": [
             "Trend: established downtrend",
-            "RSI 46 (neutral)",
-            "Flow: OUTFLOW (score -12.3)",
+            "RSI 45 (neutral)",
+            "Flow: OUTFLOW (score -25.5)",
             "Rotate mode: shift weight from this to outperformers"
           ]
         },
@@ -3802,22 +3817,8 @@
           "rationale": "Underweight — Below both SMA50 and SMA200 — confirmed bear trend, avoid",
           "factors": [
             "Trend: established downtrend",
-            "RSI 36 (depressed)",
-            "Flow: OUTFLOW (score -11.3)",
-            "MAs stacked bearish (price < all MAs)",
-            "Rotate mode: shift weight from this to outperformers"
-          ]
-        },
-        {
-          "ticker": "DBC",
-          "label": "Commodity Index",
-          "action": "SELL",
-          "confidence": 75,
-          "rationale": "Underweight — Below both SMA50 and SMA200 — confirmed bear trend, avoid",
-          "factors": [
-            "Trend: established downtrend",
-            "RSI 36 (depressed)",
-            "Flow: OUTFLOW (score -17.8)",
+            "RSI 37 (depressed)",
+            "Flow: OUTFLOW (score -24.9)",
             "MAs stacked bearish (price < all MAs)",
             "Rotate mode: shift weight from this to outperformers"
           ]
@@ -3830,8 +3831,22 @@
           "rationale": "Underweight — Below both SMA50 and SMA200 — confirmed bear trend, avoid",
           "factors": [
             "Trend: established downtrend",
-            "RSI 41 (neutral)",
-            "Flow: OUTFLOW (score -12.7)",
+            "RSI 43 (neutral)",
+            "Flow: OUTFLOW (score -25.2)",
+            "MAs stacked bearish (price < all MAs)",
+            "Rotate mode: shift weight from this to outperformers"
+          ]
+        },
+        {
+          "ticker": "DBC",
+          "label": "Commodity Index",
+          "action": "SELL",
+          "confidence": 75,
+          "rationale": "Underweight — Below both SMA50 and SMA200 — confirmed bear trend, avoid",
+          "factors": [
+            "Trend: established downtrend",
+            "RSI 31 (depressed)",
+            "Flow: OUTFLOW (score -30.7)",
             "MAs stacked bearish (price < all MAs)",
             "Rotate mode: shift weight from this to outperformers"
           ]
@@ -3845,7 +3860,7 @@
           "factors": [
             "Trend: established downtrend",
             "RSI 35 (depressed)",
-            "Flow: OUTFLOW (score -17.8)",
+            "Flow: OUTFLOW (score -30.7)",
             "MAs stacked bearish (price < all MAs)",
             "Rotate mode: shift weight from this to outperformers"
           ]
@@ -3858,8 +3873,8 @@
           "rationale": "Underweight — Below both SMA50 and SMA200 — confirmed bear trend, avoid",
           "factors": [
             "Trend: established downtrend",
-            "RSI 24 (oversold)",
-            "Flow: OUTFLOW (score -46.1)",
+            "RSI 23 (oversold)",
+            "Flow: OUTFLOW (score -56.8)",
             "MAs stacked bearish (price < all MAs)",
             "Oversold but trend is down — bounce likely short-lived",
             "Rotate mode: shift weight from this to outperformers"
@@ -3874,7 +3889,7 @@
           "factors": [
             "Trend: established downtrend",
             "RSI 23 (oversold)",
-            "Flow: OUTFLOW (score -46.1)",
+            "Flow: OUTFLOW (score -56.8)",
             "MAs stacked bearish (price < all MAs)",
             "Oversold but trend is down — bounce likely short-lived",
             "Rotate mode: shift weight from this to outperformers"
@@ -3885,18 +3900,71 @@
     "rotate_contrarian": {
       "sector": [
         {
-          "ticker": "XLK",
-          "label": "Technology",
+          "ticker": "XLU",
+          "label": "Utilities",
           "action": "BUY",
           "confidence": 60,
           "rationale": "Overweight — Below all MAs with depressed RSI — accumulation zone",
           "factors": [
             "Trend: established downtrend",
-            "RSI 40 (depressed)",
-            "Rotation: OUTFLOW (rank Δ: +3)",
+            "RSI 34 (depressed)",
+            "Rotation: OUTFLOW (rank Δ: -4)",
             "MAs stacked bearish (price < all MAs)",
             "Price washed out — smart money often accumulates here",
             "Rotate mode: shift weight from underperformers into this"
+          ]
+        },
+        {
+          "ticker": "XLE",
+          "label": "Energy",
+          "action": "BUY",
+          "confidence": 60,
+          "rationale": "Overweight — Below all MAs with depressed RSI — accumulation zone",
+          "factors": [
+            "Trend: established downtrend",
+            "RSI 32 (depressed)",
+            "Rotation: OUTFLOW (rank Δ: -2)",
+            "MAs stacked bearish (price < all MAs)",
+            "Price washed out — smart money often accumulates here",
+            "Rotate mode: shift weight from underperformers into this"
+          ]
+        },
+        {
+          "ticker": "XLP",
+          "label": "Consumer Defensive",
+          "action": "BUY",
+          "confidence": 50,
+          "rationale": "Overweight — Pullback but RSI not washed out yet — partial contrarian entry",
+          "factors": [
+            "Trend: pullback in uptrend",
+            "RSI 43 (neutral)",
+            "Rotation: OUTFLOW (rank Δ: -3)",
+            "Rotate mode: shift weight from underperformers into this"
+          ]
+        },
+        {
+          "ticker": "XLC",
+          "label": "Communication Services",
+          "action": "HOLD",
+          "confidence": 45,
+          "rationale": "Maintain weight — Trend forming — contrarian prefers buying deeper discounts",
+          "factors": [
+            "Trend: early uptrend",
+            "RSI 58 (neutral)",
+            "Rotation: INFLOW (rank Δ: +9)"
+          ]
+        },
+        {
+          "ticker": "XLI",
+          "label": "Industrials",
+          "action": "HOLD",
+          "confidence": 45,
+          "rationale": "Maintain weight — Downtrend but not yet oversold enough — wait for capitulation",
+          "factors": [
+            "Trend: established downtrend",
+            "RSI 45 (neutral)",
+            "Rotation: OUTFLOW (rank Δ: 0)",
+            "MAs stacked bearish (price < all MAs)"
           ]
         },
         {
@@ -3913,15 +3981,15 @@
           ]
         },
         {
-          "ticker": "XLI",
-          "label": "Industrials",
+          "ticker": "XLK",
+          "label": "Technology",
           "action": "HOLD",
           "confidence": 45,
           "rationale": "Maintain weight — Downtrend but not yet oversold enough — wait for capitulation",
           "factors": [
             "Trend: established downtrend",
-            "RSI 42 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -1)",
+            "RSI 41 (neutral)",
+            "Rotation: NEUTRAL (rank Δ: +8)",
             "MAs stacked bearish (price < all MAs)"
           ]
         },
@@ -3933,45 +4001,8 @@
           "rationale": "Maintain weight — Breaking down but not oversold — too early for contrarian entry",
           "factors": [
             "Trend: early downtrend",
-            "RSI 38 (depressed)",
+            "RSI 35 (depressed)",
             "Rotation: OUTFLOW (rank Δ: +2)"
-          ]
-        },
-        {
-          "ticker": "XLE",
-          "label": "Energy",
-          "action": "HOLD",
-          "confidence": 40,
-          "rationale": "Maintain weight — Breaking down but not oversold — too early for contrarian entry",
-          "factors": [
-            "Trend: early downtrend",
-            "RSI 36 (depressed)",
-            "Rotation: OUTFLOW (rank Δ: +1)",
-            "MAs stacked bearish (price < all MAs)"
-          ]
-        },
-        {
-          "ticker": "XLC",
-          "label": "Communication Services",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "Maintain weight — No extreme — contrarian has no edge here",
-          "factors": [
-            "Trend: neutral",
-            "RSI 54 (neutral)",
-            "Rotation: INFLOW (rank Δ: +10)"
-          ]
-        },
-        {
-          "ticker": "XLP",
-          "label": "Consumer Defensive",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "Maintain weight — No extreme — contrarian has no edge here",
-          "factors": [
-            "Trend: neutral",
-            "RSI 46 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -2)"
           ]
         },
         {
@@ -3982,20 +4013,8 @@
           "rationale": "Maintain weight — No extreme — contrarian has no edge here",
           "factors": [
             "Trend: neutral",
-            "RSI 47 (neutral)",
-            "Rotation: NEUTRAL (rank Δ: +3)"
-          ]
-        },
-        {
-          "ticker": "XLU",
-          "label": "Utilities",
-          "action": "HOLD",
-          "confidence": 35,
-          "rationale": "Maintain weight — No extreme — contrarian has no edge here",
-          "factors": [
-            "Trend: neutral",
-            "RSI 43 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -3)"
+            "RSI 49 (neutral)",
+            "Rotation: NEUTRAL (rank Δ: +2)"
           ]
         },
         {
@@ -4007,7 +4026,7 @@
           "factors": [
             "Trend: neutral",
             "RSI 44 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -2)"
+            "Rotation: OUTFLOW (rank Δ: -3)"
           ]
         },
         {
@@ -4018,8 +4037,8 @@
           "rationale": "Maintain weight — No extreme — contrarian has no edge here",
           "factors": [
             "Trend: neutral",
-            "RSI 41 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -7)",
+            "RSI 43 (neutral)",
+            "Rotation: OUTFLOW (rank Δ: -5)",
             "MAs stacked bearish (price < all MAs)"
           ]
         }
@@ -4030,11 +4049,11 @@
           "label": "Bitcoin ETF",
           "action": "BUY",
           "confidence": 75,
-          "rationale": "Overweight — Capitulation signal — RSI 24 oversold, -34.3% below SMA200",
+          "rationale": "Overweight — Capitulation signal — RSI 23 oversold, -34.9% below SMA200",
           "factors": [
             "Trend: established downtrend",
-            "RSI 24 (oversold)",
-            "Flow: OUTFLOW (score -46.1)",
+            "RSI 23 (oversold)",
+            "Flow: OUTFLOW (score -56.8)",
             "MAs stacked bearish (price < all MAs)",
             "Deep discount to long-term average = mean reversion opportunity",
             "Outflow = panic selling — contrarian buy zone",
@@ -4046,11 +4065,11 @@
           "label": "Bitcoin Futures",
           "action": "BUY",
           "confidence": 75,
-          "rationale": "Overweight — Capitulation signal — RSI 23 oversold, -35.6% below SMA200",
+          "rationale": "Overweight — Capitulation signal — RSI 23 oversold, -36.1% below SMA200",
           "factors": [
             "Trend: established downtrend",
             "RSI 23 (oversold)",
-            "Flow: OUTFLOW (score -46.1)",
+            "Flow: OUTFLOW (score -56.8)",
             "MAs stacked bearish (price < all MAs)",
             "Deep discount to long-term average = mean reversion opportunity",
             "Outflow = panic selling — contrarian buy zone",
@@ -4066,7 +4085,7 @@
           "factors": [
             "Trend: established downtrend",
             "RSI 38 (depressed)",
-            "Flow: OUTFLOW (score -12.7)",
+            "Flow: OUTFLOW (score -25.2)",
             "MAs stacked bearish (price < all MAs)",
             "Price washed out — smart money often accumulates here",
             "Rotate mode: shift weight from underperformers into this"
@@ -4080,8 +4099,8 @@
           "rationale": "Overweight — Below all MAs with depressed RSI — accumulation zone",
           "factors": [
             "Trend: established downtrend",
-            "RSI 36 (depressed)",
-            "Flow: OUTFLOW (score -11.3)",
+            "RSI 37 (depressed)",
+            "Flow: OUTFLOW (score -24.9)",
             "MAs stacked bearish (price < all MAs)",
             "Price washed out — smart money often accumulates here",
             "Rotate mode: shift weight from underperformers into this"
@@ -4095,8 +4114,8 @@
           "rationale": "Overweight — Below all MAs with depressed RSI — accumulation zone",
           "factors": [
             "Trend: established downtrend",
-            "RSI 36 (depressed)",
-            "Flow: OUTFLOW (score -17.8)",
+            "RSI 31 (depressed)",
+            "Flow: OUTFLOW (score -30.7)",
             "MAs stacked bearish (price < all MAs)",
             "Price washed out — smart money often accumulates here",
             "Rotate mode: shift weight from underperformers into this"
@@ -4111,7 +4130,7 @@
           "factors": [
             "Trend: established downtrend",
             "RSI 35 (depressed)",
-            "Flow: OUTFLOW (score -17.8)",
+            "Flow: OUTFLOW (score -30.7)",
             "MAs stacked bearish (price < all MAs)",
             "Price washed out — smart money often accumulates here",
             "Rotate mode: shift weight from underperformers into this"
@@ -4125,8 +4144,8 @@
           "rationale": "Maintain weight — Downtrend but not yet oversold enough — wait for capitulation",
           "factors": [
             "Trend: established downtrend",
-            "RSI 50 (neutral)",
-            "Flow: OUTFLOW (score -12.3)"
+            "RSI 48 (neutral)",
+            "Flow: OUTFLOW (score -25.5)"
           ]
         },
         {
@@ -4137,8 +4156,8 @@
           "rationale": "Maintain weight — Downtrend but not yet oversold enough — wait for capitulation",
           "factors": [
             "Trend: established downtrend",
-            "RSI 46 (neutral)",
-            "Flow: OUTFLOW (score -12.3)"
+            "RSI 45 (neutral)",
+            "Flow: OUTFLOW (score -25.5)"
           ]
         },
         {
@@ -4149,8 +4168,8 @@
           "rationale": "Maintain weight — Downtrend but not yet oversold enough — wait for capitulation",
           "factors": [
             "Trend: established downtrend",
-            "RSI 41 (neutral)",
-            "Flow: OUTFLOW (score -12.7)",
+            "RSI 43 (neutral)",
+            "Flow: OUTFLOW (score -25.2)",
             "MAs stacked bearish (price < all MAs)"
           ]
         },
@@ -4162,8 +4181,8 @@
           "rationale": "Maintain weight — No extreme — contrarian has no edge here",
           "factors": [
             "Trend: neutral",
-            "RSI 57 (neutral)",
-            "Flow: NEUTRAL (score 1.5)"
+            "RSI 58 (neutral)",
+            "Flow: INFLOW (score 3.2)"
           ]
         },
         {
@@ -4174,8 +4193,8 @@
           "rationale": "Maintain weight — No extreme — contrarian has no edge here",
           "factors": [
             "Trend: neutral",
-            "RSI 57 (neutral)",
-            "Flow: NEUTRAL (score 1.5)"
+            "RSI 59 (neutral)",
+            "Flow: INFLOW (score 3.2)"
           ]
         },
         {
@@ -4186,8 +4205,8 @@
           "rationale": "Maintain weight — No extreme — contrarian has no edge here",
           "factors": [
             "Trend: neutral",
-            "RSI 53 (neutral)",
-            "Flow: NEUTRAL (score 1.5)"
+            "RSI 54 (neutral)",
+            "Flow: INFLOW (score 3.2)"
           ]
         },
         {
@@ -4199,7 +4218,7 @@
           "factors": [
             "Trend: neutral",
             "RSI 50 (neutral)",
-            "Flow: NEUTRAL (score 0.1)",
+            "Flow: NEUTRAL (score 0.2)",
             "MAs stacked bearish (price < all MAs)"
           ]
         }
@@ -4211,26 +4230,13 @@
           "ticker": "XLC",
           "label": "Communication Services",
           "action": "BUY",
-          "confidence": 65,
-          "rationale": "Overweight — Rapidly improving relative rank (+10) — rotating into leadership",
+          "confidence": 75,
+          "rationale": "Overweight — Strong rotation in (rank Δ: +9) with trend inflection — high-conviction entry",
           "factors": [
-            "Trend: neutral",
-            "RSI 54 (neutral)",
-            "Rotation: INFLOW (rank Δ: +10)",
-            "Rank shift: +10 (moving toward top)",
-            "Rotate mode: shift weight from underperformers into this"
-          ]
-        },
-        {
-          "ticker": "XLRE",
-          "label": "Real Estate",
-          "action": "BUY",
-          "confidence": 55,
-          "rationale": "Overweight — Relative position improving (rank Δ: +3) with room to run",
-          "factors": [
-            "Trend: neutral",
-            "RSI 47 (neutral)",
-            "Rotation: NEUTRAL (rank Δ: +3)",
+            "Trend: early uptrend",
+            "RSI 58 (neutral)",
+            "Rotation: INFLOW (rank Δ: +9)",
+            "Rank shift: +9 (moving toward top)",
             "Rotate mode: shift weight from underperformers into this"
           ]
         },
@@ -4238,14 +4244,39 @@
           "ticker": "XLK",
           "label": "Technology",
           "action": "BUY",
-          "confidence": 55,
-          "rationale": "Overweight — Relative position improving (rank Δ: +3) with room to run",
+          "confidence": 65,
+          "rationale": "Overweight — Rapidly improving relative rank (+8) — rotating into leadership",
           "factors": [
             "Trend: established downtrend",
-            "RSI 40 (depressed)",
-            "Rotation: OUTFLOW (rank Δ: +3)",
+            "RSI 41 (neutral)",
+            "Rotation: NEUTRAL (rank Δ: +8)",
             "MAs stacked bearish (price < all MAs)",
+            "Rank shift: +8 (moving toward top)",
             "Rotate mode: shift weight from underperformers into this"
+          ]
+        },
+        {
+          "ticker": "XLP",
+          "label": "Consumer Defensive",
+          "action": "HOLD",
+          "confidence": 45,
+          "rationale": "Maintain weight — Slight rank deterioration (Δ: -3) — monitor for acceleration",
+          "factors": [
+            "Trend: pullback in uptrend",
+            "RSI 43 (neutral)",
+            "Rotation: OUTFLOW (rank Δ: -3)"
+          ]
+        },
+        {
+          "ticker": "XLV",
+          "label": "Healthcare",
+          "action": "HOLD",
+          "confidence": 45,
+          "rationale": "Maintain weight — Slight rank deterioration (Δ: -3) — monitor for acceleration",
+          "factors": [
+            "Trend: neutral",
+            "RSI 44 (neutral)",
+            "Rotation: OUTFLOW (rank Δ: -3)"
           ]
         },
         {
@@ -4253,11 +4284,12 @@
           "label": "Utilities",
           "action": "HOLD",
           "confidence": 45,
-          "rationale": "Maintain weight — Slight rank deterioration (Δ: -3) — monitor for acceleration",
+          "rationale": "Maintain weight — Slight rank deterioration (Δ: -4) — monitor for acceleration",
           "factors": [
-            "Trend: neutral",
-            "RSI 43 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -3)"
+            "Trend: established downtrend",
+            "RSI 34 (depressed)",
+            "Rotation: OUTFLOW (rank Δ: -4)",
+            "MAs stacked bearish (price < all MAs)"
           ]
         },
         {
@@ -4274,27 +4306,15 @@
           ]
         },
         {
-          "ticker": "XLP",
-          "label": "Consumer Defensive",
+          "ticker": "XLRE",
+          "label": "Real Estate",
           "action": "HOLD",
           "confidence": 40,
           "rationale": "Maintain weight — No significant rank change — no rotation signal",
           "factors": [
             "Trend: neutral",
-            "RSI 46 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -2)"
-          ]
-        },
-        {
-          "ticker": "XLV",
-          "label": "Healthcare",
-          "action": "HOLD",
-          "confidence": 40,
-          "rationale": "Maintain weight — No significant rank change — no rotation signal",
-          "factors": [
-            "Trend: neutral",
-            "RSI 44 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -2)"
+            "RSI 49 (neutral)",
+            "Rotation: NEUTRAL (rank Δ: +2)"
           ]
         },
         {
@@ -4305,21 +4325,8 @@
           "rationale": "Maintain weight — No significant rank change — no rotation signal",
           "factors": [
             "Trend: early downtrend",
-            "RSI 38 (depressed)",
+            "RSI 35 (depressed)",
             "Rotation: OUTFLOW (rank Δ: +2)"
-          ]
-        },
-        {
-          "ticker": "XLE",
-          "label": "Energy",
-          "action": "HOLD",
-          "confidence": 40,
-          "rationale": "Maintain weight — No significant rank change — no rotation signal",
-          "factors": [
-            "Trend: early downtrend",
-            "RSI 36 (depressed)",
-            "Rotation: OUTFLOW (rank Δ: +1)",
-            "MAs stacked bearish (price < all MAs)"
           ]
         },
         {
@@ -4327,13 +4334,13 @@
           "label": "Consumer Cyclical",
           "action": "SELL",
           "confidence": 60,
-          "rationale": "Underweight — Falling from leadership (rank Δ: -7) — capital rotating elsewhere",
+          "rationale": "Underweight — Falling from leadership (rank Δ: -5) — capital rotating elsewhere",
           "factors": [
             "Trend: neutral",
-            "RSI 41 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -7)",
+            "RSI 43 (neutral)",
+            "Rotation: OUTFLOW (rank Δ: -5)",
             "MAs stacked bearish (price < all MAs)",
-            "Rank shift: -7 (falling from leadership)",
+            "Rank shift: -5 (falling from leadership)",
             "Rotate mode: shift weight from this to outperformers"
           ]
         },
@@ -4345,8 +4352,22 @@
           "rationale": "Underweight — Stable but at bottom of rankings — no catalyst to rotate in",
           "factors": [
             "Trend: established downtrend",
-            "RSI 42 (neutral)",
-            "Rotation: OUTFLOW (rank Δ: -1)",
+            "RSI 45 (neutral)",
+            "Rotation: OUTFLOW (rank Δ: 0)",
+            "MAs stacked bearish (price < all MAs)",
+            "Rotate mode: shift weight from this to outperformers"
+          ]
+        },
+        {
+          "ticker": "XLE",
+          "label": "Energy",
+          "action": "SELL",
+          "confidence": 50,
+          "rationale": "Underweight — Stable but at bottom of rankings — no catalyst to rotate in",
+          "factors": [
+            "Trend: established downtrend",
+            "RSI 32 (depressed)",
+            "Rotation: OUTFLOW (rank Δ: -2)",
             "MAs stacked bearish (price < all MAs)",
             "Rotate mode: shift weight from this to outperformers"
           ]
@@ -4356,37 +4377,40 @@
         {
           "ticker": "TLT",
           "label": "20+ Yr Treasury",
-          "action": "HOLD",
-          "confidence": 40,
-          "rationale": "Maintain weight — No significant rank change — no rotation signal",
+          "action": "BUY",
+          "confidence": 55,
+          "rationale": "Overweight — Relative position improving (rank Δ: +0) with room to run",
           "factors": [
             "Trend: neutral",
-            "RSI 57 (neutral)",
-            "Flow: NEUTRAL (score 1.5)"
+            "RSI 58 (neutral)",
+            "Flow: INFLOW (score 3.2)",
+            "Rotate mode: shift weight from underperformers into this"
           ]
         },
         {
           "ticker": "IEF",
           "label": "7-10 Yr Treasury",
-          "action": "HOLD",
-          "confidence": 40,
-          "rationale": "Maintain weight — No significant rank change — no rotation signal",
+          "action": "BUY",
+          "confidence": 55,
+          "rationale": "Overweight — Relative position improving (rank Δ: +0) with room to run",
           "factors": [
             "Trend: neutral",
-            "RSI 57 (neutral)",
-            "Flow: NEUTRAL (score 1.5)"
+            "RSI 59 (neutral)",
+            "Flow: INFLOW (score 3.2)",
+            "Rotate mode: shift weight from underperformers into this"
           ]
         },
         {
           "ticker": "SHY",
           "label": "1-3 Yr Treasury",
-          "action": "HOLD",
-          "confidence": 40,
-          "rationale": "Maintain weight — No significant rank change — no rotation signal",
+          "action": "BUY",
+          "confidence": 55,
+          "rationale": "Overweight — Relative position improving (rank Δ: +0) with room to run",
           "factors": [
             "Trend: neutral",
-            "RSI 53 (neutral)",
-            "Flow: NEUTRAL (score 1.5)"
+            "RSI 54 (neutral)",
+            "Flow: INFLOW (score 3.2)",
+            "Rotate mode: shift weight from underperformers into this"
           ]
         },
         {
@@ -4398,22 +4422,8 @@
           "factors": [
             "Trend: neutral",
             "RSI 50 (neutral)",
-            "Flow: NEUTRAL (score 0.1)",
+            "Flow: NEUTRAL (score 0.2)",
             "MAs stacked bearish (price < all MAs)"
-          ]
-        },
-        {
-          "ticker": "GDX",
-          "label": "Gold Miners",
-          "action": "SELL",
-          "confidence": 75,
-          "rationale": "Underweight — Rapid rotation out (rank Δ: 0) with trend breakdown — exit",
-          "factors": [
-            "Trend: established downtrend",
-            "RSI 50 (neutral)",
-            "Flow: OUTFLOW (score -12.3)",
-            "Rank shift: 0 (falling from leadership)",
-            "Rotate mode: shift weight from this to outperformers"
           ]
         },
         {
@@ -4425,8 +4435,22 @@
           "factors": [
             "Trend: established downtrend",
             "RSI 38 (depressed)",
-            "Flow: OUTFLOW (score -12.7)",
+            "Flow: OUTFLOW (score -25.2)",
             "MAs stacked bearish (price < all MAs)",
+            "Rank shift: 0 (falling from leadership)",
+            "Rotate mode: shift weight from this to outperformers"
+          ]
+        },
+        {
+          "ticker": "GDX",
+          "label": "Gold Miners",
+          "action": "SELL",
+          "confidence": 75,
+          "rationale": "Underweight — Rapid rotation out (rank Δ: 0) with trend breakdown — exit",
+          "factors": [
+            "Trend: established downtrend",
+            "RSI 48 (neutral)",
+            "Flow: OUTFLOW (score -25.5)",
             "Rank shift: 0 (falling from leadership)",
             "Rotate mode: shift weight from this to outperformers"
           ]
@@ -4439,8 +4463,8 @@
           "rationale": "Underweight — Rapid rotation out (rank Δ: 0) with trend breakdown — exit",
           "factors": [
             "Trend: established downtrend",
-            "RSI 46 (neutral)",
-            "Flow: OUTFLOW (score -12.3)",
+            "RSI 45 (neutral)",
+            "Flow: OUTFLOW (score -25.5)",
             "Rank shift: 0 (falling from leadership)",
             "Rotate mode: shift weight from this to outperformers"
           ]
@@ -4453,23 +4477,8 @@
           "rationale": "Underweight — Rapid rotation out (rank Δ: 0) with trend breakdown — exit",
           "factors": [
             "Trend: established downtrend",
-            "RSI 36 (depressed)",
-            "Flow: OUTFLOW (score -11.3)",
-            "MAs stacked bearish (price < all MAs)",
-            "Rank shift: 0 (falling from leadership)",
-            "Rotate mode: shift weight from this to outperformers"
-          ]
-        },
-        {
-          "ticker": "DBC",
-          "label": "Commodity Index",
-          "action": "SELL",
-          "confidence": 75,
-          "rationale": "Underweight — Rapid rotation out (rank Δ: 0) with trend breakdown — exit",
-          "factors": [
-            "Trend: established downtrend",
-            "RSI 36 (depressed)",
-            "Flow: OUTFLOW (score -17.8)",
+            "RSI 37 (depressed)",
+            "Flow: OUTFLOW (score -24.9)",
             "MAs stacked bearish (price < all MAs)",
             "Rank shift: 0 (falling from leadership)",
             "Rotate mode: shift weight from this to outperformers"
@@ -4483,8 +4492,23 @@
           "rationale": "Underweight — Rapid rotation out (rank Δ: 0) with trend breakdown — exit",
           "factors": [
             "Trend: established downtrend",
-            "RSI 41 (neutral)",
-            "Flow: OUTFLOW (score -12.7)",
+            "RSI 43 (neutral)",
+            "Flow: OUTFLOW (score -25.2)",
+            "MAs stacked bearish (price < all MAs)",
+            "Rank shift: 0 (falling from leadership)",
+            "Rotate mode: shift weight from this to outperformers"
+          ]
+        },
+        {
+          "ticker": "DBC",
+          "label": "Commodity Index",
+          "action": "SELL",
+          "confidence": 75,
+          "rationale": "Underweight — Rapid rotation out (rank Δ: 0) with trend breakdown — exit",
+          "factors": [
+            "Trend: established downtrend",
+            "RSI 31 (depressed)",
+            "Flow: OUTFLOW (score -30.7)",
             "MAs stacked bearish (price < all MAs)",
             "Rank shift: 0 (falling from leadership)",
             "Rotate mode: shift weight from this to outperformers"
@@ -4499,7 +4523,7 @@
           "factors": [
             "Trend: established downtrend",
             "RSI 35 (depressed)",
-            "Flow: OUTFLOW (score -17.8)",
+            "Flow: OUTFLOW (score -30.7)",
             "MAs stacked bearish (price < all MAs)",
             "Rank shift: 0 (falling from leadership)",
             "Rotate mode: shift weight from this to outperformers"
@@ -4513,8 +4537,8 @@
           "rationale": "Underweight — Rapid rotation out (rank Δ: 0) with trend breakdown — exit",
           "factors": [
             "Trend: established downtrend",
-            "RSI 24 (oversold)",
-            "Flow: OUTFLOW (score -46.1)",
+            "RSI 23 (oversold)",
+            "Flow: OUTFLOW (score -56.8)",
             "MAs stacked bearish (price < all MAs)",
             "Rank shift: 0 (falling from leadership)",
             "Rotate mode: shift weight from this to outperformers"
@@ -4529,7 +4553,7 @@
           "factors": [
             "Trend: established downtrend",
             "RSI 23 (oversold)",
-            "Flow: OUTFLOW (score -46.1)",
+            "Flow: OUTFLOW (score -56.8)",
             "MAs stacked bearish (price < all MAs)",
             "Rank shift: 0 (falling from leadership)",
             "Rotate mode: shift weight from this to outperformers"
